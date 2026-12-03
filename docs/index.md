@@ -17,6 +17,6 @@
 
 Study the instructional material, practise under appropriate supervision, then undertake the corresponding assessment. Record the competency identifier, version, assessor, date, evidence and result. A completed assessment is not evidence of competence outside its defined scope. Stop any exercise when safety is compromised.
 
-The [delivery syllabus](syllabus.md) explains the instructional sequence. Each chapter ends with a link to generated assessment standards; the [consolidated reference](appendices/assessments.md) presents the same requirements. Read the [assessment administration](appendices/assessment-administration.md) before recording results.
+The [delivery syllabus](syllabus.md) explains the instructional sequence. Each chapter ends with a link to generated assessment standards; the [consolidated assessment standards](appendices/assessments.md) presents the same requirements. Read the [assessment administration](appendices/assessment-administration.md) before recording results.
 
-Development version: **0.3.1-dev.0**. All 40 active competency records remain draft; five rejected chapter 0 records are retired. Clinical, field-skills, fitness and regulatory review is outstanding; see the [release gates](appendices/release-checklist.md).
+Development version: **0.3.2-dev.0**. This handbook is draft training material. Use qualified instructors and the approved assessment conditions.

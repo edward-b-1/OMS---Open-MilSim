@@ -1,6 +1,6 @@
 # References and civilian evidence
 
-**Verification date: 3 December 2026.** These sources supported civilian safety, outdoor and regulatory drafting. Citations establish provenance, not independent approval of OMS. Read the exact current source and obtain qualified review before adoption. Military-publication metadata is maintained separately in the [publication register](publications.md).
+**Verification date: 3 December 2026.** These sources supported civilian safety, outdoor and regulatory drafting. Citations establish provenance, not independent approval of OMS. Read the exact current source and obtain qualified review before adoption. Military-publication metadata is maintained separately in the [publication register](publication-register.md).
 
 | Source | Issuer / edition or date inspected | Relevant OMS content and limits |
 | --- | --- | --- |

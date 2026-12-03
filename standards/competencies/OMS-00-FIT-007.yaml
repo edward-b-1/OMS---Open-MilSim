@@ -1,9 +1,9 @@
 {
   "id": "OMS-00-FIT-007",
-  "title": "Meet the published regular infantry entry fitness benchmark",
+  "title": "Meet the regular infantry entry fitness standard",
   "chapter": 0,
   "status": "draft",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "source_section": "00-physical-fitness/index.md#02-entry-fitness-measure-strength-power-and-endurance",
   "prerequisites": [
     "OMS-00-FIT-006"
@@ -56,6 +56,6 @@
         "requirement": "2 km in no more than 10 min 15 s."
       }
     ],
-    "protocol_limits": "Use the current Army methods: two 5-second pull attempts, best result; three seated throws, best result; flat measured run following the published 800 m warm-up. Current pre-test screening and supervision must be agreed."
+    "protocol_limits": "Use the approved entry-test instruction. Allow two 5-second pull attempts and record the best valid result. Allow three seated throws and record the longest valid result. Use a measured flat run after an 800 m warm-up. Confirm screening and supervision before starting."
   }
 }

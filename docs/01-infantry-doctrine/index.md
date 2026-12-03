@@ -28,7 +28,7 @@ Confirm authority to use the land and equipment. Keep training inside the author
 
 ## 1.5 Reading doctrine critically
 
-For each publication, establish its purpose and the problem it addresses. Explain unfamiliar terms before expecting soldiers to use them. A historical example may illustrate an organisational principle without establishing the correct procedure for a present-day task. Cite the original publication and identify any adaptation made for the lesson.
+For each publication, establish its purpose and the problem it addresses. Explain unfamiliar terms before expecting soldiers to use them. A historical example may illustrate an organisational principle without establishing the correct procedure for a present-day task. Explain any adaptation made for the lesson and ensure the instruction remains consistent with the authorised standard.
 
 For a classroom exercise, compare two clearly labelled notional organisations using the same number of soldiers. Allocate command, administration and communications appointments in each. Examine the clarity of responsibility, span of control, accountability and handover arrangements. Record conclusions as exercise findings rather than assertions about a serving unit's establishment.
 

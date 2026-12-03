@@ -1,9 +1,9 @@
 {
   "id": "OMS-00-FIT-008",
-  "title": "Meet the published Infantry/RAC load-carriage benchmark",
+  "title": "Meet the Infantry/RAC load-carriage standard",
   "chapter": 0,
   "status": "draft",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "source_section": "00-physical-fitness/index.md#03-trained-infantry-load-carriage-and-repeated-work",
   "prerequisites": [
     "OMS-00-FIT-006"
@@ -52,6 +52,6 @@
         "requirement": "A further 2 km carrying 25 kg within 15 min."
       }
     ],
-    "protocol_limits": "Headline benchmark only. Verify current load composition, dress, route/surface, inter-stage transition, test sequence, medical and environmental instructions before administration. The poster is not the complete protocol."
+    "protocol_limits": "Before assessment, obtain authorised instructions for load composition, dress, route and surface, inter-stage transition, sequence and medical and environmental controls. If any required condition is unresolved, conduct component training only and award no full-standard result."
   }
 }

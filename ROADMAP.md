@@ -14,8 +14,8 @@
 - [ ] Configure GitHub Pages and verify a deployment when publication is requested.
 - [x] Conduct the initial post-manuscript publication survey: 25 official-source entries with edition, accessibility, rights, relevance and review status.
 - [x] Record an initial scoped gap analysis and make the supported provenance/first-aid-scope revisions.
-- [ ] Continue comprehensive publication research and detailed comparison, prioritising current/recent British then current/recent US sources. Outstanding original documents, annexes and currency checks are listed in docs/appendices/research-method.md.
+- [ ] Continue comprehensive publication research and detailed comparison, prioritising current/recent British then current/recent US sources. Outstanding original documents, annexes and currency checks are listed in research/research-method.md.
 - [ ] Resolve the scoped gaps through specialist review and trial evidence.
 - [ ] Independent review and stable v1.0.0 release.
 
-Current development version: **0.3.1-dev.0**. The substantive initial handbook and assessments exist; discovery is no longer wholly deferred. The comprehensive research and independent review are unfinished. No draft is an established standard. Stable release remains gated by qualified review, trial assessment, rights checks and publication verification.
+Current development version: **0.3.2-dev.0**. The substantive initial handbook and assessments exist; discovery is no longer wholly deferred. The comprehensive research and independent review are unfinished. No draft is an established standard. Stable release remains gated by qualified review, trial assessment, rights checks and publication verification.

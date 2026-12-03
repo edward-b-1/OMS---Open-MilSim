@@ -1,6 +1,6 @@
 # Chapter 5 – Hot Weather Training
 
-**Status: draft; clinical and outdoor specialist review required.**
+**Status: draft.**
 
 ## Heat physiology and acclimatisation
 
@@ -26,7 +26,7 @@ Review the planned work, clothing, terrain, waiting areas and access to cooling 
 
 Acclimatisation is a gradual adaptation rather than an entry test. This handbook does not prescribe a fixed number of exposure days or a military work/rest table. Returning soldiers may have different tolerance after illness or a break. Obtain qualified advice for demanding activities and individual concerns. No soldier should be required to prove tolerance by remaining in heat.
 
-Include a written decision table in the exercise instructions: who checks forecasts and warnings, what local conditions are observed, what modifications are available and who can cancel training. The [Met Office warning guide](https://weather.metoffice.gov.uk/guides/warnings) explains impact-based warnings. Absence of a warning is not proof that the planned workload is safe.
+Include a written decision table in the exercise instructions: who checks forecasts and warnings, what local conditions are observed, what modifications are available and who can cancel training. Absence of a warning is not proof that the planned workload is safe.
 
 ## 5.6 Water, food and welfare access
 
@@ -36,9 +36,9 @@ Watch for changing behaviour, deteriorating coordination or soldiers quietly dro
 
 ## 5.7 Recognition and cooling
 
-The [NHS heat illness advice](https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/) describes tiredness, dizziness, nausea, headache and cramps as possible exhaustion symptoms. Move the person to a cooler place, reduce excess clothing, cool the skin and give fluids only when alert and swallowing safely. Stay with them. Obtain advice if treatment is difficult; call 999 for heatstroke signs or if still unwell after 30 minutes of cooling and rest. Serious signs require an immediate call rather than waiting.
+Recognise tiredness, dizziness, nausea, headache and cramps as possible heat-exhaustion symptoms. Move the person to a cooler place, reduce excess clothing, cool the skin and give fluids only when alert and swallowing safely. Stay with them. Obtain advice if treatment is difficult; call 999 for heatstroke signs or if still unwell after 30 minutes of cooling and rest. Serious signs require an immediate call rather than waiting.
 
-The [2025 Resuscitation Council UK first-aid guidance](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines) emphasises altered mental state in suspected heatstroke and prompt active cooling. Exertional heatstroke can occur without extreme air temperatures. Do not rule it out because the person is sweating or because no thermometer is available. Call 999, remove the heat exposure and begin available cooling while following the dispatcher. Wet and fan the skin without delaying help. Any immersion plan needs trained staff, airway protection and qualified exercise-specific review.
+Treat altered mental state with suspected heatstroke as an emergency and begin prompt active cooling. Exertional heatstroke can occur without extreme air temperatures. Do not rule it out because the person is sweating or because no thermometer is available. Call 999, remove the heat exposure and begin available cooling while following the dispatcher. Wet and fan the skin without delaying help. Any immersion plan needs trained staff, airway protection and qualified exercise-specific review.
 
 ## 5.8 Rehearsal and follow-up
 
@@ -48,4 +48,4 @@ Do not heat a room, restrict water or exercise a casualty actor to produce sympt
 
 ## Assessment
 
-Use the [chapter 5 assessment standards](assessments.md). Clinical and outdoor specialist review is required before adoption.
+Use the [chapter 5 assessment standards](assessments.md).

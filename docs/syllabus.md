@@ -1,10 +1,10 @@
 # Syllabus and delivery plan
 
-**Development draft, 0.3.1-dev.0.** This syllabus describes the intended breadth of the first handbook. It does not approve instructors, certify medical competence or establish military accreditation. The canonical learning outcomes, prerequisites and assessment criteria are in the competency records; chapter assessments and the consolidated reference are generated from those records.
+**Draft.** Use this syllabus to organise instruction, supervised practice and assessment. State the aim, conditions and required standard for each lesson. Confirm prerequisites and equipment before committing soldiers to practical training.
 
 | Chapter | Instructional sequence | Practice and assessment setting |
 | --- | --- | --- |
-| 0 – Physical Fitness | British infantry RFT(E) and published GCC RFT(S); strength, power, running, load carriage and repeated work; benchmark-based preparation and recovery | Source interpretation, measured entry tests and infantry task benchmarks; practical equivalence requires full protocol verification and qualified approval |
+| 0 – Physical Fitness | Infantry entry and trained-soldier fitness; strength, power, running, load carriage and repeated work; preparation and recovery | Measured entry tests and infantry task assessments under qualified staff using authorised test conditions |
 | 1 – Infantry Doctrine | Terminology; doctrine interpretation; organisation and command; training objectives; exercise orders; conduct and welfare; after-action review | Doctrine study, exercise design, orders and supervised training with assessment against declared criteria |
 | 2 – Organisation and Leadership | Roles and limits; communication; delegation; accountability; administration; exercise planning; incident arrangements; review | Group briefing, attendance reconciliation, a tabletop emergency and an after-action review |
 | 3 – Outdoor and Field Skills | Map symbols and scale; grid references; contours; compass and digital navigation; route cards; weather; shelter; water and food; hygiene; equipment | Classroom map work followed by supervised navigation on a permitted, bounded route; equipment and shelter practice |
@@ -23,6 +23,6 @@ For each session, identify the competency IDs and record version, explain the ta
 
 Choose a site and duration appropriate to the least experienced soldier. Confirm permissions, access, forecast, communications, emergency arrangements and competent supervision. Check accessibility and reasonable adjustments privately. Prepare equipment, example answers and scenario injects before the session. Agree which observations count as evidence and rehearse stopping the session.
 
-## Review gates
+## Instructor responsibilities
 
-The initial manuscript and assessment set are ready for comparison with publications, not ready for adoption as a stable standard. Fitness, outdoor, clinical and radio specialists must review the relevant sections. A reviewer records their expertise, date, sources, decision and unresolved issues. A source citation or successful software build cannot replace that review. The release checklist records the remaining gates.
+Use instructors and assessors competent in the subject being taught. Confirm the lesson aim, equipment, authorised procedures and assessment conditions. Resolve unclear or incomplete instructions before practical training. Brief soldiers, supervise practice, record assessment evidence and arrange further training where the standard has not been met.

@@ -1,6 +1,6 @@
 # Chapter 6 – Communications
 
-**Status: draft. Regulatory verification required before adoption.**
+**Status: draft.**
 
 ## Radio fundamentals
 
@@ -44,7 +44,7 @@ Practise spelling names and reading numbers in an agreed format. For coordinates
 
 ## 6.9 Authorisation and the British starting point
 
-The [Ofcom licence-exempt device guidance](https://www.ofcom.org.uk/spectrum/radio-equipment/licence-exempt-devices) and [PMR446 information sheet](https://www.ofcom.org.uk/siteassets/resources/documents/manage-your-licence/business-radio/business-radio-guidance/ir_2009_analogue_and_digita1.pdf) distinguish compliant equipment from merely selecting a frequency. Licence exemption applies subject to technical conditions. A programmable radio does not become compliant by entering a PMR446 frequency. Check the current interface requirements, equipment conformity and any licence conditions before use.
+Use equipment that meets the applicable licence or exemption conditions. Selecting a permitted frequency alone does not make a programmable radio compliant. Check the current technical requirements, equipment conformity and licence conditions before transmitting.
 
 For licensed equipment, confirm that the licence covers the activity, location, frequencies and equipment. A soldier's personal authorisation should not be assumed to cover the whole exercise. Before training overseas, verify the destination's rules; similar-looking radios and channel names can have different lawful uses. Record the verification date and responsible appointment. OMS provides no blanket permission to transmit.
 

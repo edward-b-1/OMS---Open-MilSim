@@ -84,7 +84,7 @@ def generated_output(register, root=ROOT):
             "independent specialist review outstanding.",
             f'- Verification date: {record["verification_date"]}', "",
             "### Relevant OMS sections", "",
-            *[f"- [{section}](../{section})" for section in record["relevant_oms_sections"]], "",
+            *[f"- [{section}](../docs/{section})" for section in record["relevant_oms_sections"]], "",
             "### Relevant publication sections", "",
             *["- " + value for value in record["relevant_publication_sections"]], "",
             "### Identified gaps and proposed comparison", "",
@@ -95,7 +95,7 @@ def generated_output(register, root=ROOT):
                 for i, url in enumerate(record["verification_evidence"], 1)
             ), "",
         ]
-    return {root / "docs/appendices/publications.md": "\n".join(lines)}
+    return {root / "research/publication-register.md": "\n".join(lines)}
 
 
 def main():

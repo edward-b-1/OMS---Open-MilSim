@@ -60,7 +60,7 @@ The initial manuscript and assessment baseline predates this survey (Git commit 
 
 ### Relevant OMS sections
 
-- [00-physical-fitness/index.md](../00-physical-fitness/index.md)
+- [00-physical-fitness/index.md](../docs/00-physical-fitness/index.md)
 
 ### Relevant publication sections
 
@@ -93,7 +93,7 @@ Verification evidence: [Official evidence 1](https://jobs.army.mod.uk/roles/infa
 
 ### Relevant OMS sections
 
-- [00-physical-fitness/index.md](../00-physical-fitness/index.md)
+- [00-physical-fitness/index.md](../docs/00-physical-fitness/index.md)
 
 ### Relevant publication sections
 
@@ -126,7 +126,7 @@ Verification evidence: [Official evidence 1](https://www.army.mod.uk/media/8240/
 
 ### Relevant OMS sections
 
-- [00-physical-fitness/index.md](../00-physical-fitness/index.md)
+- [00-physical-fitness/index.md](../docs/00-physical-fitness/index.md)
 
 ### Relevant publication sections
 
@@ -159,9 +159,9 @@ Verification evidence: [Official evidence 1](https://questions-statements.parlia
 
 ### Relevant OMS sections
 
-- [05-hot-weather/index.md](../05-hot-weather/index.md)
-- [00-physical-fitness/index.md](../00-physical-fitness/index.md)
-- [02-organisation-leadership/index.md](../02-organisation-leadership/index.md)
+- [05-hot-weather/index.md](../docs/05-hot-weather/index.md)
+- [00-physical-fitness/index.md](../docs/00-physical-fitness/index.md)
+- [02-organisation-leadership/index.md](../docs/02-organisation-leadership/index.md)
 
 ### Relevant publication sections
 
@@ -195,8 +195,8 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 ### Relevant OMS sections
 
-- [04-cold-weather/index.md](../04-cold-weather/index.md)
-- [03-outdoor-skills/index.md](../03-outdoor-skills/index.md)
+- [04-cold-weather/index.md](../docs/04-cold-weather/index.md)
+- [03-outdoor-skills/index.md](../docs/03-outdoor-skills/index.md)
 
 ### Relevant publication sections
 
@@ -230,8 +230,8 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 ### Relevant OMS sections
 
-- [07-medical/index.md](../07-medical/index.md)
-- [02-organisation-leadership/index.md](../02-organisation-leadership/index.md)
+- [07-medical/index.md](../docs/07-medical/index.md)
+- [02-organisation-leadership/index.md](../docs/02-organisation-leadership/index.md)
 
 ### Relevant publication sections
 
@@ -265,8 +265,8 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 ### Relevant OMS sections
 
-- [02-organisation-leadership/index.md](../02-organisation-leadership/index.md)
-- [01-infantry-doctrine/index.md](../01-infantry-doctrine/index.md)
+- [02-organisation-leadership/index.md](../docs/02-organisation-leadership/index.md)
+- [01-infantry-doctrine/index.md](../docs/01-infantry-doctrine/index.md)
 
 ### Relevant publication sections
 
@@ -300,8 +300,8 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 ### Relevant OMS sections
 
-- [syllabus.md](../syllabus.md)
-- [appendices/assessment-administration.md](../appendices/assessment-administration.md)
+- [syllabus.md](../docs/syllabus.md)
+- [appendices/assessment-administration.md](../docs/appendices/assessment-administration.md)
 
 ### Relevant publication sections
 
@@ -334,8 +334,8 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 ### Relevant OMS sections
 
-- [01-infantry-doctrine/index.md](../01-infantry-doctrine/index.md)
-- [02-organisation-leadership/index.md](../02-organisation-leadership/index.md)
+- [01-infantry-doctrine/index.md](../docs/01-infantry-doctrine/index.md)
+- [02-organisation-leadership/index.md](../docs/02-organisation-leadership/index.md)
 
 ### Relevant publication sections
 
@@ -369,8 +369,8 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 ### Relevant OMS sections
 
-- [01-infantry-doctrine/index.md](../01-infantry-doctrine/index.md)
-- [02-organisation-leadership/index.md](../02-organisation-leadership/index.md)
+- [01-infantry-doctrine/index.md](../docs/01-infantry-doctrine/index.md)
+- [02-organisation-leadership/index.md](../docs/02-organisation-leadership/index.md)
 
 ### Relevant publication sections
 
@@ -403,7 +403,7 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 ### Relevant OMS sections
 
-- [02-organisation-leadership/index.md](../02-organisation-leadership/index.md)
+- [02-organisation-leadership/index.md](../docs/02-organisation-leadership/index.md)
 
 ### Relevant publication sections
 
@@ -435,8 +435,8 @@ Verification evidence: [Official evidence 1](https://www.army.mod.uk/support-and
 
 ### Relevant OMS sections
 
-- [01-infantry-doctrine/index.md](../01-infantry-doctrine/index.md)
-- [02-organisation-leadership/index.md](../02-organisation-leadership/index.md)
+- [01-infantry-doctrine/index.md](../docs/01-infantry-doctrine/index.md)
+- [02-organisation-leadership/index.md](../docs/02-organisation-leadership/index.md)
 
 ### Relevant publication sections
 
@@ -469,8 +469,8 @@ Verification evidence: [Official evidence 1](https://www.army.mod.uk/support-and
 
 ### Relevant OMS sections
 
-- [01-infantry-doctrine/index.md](../01-infantry-doctrine/index.md)
-- [02-organisation-leadership/index.md](../02-organisation-leadership/index.md)
+- [01-infantry-doctrine/index.md](../docs/01-infantry-doctrine/index.md)
+- [02-organisation-leadership/index.md](../docs/02-organisation-leadership/index.md)
 
 ### Relevant publication sections
 
@@ -502,7 +502,7 @@ Verification evidence: [Official evidence 1](https://www.army.mod.uk/support-and
 
 ### Relevant OMS sections
 
-- [01-infantry-doctrine/index.md](../01-infantry-doctrine/index.md)
+- [01-infantry-doctrine/index.md](../docs/01-infantry-doctrine/index.md)
 
 ### Relevant publication sections
 
@@ -534,7 +534,7 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 ### Relevant OMS sections
 
-- [01-infantry-doctrine/index.md](../01-infantry-doctrine/index.md)
+- [01-infantry-doctrine/index.md](../docs/01-infantry-doctrine/index.md)
 
 ### Relevant publication sections
 
@@ -567,7 +567,7 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 ### Relevant OMS sections
 
-- [syllabus.md](../syllabus.md)
+- [syllabus.md](../docs/syllabus.md)
 
 ### Relevant publication sections
 
@@ -599,7 +599,7 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 ### Relevant OMS sections
 
-- [07-medical/index.md](../07-medical/index.md)
+- [07-medical/index.md](../docs/07-medical/index.md)
 
 ### Relevant publication sections
 
@@ -631,8 +631,8 @@ Verification evidence: [Official evidence 1](https://assets.publishing.service.g
 
 ### Relevant OMS sections
 
-- [04-cold-weather/index.md](../04-cold-weather/index.md)
-- [07-medical/index.md](../07-medical/index.md)
+- [04-cold-weather/index.md](../docs/04-cold-weather/index.md)
+- [07-medical/index.md](../docs/07-medical/index.md)
 
 ### Relevant publication sections
 
@@ -665,7 +665,7 @@ Verification evidence: [Official evidence 1](https://armypubs.army.mil/epubs/DR_
 
 ### Relevant OMS sections
 
-- [00-physical-fitness/index.md](../00-physical-fitness/index.md)
+- [00-physical-fitness/index.md](../docs/00-physical-fitness/index.md)
 
 ### Relevant publication sections
 
@@ -698,8 +698,8 @@ Verification evidence: [Official evidence 1](https://api.army.mil/e2/c/downloads
 
 ### Relevant OMS sections
 
-- [syllabus.md](../syllabus.md)
-- [appendices/assessment-administration.md](../appendices/assessment-administration.md)
+- [syllabus.md](../docs/syllabus.md)
+- [appendices/assessment-administration.md](../docs/appendices/assessment-administration.md)
 
 ### Relevant publication sections
 
@@ -731,8 +731,8 @@ Verification evidence: [Official evidence 1](https://armypubs.army.mil/epubs/DR_
 
 ### Relevant OMS sections
 
-- [02-organisation-leadership/index.md](../02-organisation-leadership/index.md)
-- [appendices/assessment-administration.md](../appendices/assessment-administration.md)
+- [02-organisation-leadership/index.md](../docs/02-organisation-leadership/index.md)
+- [appendices/assessment-administration.md](../docs/appendices/assessment-administration.md)
 
 ### Relevant publication sections
 
@@ -765,7 +765,7 @@ Verification evidence: [Official evidence 1](https://rdl.train.army.mil/catalog-
 
 ### Relevant OMS sections
 
-- [03-outdoor-skills/index.md](../03-outdoor-skills/index.md)
+- [03-outdoor-skills/index.md](../docs/03-outdoor-skills/index.md)
 
 ### Relevant publication sections
 
@@ -798,8 +798,8 @@ Verification evidence: [Official evidence 1](https://safety.army.mil/ON-DUTY/Mil
 
 ### Relevant OMS sections
 
-- [05-hot-weather/index.md](../05-hot-weather/index.md)
-- [07-medical/index.md](../07-medical/index.md)
+- [05-hot-weather/index.md](../docs/05-hot-weather/index.md)
+- [07-medical/index.md](../docs/07-medical/index.md)
 
 ### Relevant publication sections
 
@@ -831,9 +831,9 @@ Verification evidence: [Official evidence 1](https://www.armyupress.army.mil/Jou
 
 ### Relevant OMS sections
 
-- [03-outdoor-skills/index.md](../03-outdoor-skills/index.md)
-- [04-cold-weather/index.md](../04-cold-weather/index.md)
-- [06-communications/index.md](../06-communications/index.md)
+- [03-outdoor-skills/index.md](../docs/03-outdoor-skills/index.md)
+- [04-cold-weather/index.md](../docs/04-cold-weather/index.md)
+- [06-communications/index.md](../docs/06-communications/index.md)
 
 ### Relevant publication sections
 
@@ -865,8 +865,8 @@ Verification evidence: [Official evidence 1](https://rdl.train.army.mil/catalog-
 
 ### Relevant OMS sections
 
-- [03-outdoor-skills/index.md](../03-outdoor-skills/index.md)
-- [07-medical/index.md](../07-medical/index.md)
+- [03-outdoor-skills/index.md](../docs/03-outdoor-skills/index.md)
+- [07-medical/index.md](../docs/07-medical/index.md)
 
 ### Relevant publication sections
 
@@ -898,7 +898,7 @@ Verification evidence: [Official evidence 1](https://rdl.train.army.mil/catalog-
 
 ### Relevant OMS sections
 
-- [06-communications/index.md](../06-communications/index.md)
+- [06-communications/index.md](../docs/06-communications/index.md)
 
 ### Relevant publication sections
 
@@ -930,7 +930,7 @@ Verification evidence: [Official evidence 1](https://rdl.train.army.mil/catalog-
 
 ### Relevant OMS sections
 
-- [04-cold-weather/index.md](../04-cold-weather/index.md)
+- [04-cold-weather/index.md](../docs/04-cold-weather/index.md)
 
 ### Relevant publication sections
 
@@ -962,7 +962,7 @@ Verification evidence: [Official evidence 1](https://safety.army.mil/Portals/0/D
 
 ### Relevant OMS sections
 
-- [01-infantry-doctrine/index.md](../01-infantry-doctrine/index.md)
+- [01-infantry-doctrine/index.md](../docs/01-infantry-doctrine/index.md)
 
 ### Relevant publication sections
 

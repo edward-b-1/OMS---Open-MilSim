@@ -3,7 +3,7 @@
   "title": "Prepare a benchmark-based infantry fitness programme",
   "chapter": 0,
   "status": "draft",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "source_section": "00-physical-fitness/index.md#04-building-towards-the-benchmark",
   "prerequisites": [
     "OMS-00-FIT-006"
@@ -11,7 +11,7 @@
   "learning_outcomes": [
     "Plan measurable progression towards the selected infantry benchmark"
   ],
-  "conditions": "Use the cited official sources and a soldier training log. This knowledge/planning assessment does not award physical fitness achievement.",
+  "conditions": "Use the selected infantry benchmark and a soldier training log. This knowledge/planning assessment does not award physical fitness achievement.",
   "assessment": {
     "method": "written",
     "criteria": [

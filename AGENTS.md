@@ -4,6 +4,8 @@ OMS is an independent soldier-training handbook and competency standard. Write a
 
 All new material is draft until independently reviewed. Medical and safety-critical material requires authoritative evidence and suitably qualified review. Keep exercise control and actual emergencies distinct. Preserve qualification boundaries, consent, law and public safety. State independent authorship and accreditation limits in the project scope; do not interrupt instruction with repeated disclaimers about the training setting. Do not claim official military adoption, verified operational authority or clinical competence without evidence.
 
+Write the handbook as a direct instruction manual. Do not include external citations, footnotes, bibliography pages, source panels or research commentary in `docs/` or generated assessment pages. Keep provenance, source currency, publication research and review evidence in canonical records, `research/` and `maintenance/`. Turn necessary operating limits into clear instructions; do not remove a safety condition merely to remove its citation. Internal links between instructions and assessment standards are permitted.
+
 ## Required sequence
 Infrastructure; syllabus; substantive handbook; assessments; publication research; gap analysis; stable release. Do not undertake comprehensive military publication research before the initial handbook and assessments are written. Afterwards prioritise current British, recent British, current US, recent US military publications, then other authoritative sources. Prefer official sources. Record title, identifier, issuer, edition/revision, date, current/superseded status, official URL, accessibility, copyright/licence, relevant sections, review status and gaps. Public access is not permission to reproduce. Compare training requirements, instructional methods and safety content against the handbook's defined scope. Preserve original publication titles, identifiers, quotations and historical records when applying editorial terminology changes.
 
@@ -11,7 +13,7 @@ Inspect current repository before editing. Validate builds and records, use mean
 
 ## Current development state
 
-The expanded manuscript and 40-record assessment baseline is commit `3d2d9bb`. The initial post-manuscript survey is in `research/publication-register.yaml`; comprehensive discovery and detailed comparison remain open. Continue from `docs/appendices/research-method.md` and `gap-analysis.md` rather than repeating the scaffold or assuming the survey is exhaustive. Preserve uncertainty and superseded editions. British originals not yet retrieved and failed US links remain explicit research tasks.
+The expanded manuscript and 40-record assessment baseline is commit `3d2d9bb`. The initial post-manuscript survey is in `research/publication-register.yaml`; comprehensive discovery and detailed comparison remain open. Continue from `research/research-method.md` and `gap-analysis.md` rather than repeating the scaffold or assuming the survey is exhaustive. Preserve uncertainty and superseded editions. British originals not yet retrieved and failed US links remain explicit research tasks.
 
 Run `python scripts/build_standards.py --check`, `python scripts/build_publications.py --check`, `python -m unittest discover -s tests -v` and `python -m mkdocs build --strict`. Regenerate the corresponding views after canonical edits. Keep the identifier ledger append-only and retain retired records as tombstones. A successful schema check cannot verify reviewer independence or clinical qualifications.
 

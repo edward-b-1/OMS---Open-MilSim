@@ -41,7 +41,7 @@ Commanders direct assigned tasks within the exercise instructions. Directing sta
 
 Consider the task, troops, terrain, conditions and available support. Identify what could prevent safe delivery. For each hazard, record who may be affected, existing controls, further action, the responsible appointment and the decision if the control fails. Include civilian access, slips and falls, missing soldiers, exposure, vehicle movements and communications gaps. Reassess when troops, area, task or forecast changes.
 
-The [HSE planning guidance](https://www.hse.gov.uk/event-safety/getting-started.htm) and [emergency-planning guidance](https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm) provide supporting frameworks. Apply them to the actual training circumstances and obtain competent advice where required.
+Rehearse the emergency arrangements before committing troops. Check access, communications, medical provision and the authority to suspend training. Obtain competent advice for unresolved planning requirements.
 
 Set decision points before departure, on arrival and during execution. Name the appointment monitoring conditions and the authority to modify or cancel. Suspend the affected activity if emergency access, personnel accounting or another essential control fails. Restore the control before restarting; exercise timings do not override it.
 

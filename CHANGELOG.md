@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### 0.3.2-dev.0
+
+- Present the handbook as direct instruction without external citations, bibliography pages or source panels.
+- Remove citation rendering from generated assessments and fitness tables while retaining canonical provenance.
+- Move research and publication-development material out of the handbook into separate repository directories.
+- Rewrite attributed safety advice as direct instructions and retain assessment authorisation, qualified supervision and numerical fitness targets.
+- Add regression coverage to keep external citations out of generated manual views.
+
 ### 0.3.1-dev.0
 
 - Adopt a professional military instructional voice throughout the current handbook, assessment administration and active competency records.

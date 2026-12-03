@@ -97,6 +97,16 @@ class RegistryIntegrityTests(unittest.TestCase):
                      "docs/00-physical-fitness/index.md"]:
             self.assertIn("Changed canonical benchmark target", outputs[self.root / name])
 
+    def test_manual_views_omit_external_citations_but_retain_provenance(self):
+        records = load_records(self.root)
+        record = next(r for r in records if r["id"] == "OMS-00-FIT-007")
+        self.assertTrue(record["references"])
+        self.assertTrue(record["benchmark"]["source_url"])
+        for text in generated_outputs(records, self.root).values():
+            self.assertNotIn("https://", text)
+            self.assertNotIn("### References", text)
+            self.assertNotIn("[Official source]", text)
+
 
 if __name__ == "__main__":
     unittest.main()

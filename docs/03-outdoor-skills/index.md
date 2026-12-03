@@ -26,7 +26,7 @@ Identify the map's scale, edition and coordinate system before measuring. At 1:2
 
 On a British National Grid map, read eastings then northings and include the two-letter grid square when sharing a full location. Four figures identify a 1 km square; six figures identify a 100 m square. Read within the square rather than rounding into the next one. An apparent precise coordinate is still limited by the accuracy of the map and observation. Read a location back when communicating it.
 
-Compare a map with visible features at a known point. Find paths, junctions, water and contour shapes using its legend. Never treat a map symbol as permission to enter land. Use the [Ordnance Survey map-reading guide](https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf) for worked examples of symbols, scale and grid references. Use a lawful local map or a self-created practice grid for teaching rather than copying copyrighted map extracts without permission.
+Compare a map with visible features at a known point. Find paths, junctions, water and contour shapes using its legend. Never treat a map symbol as permission to enter land. Practise interpreting symbols, scale and grid references on the map used for training. Use authorised maps or original practice grids.
 
 ## 3.6 Compass and digital navigation
 
@@ -38,7 +38,7 @@ A phone or GNSS receiver can help establish location, but battery, reception, se
 
 ## 3.7 Route cards and uncertainty
 
-Divide a route into legs between recognisable points. For each leg, record start and finish, path description, distance, ascent, estimated time, checkpoints, hazards and an alternative. Add departure and return arrangements, contacts and turnaround decisions. Check the forecast again at the agreed decision point. The [Met Office mountain forecast guide](https://weather.metoffice.gov.uk/guides/mountain/forecast) explains why upland conditions may differ from a nearby lowland forecast.
+Divide a route into legs between recognisable points. For each leg, record start and finish, path description, distance, ascent, estimated time, checkpoints, hazards and an alternative. Add departure and return arrangements, contacts and turnaround decisions. Check the forecast again at the agreed decision point. Use a forecast for the terrain and altitude of the route; do not rely solely on a nearby lowland forecast.
 
 An illustrative leg could follow a permitted path from a site entrance to a signed junction, then return by the same path. Confirm the junction from several features instead of accepting the first path that looks plausible. Supervised practice begins in easy, bounded terrain with an instructor able to intervene.
 
@@ -46,7 +46,7 @@ If uncertain, stop in a safe place and keep the group together. Compare the last
 
 ## 3.8 Shelter, food, water and hygiene routines
 
-Practise pitching shelter in benign conditions with permission. Inspect fabric, poles and lines, select ground clear of obvious overhead or flood hazards, and keep exits and paths clear. Do not cook or use combustion heaters inside enclosed shelters: carbon monoxide and fire are serious hazards. Follow the site and appliance instructions; use a no-cook meal when conditions or permission make cooking unsuitable. The [HSE gas safety advice](https://www.hse.gov.uk/gas/domestic/co.htm) describes carbon monoxide risks.
+Practise pitching shelter in benign conditions with permission. Inspect fabric, poles and lines, select ground clear of obvious overhead or flood hazards, and keep exits and paths clear. Do not cook or use combustion heaters inside enclosed shelters: carbon monoxide and fire are serious hazards. Follow the site and appliance instructions; use a no-cook meal when conditions or permission make cooking unsuitable.
 
 Pack familiar food in portions that can be reached during breaks and account for allergies and safe storage. Plan water resupply from known safe sources. Treatment devices have limitations; follow their instructions and obtain suitable outdoor instruction before relying on natural water. These chapters do not prescribe individual fluid or calorie targets.
 

@@ -6,7 +6,6 @@ theme:
 nav:
   - Home: index.md
   - Syllabus: syllabus.md
-  - Architecture: architecture.md
   - '0 – Physical Fitness': 00-physical-fitness/index.md
   - Infantry fitness benchmarks: 00-physical-fitness/benchmarks.md
   - '1 – Infantry Doctrine': 01-infantry-doctrine/index.md
@@ -18,14 +17,8 @@ nav:
   - '7 – Medical': 07-medical/index.md
   - Appendices:
       - Assessment administration: appendices/assessment-administration.md
-      - Assessment reference: appendices/assessments.md
+      - Assessment standards: appendices/assessments.md
       - Glossary: appendices/glossary.md
-      - References: appendices/references.md
-      - Publication register: appendices/publications.md
-      - Research method: appendices/research-method.md
-      - Gap analysis: appendices/gap-analysis.md
-      - Publication process: appendices/publication-process.md
-      - Review and release gates: appendices/release-checklist.md
   - Chapter assessments:
       - '0 – Physical Fitness': 00-physical-fitness/assessments.md
       - '1 – Infantry Doctrine': 01-infantry-doctrine/assessments.md

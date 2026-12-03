@@ -1,6 +1,6 @@
 # Assessment administration
 
-**Draft.** The YAML records define the requirements. This page defines how an adopting organisation administers them consistently. An OMS result is a scoped training record, not military accreditation or a clinical qualification.
+**Draft.** Apply the conditions and criteria in the assessment standards. Prepare the soldier, conduct the assessment consistently and retain enough evidence to support the result.
 
 ## Prepare
 
@@ -36,6 +36,6 @@ Store medical information separately from ordinary achievement records. Record o
 
 A second competent assessor should sample evidence and discuss disagreements before local adoption. Give soldiers a route to challenge a result with an assessor who was not responsible for the disputed decision. Record corrections without silently overwriting the original evidence. Repeat assessment after significant loss of practice, a relevant incident or a substantial change in the standard; OMS has not yet established universal expiry periods.
 
-## Chapter references
+## Chapter assessment standards
 
-Each chapter links to its generated assessment page. The [consolidated reference](assessments.md) contains the same generated requirements, including conditions and safety stops. Edit the canonical record and regenerate both views whenever a requirement changes.
+Use the assessment standards at the end of each chapter or the [consolidated assessment standards](assessments.md). Confirm the conditions, criteria and safety stops before starting. Record the exact standard and version used for each result.

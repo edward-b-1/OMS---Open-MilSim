@@ -1,14 +1,14 @@
 {
   "id": "OMS-00-FIT-006",
-  "title": "Distinguish British infantry fitness benchmarks",
+  "title": "Distinguish infantry fitness assessments",
   "chapter": 0,
   "status": "draft",
-  "version": "0.1.1",
-  "source_section": "00-physical-fitness/index.md#01-which-infantry-standard",
+  "version": "0.1.2",
+  "source_section": "00-physical-fitness/index.md#01-fitness-standards",
   "prerequisites": [],
   "learning_outcomes": [
     "Distinguish entry, trained-soldier and conditioning assessments",
-    "Identify the edition and limits of the published infantry benchmark"
+    "Identify the conditions required for a valid infantry fitness assessment"
   ],
   "conditions": "Use the cited official sources and a soldier training log. This knowledge/planning assessment does not award physical fitness achievement.",
   "assessment": {
@@ -16,10 +16,10 @@
     "criteria": [
       "Identifies RFT(E) as entry fitness and the Infantry/RAC GCC RFT(S) as the published trained-soldier benchmark",
       "Explains that SCA results do not replace RFT(S) performance",
-      "Uses the live Army role page and the identified GCC poster, states the verification date and identifies the unresolved current protocol"
+      "Explains that a complete assessment needs authorised test instructions and that missing or altered conditions prevent a full-standard result"
     ],
     "evidence": [
-      "Soldier's source comparison or training plan",
+      "Soldier explanation of test purposes and required assessment conditions",
       "Assessor notes against every criterion"
     ],
     "safety_stops": [

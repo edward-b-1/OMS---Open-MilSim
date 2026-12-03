@@ -6,7 +6,7 @@
 
 Markdown owns instructional prose. YAML competency records own learning outcomes, conditions and assessment criteria. The standards generator renders a consolidated reference and one assessment page per chapter. Generated files are committed for ordinary GitHub readers; CI checks for drift. Records point to specific instructional sections. This keeps assessment requirements out of independently maintained chapter text.
 
-Chapter 0 additionally contains a marked generated benchmark block. Its numerical targets, source information and protocol limits come from the competency records, as do the separate benchmark page and assessment views. Edit the prose outside the markers; regenerate after changing any benchmark. Retired criteria are excluded from current assessment pages while their original records remain reserved tombstones.
+Chapter 0 additionally contains a marked generated benchmark block. Its numerical targets and conduct instructions come from the competency records, as do the separate benchmark page and assessment views. Edit the prose outside the markers; regenerate after changing any benchmark. Retired records are excluded from manual pages while their original definitions remain reserved tombstones.
 
 ## 002 – Identifier lifecycle and review
 
@@ -18,4 +18,4 @@ Use Python, PyYAML, JSON Schema and MkDocs Material. Generate Markdown without a
 
 ## 004 – Evidence and deferred research
 
-Civilian safety and regulatory evidence can be consulted while drafting. Comprehensive military-publication discovery follows the first substantive manuscript and assessment set. Record source metadata, verification limits and gaps in a canonical YAML register; generate the reader-facing view. Link and paraphrase within scope; do not copy manuals or assume public access grants reuse rights.
+Civilian safety and regulatory evidence can be consulted while drafting. Comprehensive military-publication discovery follows the first substantive manuscript and assessment set. Record source metadata, verification limits and gaps in a canonical YAML register; generate its maintenance view in `research/`. Keep external citations, bibliographies and source commentary out of the instructional manual. Preserve provenance and review evidence in canonical records and research files. Do not copy manuals or assume public access grants reuse rights.

@@ -1,6 +1,6 @@
 # Chapter 4 – Cold Weather Training
 
-**Status: draft; clinical and outdoor specialist review required.**
+**Status: draft.**
 
 ## Clothing and equipment
 
@@ -43,13 +43,11 @@ These are decision prompts, not a diagnostic score. Do not wait for a certain te
 
 ## 4.8 Initial help and limits
 
-The [NHS hypothermia guidance](https://www.nhs.uk/conditions/hypothermia/) treats suspected hypothermia as an emergency. Protect from the ground and weather, get help, replace wet clothing with dry covering in shelter where feasible, and stay with the person. Avoid hot baths, rubbing and alcohol. Monitor breathing and follow the emergency call handler. Do not give food or drink to anyone unable to swallow safely.
+Treat suspected hypothermia as a medical emergency. Protect from the ground and weather, get help, replace wet clothing with dry covering in shelter where feasible, and stay with the person. Avoid hot baths, rubbing and alcohol. Monitor breathing and follow the emergency call handler. Do not give food or drink to anyone unable to swallow safely.
 
-The [NHS frostbite guidance](https://www.nhs.uk/conditions/frostbite/) supports prompt medical help and protection from further cold. Hard frozen skin, blistering or loss of feeling needs urgent escalation. Do not experiment with thawing, rubbing or direct heat during a training exercise. Qualified review must establish evacuation and rewarming arrangements before cold-weather training begins.
+Obtain prompt medical help for suspected frostbite and protect the casualty from further cold. Hard frozen skin, blistering or loss of feeling needs urgent escalation. Do not experiment with thawing, rubbing or direct heat during a training exercise. Qualified review must establish evacuation and rewarming arrangements before cold-weather training begins.
 
-Non-freezing cold injury concerns prolonged cold/wet exposure without tissue freezing. Persistent sensory changes or pain after such exposure need medical assessment. Do not use an ordinary blister routine or a rapid-heating experiment as a substitute. The detailed evidence and response pathway for this topic remains a specific clinical review item in the gap analysis.
-
-For the deferred specialist comparison, use [TB MED 508 dated 9 February 2026](https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45918-TB_MED_508-000-WEB-1.pdf), particularly chapter 5, alongside the British [JSP 375 cold-injury chapter and annexes](https://www.gov.uk/government/publications/management-of-health-and-safety-in-defence-arrangements-jsp-375-volume-1-chapter-42). The new US bulletin supersedes the 2005 edition. It is a military medical reference, not a soldier treatment authorisation.
+Non-freezing cold injury concerns prolonged cold/wet exposure without tissue freezing. Persistent sensory changes or pain after such exposure need medical assessment. Do not use an ordinary blister routine or a rapid-heating experiment as a substitute.
 
 ## 4.9 Safe teaching exercise
 
@@ -59,4 +57,4 @@ Use a mannequin, written cards or spoken descriptions. No soldier should become 
 
 ## Assessment
 
-Use the [chapter 4 assessment standards](assessments.md). Clinical and outdoor specialist review is required before adoption.
+Use the [chapter 4 assessment standards](assessments.md).

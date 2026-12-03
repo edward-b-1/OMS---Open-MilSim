@@ -1,6 +1,6 @@
 # Draft review and release gates
 
-Current development version: **0.2.0-dev.0**. No stable release has been approved.
+Current development version: **0.3.2-dev.0**. No stable release has been approved.
 
 - [ ] Independent editorial and instructional review across all eight chapters.
 - [ ] Qualified clinical review of chapters 4, 5 and 7 and all associated assessment criteria.
