@@ -1,6 +1,6 @@
 # Open MilSim handbook
 
-**Development draft.** This handbook supports safe, lawful, organisation-independent physical recreational MilSim. Chapters 0–7 retain permanent numbering. It is not a military qualification or a substitute for accredited first-aid instruction.
+**Development draft.** OMS is a rigorous, transferable competency framework for physical MilSim. It combines instruction, practical exercises and measurable assessment. Independent organisations may adopt the framework and maintain records of achievement. External recognition and professional accreditation are separate matters; OMS does not claim either at present.
 
 ## Syllabus
 
@@ -12,3 +12,7 @@
 - [Chapter 5 – Hot Weather Training](05-hot-weather/index.md)
 - [Chapter 6 – Communications](06-communications/index.md)
 - [Chapter 7 – Medical](07-medical/index.md)
+
+## Using this handbook
+
+Study the instructional material, practise under appropriate supervision, then undertake the corresponding assessment. Record the competency identifier, version, assessor, date, evidence and result. A completed assessment is not evidence of competence outside its defined scope. Stop any exercise when safety is compromised.

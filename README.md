@@ -1,9 +1,11 @@
 # OMS – Open MilSim
 
-An open-source, organisation-independent handbook and competency standard for physical recreational military simulation.
+An open-source, independent training handbook and competency standard for physical military simulation.
 
-**Status:** pre-release development; all training content is draft until reviewed.
+OMS aims to establish rigorous, transferable knowledge and practical competency through structured instruction, observable assessment and independent review. Adopting organisations may administer OMS assessments and record achievement against a specified version of the standard. OMS certification does not itself confer statutory authority, military accreditation or professional medical registration.
 
-OMS covers physical fitness, conceptual infantry doctrine and recreational simulation, organisation and leadership, outdoor skills, cold weather, hot weather, communications and civilian first aid. It is not a qualification for real-world combat or professional medical practice.
+**Status: development draft.** Content is not an established standard until independently reviewed and formally adopted.
 
-Documentation: CC BY-SA 4.0. Software: MIT. British English and SI units. See the forthcoming handbook, contribution guidelines and roadmap.
+See [the handbook](docs/index.md), [roadmap](ROADMAP.md), [contribution process](CONTRIBUTING.md) and [project instructions](AGENTS.md).
+
+Documentation: CC BY-SA 4.0. Software: MIT. British English and SI units.
