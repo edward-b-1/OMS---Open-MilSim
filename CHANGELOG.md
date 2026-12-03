@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### 0.3.1-dev.0
+
+- Adopt a professional military instructional voice throughout the current handbook, assessment administration and active competency records.
+- Rewrite doctrine and leadership around soldiers, commanders, orders, appointments, directing staff, nominal rolls and after-action reviews.
+- Update persistent project and contribution instructions to retain the soldier-training orientation.
+- Increment active record patch versions for editorial revisions; preserve permanent IDs, retired definitions, published source metadata, fitness targets and clinical requirements.
+
 ### 0.3.0-dev.0
 
 - Delete the rejected Chapter 0 manuscript in a standalone commit, then replace it with British infantry RFT(E) and published GCC RFT(S) benchmarks.

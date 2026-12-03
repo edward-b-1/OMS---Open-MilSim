@@ -3,7 +3,7 @@
   "title": "Meet the published Infantry/RAC load-carriage benchmark",
   "chapter": 0,
   "status": "draft",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "source_section": "00-physical-fitness/index.md#03-trained-infantry-load-carriage-and-repeated-work",
   "prerequisites": [
     "OMS-00-FIT-006"
@@ -11,7 +11,7 @@
   "learning_outcomes": [
     "Demonstrate both parts of the published infantry load-carriage benchmark"
   ],
-  "conditions": "Qualified physical-training and safety review, appropriate participant screening and progressive preparation are required before use. Verify and retain the complete current protocol, equipment and conditions before awarding a benchmark result. No substitutions may be counted as equivalent.",
+  "conditions": "Qualified physical-training and safety review, appropriate soldier screening and progressive preparation are required before use. Verify and retain the complete current protocol, equipment and conditions before awarding a benchmark result. No substitutions may be counted as equivalent.",
   "assessment": {
     "method": "practical",
     "criteria": [
@@ -20,8 +20,8 @@
       "Identifies any substitution or incomplete protocol and withholds a full benchmark result"
     ],
     "evidence": [
-      "Assessor-signed event sheet with actual measured results for every target",
-      "Verified protocol/source revision, equipment and calibration, participant preparation, conditions and any stop or invalid attempt"
+      "Assessor-signed test sheet with actual measured results for every target",
+      "Verified protocol/source revision, equipment and calibration, soldier preparation, conditions and any stop or invalid attempt"
     ],
     "safety_stops": [
       "Stop for pain, collapse, unusual breathing, confusion, loss of safe technique, unsafe environmental conditions or withdrawal of consent",

@@ -1,5 +1,7 @@
 # Contributing
 
+Write in the voice of a military training manual. Address soldiers, state the required task and standard, and use established training language: commanders, orders, appointments, directing staff, exercises and after-action reviews. Keep instructions direct and specific. Preserve source terminology in publication titles and quotations, and retain technical distinctions such as casualty simulation and actual emergencies. Editorial changes must not alter a fitness target, assessment requirement or clinical instruction without an explicit, evidenced substantive change.
+
 Open an issue for substantive proposals. Submit focused pull requests explaining scope, evidence, licensing and affected competency IDs. Authors must not self-certify independent review. Reviewers should record competence, date, evidence and unresolved objections. Medical and safety content needs qualified review. Avoid reproducing third-party text without permission. Never renumber existing competency IDs. Run python scripts/build_standards.py and mkdocs build --strict before submission.
 
 Use `python scripts/build_standards.py --check` and `python -m unittest discover -s tests -v` to verify record integrity and committed generated output. Update the append-only identifier ledger when allocating or retiring records. State the old and new record versions for requirement changes; keep historical results interpretable. See the [assessment administration](docs/appendices/assessment-administration.md) and [release gates](docs/appendices/release-checklist.md).

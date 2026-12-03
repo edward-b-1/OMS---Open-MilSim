@@ -3,14 +3,14 @@
   "title": "Distinguish British infantry fitness benchmarks",
   "chapter": 0,
   "status": "draft",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "source_section": "00-physical-fitness/index.md#01-which-infantry-standard",
   "prerequisites": [],
   "learning_outcomes": [
     "Distinguish entry, trained-soldier and conditioning assessments",
     "Identify the edition and limits of the published infantry benchmark"
   ],
-  "conditions": "Use the cited official sources and a participant training log. This knowledge/planning assessment does not award physical fitness achievement.",
+  "conditions": "Use the cited official sources and a soldier training log. This knowledge/planning assessment does not award physical fitness achievement.",
   "assessment": {
     "method": "oral",
     "criteria": [
@@ -19,7 +19,7 @@
       "Uses the live Army role page and the identified GCC poster, states the verification date and identifies the unresolved current protocol"
     ],
     "evidence": [
-      "Participant's source comparison or training plan",
+      "Soldier's source comparison or training plan",
       "Assessor notes against every criterion"
     ],
     "safety_stops": [

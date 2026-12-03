@@ -145,7 +145,7 @@ def render_record(record, chapter_view=False):
         *["- " + value for value in assessment["safety_stops"]], "",
         "### References", "",
         *([f"- [Source {i}]({url})" for i, url in enumerate(record["references"], 1)]
-          or ["No external source claimed; original recreational teaching design."]), "",
+          or ["No external source claimed; original training exercise design."]), "",
         "**Review:** " + ("Recorded; inspect the canonical review evidence."
                          if record["review"] else "Independent review outstanding."), "",
     ]

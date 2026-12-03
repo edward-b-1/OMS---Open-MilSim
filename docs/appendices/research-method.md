@@ -25,7 +25,7 @@ This is an initial cross-chapter survey, not an exhaustive catalogue or a comple
 - Verify active APD catalogue/amendment status for US fitness, training, leadership, navigation, field hygiene and radio candidates. Official hosting alone does not prove currency.
 - Retrieve TC 3-25.26 and the indexed registry PDFs whose direct fetch failed, then identify precise relevant sections.
 - Inspect JSP 375 cold and heat annexes individually, including edition, rights, accessibility and clinical applicability; an umbrella chapter entry is not a review of every annex.
-- Complete specialist comparison of current cold/wet injury, heat illness, injury prevention, first-aid scope and event provision.
+- Complete specialist comparison of current cold/wet injury, heat illness, injury prevention, first-aid scope and exercise provision.
 
 ## Rights and evidence handling
 

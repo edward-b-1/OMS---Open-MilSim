@@ -2,15 +2,15 @@
 
 **Status: draft.**
 
-## Maps and recreational land navigation
+## Maps and land navigation
 
 A topographic map represents terrain using symbols, contour lines and a scale. Contours connect points of equal elevation; closely spaced lines indicate steeper ground. On a 1:25,000 map, 1 cm represents 250 m on the ground. Grid references identify locations; read eastings before northings on a conventional British National Grid map. Check map legend, datum and coordinate system before sharing locations.
 
-Plan a lawful walking route using paths, landmarks, distance, ascent, daylight and expected conditions. Identify alternatives and turnaround points. Carry a paper map or independent navigation backup. If uncertain of position, stop, consult the map and known landmarks, and avoid wandering into unfamiliar hazardous terrain. Inform a responsible contact of route and expected return.
+Plan the training route using terrain, landmarks, distance, ascent, daylight and expected conditions. Confirm the authorised area, checkpoints, alternatives and turnaround decisions. Carry a paper map or independent navigation backup. If uncertain of position, halt, consult the map and known features, and report the uncertainty. Brief control on the route and expected return.
 
 ## Shelter and weather
 
-Check the forecast and local warnings before departure. Consider wind, precipitation, visibility and terrain exposure. Choose permitted shelter sites away from flood channels, unstable trees, steep slopes and obvious hazards. A waterproof outer layer and dry insulation are important even on short outings. Leave no trace and comply with landowner restrictions.
+Check the forecast and local warnings before moving. Consider wind, precipitation, visibility and terrain exposure. Select shelter sites inside the authorised area, clear of flood channels, unstable trees, steep slopes and other hazards. Carry waterproof protection and dry insulation even for short training serials. Restore the site and comply with land-use restrictions.
 
 ## Hydration and food
 

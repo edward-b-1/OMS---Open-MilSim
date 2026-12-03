@@ -3,7 +3,7 @@
   "title": "Respond to a simulated heat welfare concern",
   "chapter": 5,
   "status": "draft",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "source_section": "05-hot-weather/index.md#58-rehearsal-and-follow-up",
   "prerequisites": [],
   "learning_outcomes": [
@@ -15,14 +15,14 @@
     "criteria": [
       "Stops activity on the supplied illness report and arranges a cooler place and assistance",
       "Escalates immediately when the facilitator adds confusion",
-      "Hands over observed facts and does not clear the participant to resume activity"
+      "Hands over observed facts and does not clear the soldier to resume activity"
     ],
     "evidence": [
       "Assessor notes recording the response or observation against every criterion",
       "Retained plan, log or scenario sheet where the task produces one"
     ],
     "safety_stops": [
-      "Stop for real illness, unsafe exposure, attempted treatment on a volunteer or confusion between simulation and a real emergency"
+      "Stop for real illness, unsafe exposure, attempted treatment on a casualty actor or confusion between simulation and a real emergency"
     ]
   },
   "references": [

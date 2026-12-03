@@ -1,9 +1,9 @@
 {
   "id": "OMS-06-COM-004",
-  "title": "Inspect and allocate event communications equipment",
+  "title": "Inspect and allocate exercise communications equipment",
   "chapter": 6,
   "status": "draft",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "source_section": "06-communications/index.md#67-selecting-and-checking-equipment",
   "prerequisites": [
     "OMS-06-COM-003"
@@ -11,7 +11,7 @@
   "learning_outcomes": [
     "Check equipment and maintain an allocation record"
   ],
-  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
   "assessment": {
     "method": "practical",
     "criteria": [

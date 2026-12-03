@@ -1,15 +1,15 @@
 {
   "id": "OMS-02-LDR-003",
-  "title": "Run a factual event review",
+  "title": "Conduct a factual after-action review",
   "chapter": 2,
   "status": "draft",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "source_section": "02-organisation-leadership/index.md#210-review-and-improvement",
   "prerequisites": [],
   "learning_outcomes": [
     "Turn observations into assigned improvements"
   ],
-  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
   "assessment": {
     "method": "mixed",
     "criteria": [

@@ -3,7 +3,7 @@
   "title": "Plan water and welfare access",
   "chapter": 5,
   "status": "draft",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "source_section": "05-hot-weather/index.md#56-water-food-and-welfare-access",
   "prerequisites": [],
   "learning_outcomes": [
@@ -14,7 +14,7 @@
     "method": "written",
     "criteria": [
       "Provides an accessible supply, safe refill and contingency for a failed refill point",
-      "Includes shaded breaks and observation of withdrawn participants",
+      "Includes shaded breaks and observation of withdrawn soldiers",
       "Rejects forced fixed-volume drinking or an unreviewed salt schedule"
     ],
     "evidence": [
@@ -22,7 +22,7 @@
       "Retained plan, log or scenario sheet where the task produces one"
     ],
     "safety_stops": [
-      "Stop for real illness, unsafe exposure, attempted treatment on a volunteer or confusion between simulation and a real emergency"
+      "Stop for real illness, unsafe exposure, attempted treatment on a casualty actor or confusion between simulation and a real emergency"
     ]
   },
   "references": [

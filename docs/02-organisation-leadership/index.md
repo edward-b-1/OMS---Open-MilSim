@@ -1,66 +1,66 @@
 # Chapter 2 – Organisation and Leadership
 
-**Status: draft.**
+**Status: draft.** Effective command requires clear orders, defined responsibilities, accurate personnel accounting and disciplined follow-up.
 
 ## Roles and responsibilities
 
-Assign a responsible event organiser, group leaders, a welfare contact and a communications contact where appropriate. A role description should identify its responsibilities, limits, reporting arrangements and substitute. Avoid concentrating all safety responsibilities in one person without backup.
+Appoint an exercise director, commanders, directing staff and the medical, welfare and communications appointments required for the training. Define each appointment's responsibilities, limits, reporting arrangements and deputy. Ensure that deputies have the information and access needed to act. Do not depend on one individual for every essential control.
 
 ## Leadership principles
 
-Give clear instructions, explain their purpose, check understanding and invite participants to report uncertainty. Delegation transfers a task, not the leader's responsibility for appropriate oversight. Respectful correction is more effective than humiliation. Any participant must be able to raise a safety concern without penalty.
+Give clear orders, explain their purpose and check understanding. Soldiers must be able to report uncertainty and safety concerns promptly. Delegating a task requires appropriate oversight and confirmation of completion. Correct errors clearly and professionally; humiliation does not improve the standard of instruction.
 
 ## Administration and accountability
 
-Maintain a participant register, consent and emergency contact arrangements, attendance checks and an incident reporting procedure. Collect only necessary personal data and restrict access. Conduct headcounts at departure, arrival, planned breaks and after changes in group membership. Missing participants require immediate escalation according to the event's emergency plan.
+Maintain a current nominal roll, relevant consent and emergency-contact arrangements, and an incident-reporting procedure. Collect only necessary personal information and restrict access. Account for soldiers at departure, arrival, checks and changes of grouping. Escalate a missing soldier under the emergency plan without waiting for the exercise task to finish.
 
-## Event planning
+## Exercise planning
 
-Define the objective, site permission, access arrangements, expected attendance, duration, equipment requirements, weather limits, transport and emergency arrangements. Identify hazards, assign controls and name the person responsible for each. Brief the group before starting. Confirm the emergency rendezvous and how emergency services can reach it. Cancel or modify the event if critical controls cannot be maintained.
+Define the training aim, land permissions, access, troops, duration, equipment, weather limits, transport and medical provision. Identify hazards, controls, responsible appointments and decisions if a control fails. Brief soldiers before starting. Confirm the emergency rendezvous, access route and means of opening gates. Modify or cancel training if essential controls cannot be maintained.
 
 ## Review
 
-After an event, compare intended and actual outcomes. Record what happened, contributing factors, corrective actions, owners and deadlines. Separate observations from interpretations and protect confidential information.
+Compare intended and actual outcomes after training. Record what happened, contributing factors, corrective actions, owners and deadlines. Separate observations from interpretations and protect confidential information.
 
-## 2.6 A workable role structure
+## 2.6 Command and staff appointments
 
-For a small recreational day, publish a short responsibility table. Identify who can start or stop activity, who manages the site relationship, who holds the attendance record, who coordinates first-aid provision and who checks communications. One person may hold several roles when appropriate, but name a deputy for absence or incapacity. Confirm the deputy has the information and access needed to act.
+Publish the exercise command and control arrangements. Soldiers must know who can start or stop training, who controls the area, who maintains the nominal roll and who coordinates medical provision and communications. One individual may hold several appointments where appropriate, but absence or incapacity must not leave an essential function uncovered.
 
-| Role | Decision and handover information |
+| Appointment | Responsibility and handover information |
 | --- | --- |
-| Event organiser | Permissions, scope, cancellation decision and emergency plan |
-| Marshal or safety official | Rule briefing, boundaries, stop and restart decision |
-| Group leader | Named members, activity task, welfare checks and reporting |
-| Administration contact | Arrival/departure changes, emergency contacts and records |
-| First-aid lead | Provision, equipment, access and escalation arrangements |
-| Communications contact | Authorised equipment, checks and fallback |
+| Exercise director | Authority, scope, land permissions, cancellation and emergency plan |
+| Directing staff / safety officer | Instructions, boundaries, cease-training and restart decisions |
+| Commander | Named soldiers, assigned task, welfare checks and reporting |
+| Administration appointment | Nominal roll, arrivals, departures, transfers and controlled records |
+| Medical lead | Qualified provision, equipment, access and escalation |
+| Communications appointment | Authorised equipment, checks and fallback |
 
-A fictional commander may coordinate scenario tasks but must defer to the actual safety roles. Hand over explicitly when a role changes: current attendance, outstanding concerns, next check and means of contact. Ask the recipient to repeat the information that matters.
+Commanders direct assigned tasks within the exercise instructions. Directing staff and safety appointments control the conduct of training. When an appointment changes, hand over current personnel, outstanding tasks and concerns, the next check and contact arrangements. Obtain confirmation from the incoming appointment holder.
 
-## 2.7 Planning from uncertainty
+## 2.7 Planning under uncertainty
 
-Start with the activity and people, then identify what could prevent safe delivery. For each hazard, record who may be affected, existing controls, further action, owner and the decision if the control fails. Consider public access, slips, lost participants, weather exposure, vehicle movements and communication gaps. Revisit the plan when attendance, location or forecast changes.
+Consider the task, troops, terrain, conditions and available support. Identify what could prevent safe delivery. For each hazard, record who may be affected, existing controls, further action, the responsible appointment and the decision if the control fails. Include civilian access, slips and falls, missing soldiers, exposure, vehicle movements and communications gaps. Reassess when troops, area, task or forecast changes.
 
-The [HSE event guidance](https://www.hse.gov.uk/event-safety/getting-started.htm) provides a planning framework; the [emergency planning guidance](https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm) addresses proportionate arrangements. Their relevance does not establish that a particular event meets every legal duty. Obtain appropriate local advice for the event's circumstances.
+The [HSE planning guidance](https://www.hse.gov.uk/event-safety/getting-started.htm) and [emergency-planning guidance](https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm) provide supporting frameworks. Apply them to the actual training circumstances and obtain competent advice where required.
 
-Set decision points before departure, on arrival and during the activity. Name who monitors conditions and who may cancel. If an essential control such as emergency access or accountable attendance fails, suspend the affected activity until it is restored. Do not let sunk costs or scenario deadlines replace the decision process.
+Set decision points before departure, on arrival and during execution. Name the appointment monitoring conditions and the authority to modify or cancel. Suspend the affected activity if emergency access, personnel accounting or another essential control fails. Restore the control before restarting; exercise timings do not override it.
 
-## 2.8 Briefing and accountability in practice
+## 2.8 Orders and personnel accounting
 
-Give a brief in a place where everyone can hear. Explain purpose, route or area, expected duration, role allocation, equipment, welfare, stop procedure, emergency contact and return arrangements. Ask individuals to explain the stop signal and their next action rather than asking only whether everyone understands. Offer private discussion of adjustments.
+Deliver orders where every soldier can hear. Cover the aim, task, area or route, timings, grouping, appointments, equipment, welfare, communications, emergency arrangements and return instructions. Check understanding by requiring soldiers to explain their own task and the cease-training response. Resolve individual restrictions or adjustments privately.
 
-Use a single current attendance list. Record arrivals, group transfers and departures with times and the responsible contact. At a checkpoint, reconcile names against the list rather than relying only on a count: an extra person and a missing person can otherwise cancel numerically. If someone is unaccounted for, stop relevant activity, establish the last confirmed information and escalate under the emergency plan. Do not improvise an unsupervised search that creates more missing participants.
+Use one current nominal roll. Record arrivals, transfers and departures with times and the responsible appointment. Reconcile names rather than relying only on a headcount: an extra soldier and a missing soldier can produce the expected total. When someone is unaccounted for, stop relevant training, establish the last confirmed information and activate the emergency plan. Do not improvise an unsupervised search that creates additional missing personnel.
 
-## 2.9 A tabletop incident and handover
+## 2.9 Incident rehearsal and handover
 
-Practise a scenario in which a group misses its return check and radio contact fails. The facilitator supplies updates only when requested. Participants must identify who is missing, the last known location, relevant hazards, available contacts and the escalation decision. Mark all calls as simulated. Discuss how poor reception, an out-of-date list or an unclear return time affected the response.
+Rehearse a missed return check combined with loss of radio contact. Directing staff issue information as the exercise develops. Soldiers must establish who is missing, the last confirmed location, hazards, available contacts and the escalation decision. Clearly identify practice calls as exercise traffic. Examine how an inaccurate nominal roll, poor reception or an unclear return time affected the response.
 
-Prepare a factual handover: what happened, when and where; people affected; current condition or uncertainty; actions already taken; hazards; resources needed; and who is coordinating. Keep speculation separate. After an actual incident, preserve records, protect privacy and follow the organisation's reporting arrangements. Offer support to those affected.
+Give a factual handover: what happened, when and where; personnel affected; their observed condition or remaining uncertainty; action already taken; hazards; support required; and the coordinating appointment. Keep speculation separate. After an actual incident, preserve records, protect privacy and follow reporting arrangements. Arrange support for affected soldiers.
 
 ## 2.10 Review and improvement
 
-Hold a short review while memories are fresh. Ask what was intended, what was observed, why the difference matters and what will change. Assign an owner and review date to each action. At the next event, check whether the action worked. Use anonymised learning examples for the wider community and retain sensitive incident details under controlled access.
+Conduct an after-action review while the evidence is fresh. Establish what was intended, what was observed, why the difference matters and what will change. Give each corrective action an owner and review date. Check at the next training serial whether the action worked. Share anonymised lessons while retaining sensitive incident details under controlled access.
 
 ## Assessment
 
-Use the [chapter 2 assessment standards](assessments.md) for briefing, planning, accountability and review.
+Use the [chapter 2 assessment standards](assessments.md) for orders, planning, accountability, handover and review.

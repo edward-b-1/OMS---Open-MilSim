@@ -6,7 +6,7 @@ Current development version: **0.2.0-dev.0**. No stable release has been approve
 - [ ] Qualified clinical review of chapters 4, 5 and 7 and all associated assessment criteria.
 - [ ] Fitness and outdoor specialist review, including numerical tolerances and adaptations.
 - [ ] Current jurisdiction-specific radio review and equipment checks.
-- [ ] Trial teaching and assessment with informed participants; record moderation and accessibility findings.
+- [ ] Trial teaching and assessment with informed soldiers; record moderation and accessibility findings.
 - [ ] Resolve publication-register uncertainties and complete the scoped gap analysis.
 - [ ] Verify provenance, attribution and permissions for every externally sourced asset or quotation.
 - [ ] Confirm software and documentation licence boundaries.

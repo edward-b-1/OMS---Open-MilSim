@@ -1,10 +1,10 @@
 # Chapter 0 – Physical Fitness
 
-**Draft, 0.3.0-dev.0. Source check: 3 December 2026.** This chapter uses the British Army's published infantry fitness benchmarks: the regular infantry Role Fitness Test (Entry), RFT(E), as the entry threshold, and the Infantry/Royal Armoured Corps Ground Close Combat Role Fitness Test (Soldier), GCC RFT(S), as the trained-soldier benchmark. The numerical requirements are in the [generated infantry benchmark tables](benchmarks.md), drawn from canonical competency records.
+**Draft, 0.3.1-dev.0. Source check: 3 December 2026.** This chapter uses the British Army's published infantry fitness benchmarks: the regular infantry Role Fitness Test (Entry), RFT(E), as the entry threshold, and the Infantry/Royal Armoured Corps Ground Close Combat Role Fitness Test (Soldier), GCC RFT(S), as the trained-soldier benchmark. The numerical requirements are in the [generated infantry benchmark tables](benchmarks.md), drawn from canonical competency records.
 
 ## 0.1 Which infantry standard?
 
-Fitness for infantry employment includes aerobic endurance, strength, power and the ability to sustain work while carrying equipment. A running time alone does not establish infantry fitness. OMS therefore uses the published infantry task battery as its reference, rather than inventing a general-wellness test.
+Soldiering and wartime fighting demand aerobic endurance, strength, power and the ability to sustain work while carrying equipment. A running time alone does not establish infantry fitness. Use the published infantry task battery to assess these demands.
 
 | Assessment | Purpose | Use in this chapter |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ There is an important currency limit. The GCC poster describes the introduction 
 
 Use the [entry benchmark](benchmarks.md#oms-00-fit-007) and the Army's [current assessment instructions](https://jobs.army.mod.uk/how-to-join/can-i-apply/fitness/). These specify a calibrated mid-thigh pull, a seated medicine-ball throw and a continuous run. Measure and record all three; success in one does not compensate for falling below another.
 
-The mid-thigh pull is an isometric force test. The bar remains fixed while the participant pulls against a measuring device. A published score expressed in kg on the test display is not a prescription to deadlift a barbell of that mass. Record the instrument, calibration, units and bar setting. For the throw, record the actual ball mass, seated position, attempts and measured distance. For the run, verify the flat course distance and record the elapsed time, surface and conditions. Do not estimate distance from an unverified phone trace.
+The mid-thigh pull is an isometric force test. The bar remains fixed while the soldier pulls against a measuring device. A published score expressed in kg on the test display is not a prescription to deadlift a barbell of that mass. Record the instrument, calibration, units and bar setting. For the throw, record the actual ball mass, seated position, attempts and measured distance. For the run, verify the flat course distance and record the elapsed time, surface and conditions. Do not estimate distance from an unverified phone trace.
 
 The regular infantry figures are the preparatory profile used here. The role page separately displays Reserve pull/throw figures; do not mix those with the regular profile. Officer, Parachute Regiment and historical bleep-test standards are separate profiles. An old recruitment Q&A is not authority to replace the live role page's soldier run requirement.
 
@@ -102,7 +102,7 @@ Practise the component skills with manageable resistance before rehearsing a who
 
 ## 0.5 Injury prevention, recovery and assessment conditions
 
-Military fitness standards sit inside a system of screening, progressive training, qualified PT staff and medical support. Recreational adoption needs its own competent provision. A numerical target does not establish that a particular participant can safely attempt it today.
+Military fitness standards sit inside a system of screening, progressive training, qualified PT staff and medical support. Implementation in training needs its own competent provision. A numerical target does not establish that a particular soldier can safely attempt it today.
 
 Inspect the route and equipment, verify the weather controls and brief the stopping procedure before each practical assessment. Use the cold and heat arrangements in chapters 4 and 5. In [research by British Army health/performance staff](https://pubmed.ncbi.nlm.nih.gov/40404303/), the transition between load-carriage stages was extended to manage thermal strain. That finding demonstrates why the poster alone is insufficient for administering the test; it is not permission to choose a local rest period and claim full protocol equivalence.
 
@@ -112,7 +112,7 @@ Build-up training, suitable equipment and competent technique instruction are ce
 
 Use the [chapter assessment records](assessments.md). The entry profile and trained-infantry profile are separate results. A trained-infantry benchmark result requires both the load-carriage and remaining-task records; an entry pass or a plan is not an equivalent substitute. Record actual measurements, source version, protocol, equipment, assessor and conditions. All criteria must be met; do not average results across events.
 
-The practical benchmark records remain draft and require protocol verification and qualified approval before use. Where the complete protocol has not been verified, record component training measurements without awarding a full benchmark pass. Any recreational substitution must be identified explicitly. An OMS record is not an Army-issued qualification.
+The practical benchmark records remain draft and require protocol verification and qualified approval before use. Where the complete protocol has not been verified, record component training measurements without awarding a full benchmark pass. Any training substitution must be identified explicitly. An OMS record is not an Army-issued qualification.
 
 ## Retired competencies
 

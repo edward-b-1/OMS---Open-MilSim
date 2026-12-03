@@ -172,7 +172,7 @@ Verification evidence: [Official evidence 1](https://questions-statements.parlia
 
 - Qualified comparison of workload controls and individual opt-out arrangements remains necessary; do not import military work/rest tables.
 
-**Notes:** Scope: recreational education, administration and safety only. No combat procedures adopted.
+**Notes:** Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review.
 
 Verification evidence: [Official evidence 1](https://www.gov.uk/government/publications/jsp-375-review-programme-and-feedback-form), [Official evidence 2](https://www.gov.uk/government/publications/management-of-health-and-safety-in-defence-arrangements-jsp-375-volume-1-chapter-41)
 
@@ -240,9 +240,9 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 ### Identified gaps and proposed comparison
 
-- Confirm event-specific first-aid provision with a competent provider; military trauma training must not be assumed equivalent to civilian first aid.
+- Confirm exercise-specific first-aid provision with a competent provider; military trauma training must not be assumed equivalent to civilian first aid.
 
-**Notes:** Scope: recreational education, administration and safety only. No combat procedures adopted.
+**Notes:** Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review.
 
 Verification evidence: [Official evidence 1](https://www.gov.uk/government/publications/jsp-375-health-and-safety-handbook-volume-2)
 
@@ -277,7 +277,7 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 - Add a reusable event risk assessment example and verify treatment of public access and changed conditions.
 
-**Notes:** Scope: recreational education, administration and safety only. No combat procedures adopted.
+**Notes:** Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review.
 
 Verification evidence: [Official evidence 1](https://www.gov.uk/government/publications/jsp-375-health-and-safety-handbook-volume-2)
 
@@ -344,9 +344,9 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 ### Identified gaps and proposed comparison
 
-- A recreational safeguarding and complaints framework needs specialist review; Defence supervisory rules cannot simply be transplanted.
+- A training safeguarding and complaints framework needs specialist review; Defence supervisory rules cannot simply be transplanted.
 
-**Notes:** Scope: recreational education, administration and safety only. No combat procedures adopted.
+**Notes:** Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review.
 
 Verification evidence: [Official evidence 1](https://www.gov.uk/government/publications/jsp-822-governance-and-management-of-defence-individual-training-education-and-skills)
 
@@ -380,7 +380,7 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 - Chapter 1 needs independently checked, precisely attributed historical examples; operational methods remain outside scope.
 
-**Notes:** Scope: recreational education, administration and safety only. No combat procedures adopted.
+**Notes:** Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review.
 
 Verification evidence: [Official evidence 1](https://www.gov.uk/government/publications/uk-defence-doctrine-jdp-0-01)
 
@@ -411,9 +411,9 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 ### Identified gaps and proposed comparison
 
-- Verify current edition and select recreational leadership examples before adding source-specific teaching.
+- Verify current edition and select training leadership examples before adding source-specific teaching.
 
-**Notes:** Scope: recreational education, administration and safety only. No combat procedures adopted.
+**Notes:** Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review.
 
 Verification evidence: [Official evidence 1](https://www.army.mod.uk/support-and-training/our-schools-and-colleges/centre-for-army-leadership/army-leadership-publications)
 
@@ -480,7 +480,7 @@ Verification evidence: [Official evidence 1](https://www.army.mod.uk/support-and
 
 - Use to identify original doctrine and contextual examples after independent review; no case-study tactics imported.
 
-**Notes:** Scope: recreational education, administration and safety only. No combat procedures adopted.
+**Notes:** Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review.
 
 Verification evidence: [Official evidence 1](https://www.army.mod.uk/support-and-training/our-schools-and-colleges/centre-for-army-leadership/centre-for-army-leadership-research-institute/cal-research-publications/mission-command-and-leadership-on-operations-since-1991/)
 
@@ -609,7 +609,7 @@ Verification evidence: [Official evidence 1](https://www.gov.uk/government/publi
 
 - Avoid using an old search result instead of the October 2026 edition.
 
-**Notes:** Scope: recreational education, administration and safety only. No combat procedures adopted.
+**Notes:** Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review.
 
 Verification evidence: [Official evidence 1](https://assets.publishing.service.gov.uk/media/66f42835c71e42688b65ec29/JSP_375_Chapter_5-First_Aid.pdf)
 
@@ -740,9 +740,9 @@ Verification evidence: [Official evidence 1](https://armypubs.army.mil/epubs/DR_
 
 ### Identified gaps and proposed comparison
 
-- Expand feedback examples after review; military personnel counselling policy is not a recreational requirement.
+- Expand feedback examples after review; military personnel counselling policy is not a training requirement.
 
-**Notes:** Scope: recreational education, administration and safety only. No combat procedures adopted.
+**Notes:** Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review.
 
 Verification evidence: [Official evidence 1](https://rdl.train.army.mil/catalog-ws/view/100.ATSC/2BB99768-8195-4CE6-A8AA-97D78A14849C-1404404971500/ATP6_22x1.pdf)
 
@@ -843,7 +843,7 @@ Verification evidence: [Official evidence 1](https://www.armyupress.army.mil/Jou
 
 - Outdoor specialist to identify ordinary walking/clothing lessons; mountaineering and combat methods excluded.
 
-**Notes:** Scope: recreational education, administration and safety only. No combat procedures adopted.
+**Notes:** Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review.
 
 Verification evidence: [Official evidence 1](https://rdl.train.army.mil/catalog-ws/view/100.ATSC/C74C72DD-6879-402C-A7EB-490971A3776A-1462907708451/atp3-90.97.pdf)
 
@@ -876,7 +876,7 @@ Verification evidence: [Official evidence 1](https://rdl.train.army.mil/catalog-
 
 - Expand event hygiene and food/water planning with civilian public-health evidence; no military sanitation doses adopted.
 
-**Notes:** Scope: recreational education, administration and safety only. No combat procedures adopted.
+**Notes:** Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review.
 
 Verification evidence: [Official evidence 1](https://rdl.train.army.mil/catalog-ws/view/100.ATSC/1EAD57DC-E5FD-4AA0-8950-47E669AA5031-1431026487808/tc_4-02x3.pdf)
 
@@ -908,7 +908,7 @@ Verification evidence: [Official evidence 1](https://rdl.train.army.mil/catalog-
 
 - Add a locally agreed spelling/number exercise after equipment and regulatory review; exclude tactical networks, cryptographic procedures and electronic warfare.
 
-**Notes:** Scope: recreational education, administration and safety only. No combat procedures adopted.
+**Notes:** Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review.
 
 Verification evidence: [Official evidence 1](https://rdl.train.army.mil/catalog-ws/view/100.ATSC/0C45D378-25E0-438E-8881-749EF51DE080-1452191121290/atp6_02x53.pdf)
 
@@ -970,8 +970,8 @@ Verification evidence: [Official evidence 1](https://safety.army.mil/Portals/0/D
 
 ### Identified gaps and proposed comparison
 
-- Do not mistake NATO/UK joint doctrine for an infantry recreational training syllabus; no operational procedures adopted.
+- Do not mistake NATO/UK joint doctrine for an infantry training training syllabus; no operational procedures adopted.
 
-**Notes:** Scope: recreational education, administration and safety only. No combat procedures adopted.
+**Notes:** Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review.
 
 Verification evidence: [Official evidence 1](https://www.gov.uk/government/publications/allied-joint-doctrine-for-land-operations-ajp-32)

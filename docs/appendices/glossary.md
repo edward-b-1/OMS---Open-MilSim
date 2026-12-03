@@ -1,6 +1,6 @@
 # Glossary and abbreviations
 
-**Draft.** Definitions describe OMS recreational usage unless an external source is explicitly identified. Military terminology varies across institutions and periods.
+**Draft.** Definitions describe OMS training usage unless an external source is explicitly identified. Military terminology varies across institutions and periods.
 
 | Term | Meaning in OMS |
 | --- | --- |
@@ -15,13 +15,13 @@
 | GNSS | Global navigation satellite system; includes satellite positioning services used by receivers and phones. |
 | Grid reference | Location expressed within a specified map grid; include the system and grid-square letters where applicable. |
 | Handover | Explicit transfer of relevant facts and responsibility to another person. |
-| Learning outcome | What a participant is expected to know or demonstrate. |
-| Marshal | Actual event official responsible for assigned rules and safety duties. |
-| MilSim | Recreational military simulation; OMS concerns physical participation. |
+| Learning outcome | What a soldier is expected to know or demonstrate. |
+| Directing staff | Instructors and exercise staff who control, observe and assess training. |
+| MilSim | Military simulation; the project name is Open MilSim. Instruction uses soldier-training terminology. |
 | NFCI | Non-freezing cold injury; medical assessment is needed for suspected injury. |
 | Not assessed | No valid opportunity to demonstrate the criterion was provided. |
 | Not yet demonstrated | An attempted criterion has not been met. |
-| Objective | Stated result of a recreational exercise. |
+| Objective | Stated result of a training exercise. |
 | OMS | Open MilSim. |
 | PMR446 | A radio service whose licence-exempt use depends on compliant equipment and current conditions. |
 | Prerequisite | Competency required before another assessment as specified in its record. |
@@ -31,7 +31,7 @@
 | Route card | Planned legs, checkpoints, timings, hazards, alternatives and return arrangements. |
 | SI | International System of Units; OMS uses metric measurements. |
 | Simplex | Shared radio channel used by speakers in turn. |
-| Stop play | Immediate suspension of recreational activity using the event's briefed wording. |
+| Cease training | Immediate suspension of training using the exercise's briefed wording. |
 | Training material | Instruction and practice used to develop learning outcomes. |
 | Training standard | Required knowledge or demonstration defined in the competency records. |
 | WBGT | Wet bulb globe temperature, an environmental heat-stress measure; its interpretation requires appropriate expertise. |

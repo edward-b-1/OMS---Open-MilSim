@@ -9,7 +9,7 @@ nav:
   - Architecture: architecture.md
   - '0 – Physical Fitness': 00-physical-fitness/index.md
   - Infantry fitness benchmarks: 00-physical-fitness/benchmarks.md
-  - '1 – Infantry Doctrine and MilSim': 01-infantry-doctrine/index.md
+  - '1 – Infantry Doctrine': 01-infantry-doctrine/index.md
   - '2 – Organisation and Leadership': 02-organisation-leadership/index.md
   - '3 – Outdoor and Field Skills': 03-outdoor-skills/index.md
   - '4 – Cold Weather Training': 04-cold-weather/index.md
@@ -28,7 +28,7 @@ nav:
       - Review and release gates: appendices/release-checklist.md
   - Chapter assessments:
       - '0 – Physical Fitness': 00-physical-fitness/assessments.md
-      - '1 – Infantry Doctrine and MilSim': 01-infantry-doctrine/assessments.md
+      - '1 – Infantry Doctrine': 01-infantry-doctrine/assessments.md
       - '2 – Organisation and Leadership': 02-organisation-leadership/assessments.md
       - '3 – Outdoor and Field Skills': 03-outdoor-skills/assessments.md
       - '4 – Cold Weather Training': 04-cold-weather/assessments.md

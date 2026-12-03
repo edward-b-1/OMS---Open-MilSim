@@ -1,9 +1,9 @@
 {
   "id": "OMS-06-COM-002",
-  "title": "Demonstrate clear event safety communication",
+  "title": "Demonstrate clear exercise safety communication",
   "chapter": 6,
   "status": "draft",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "source_section": "06-communications/index.md#68-a-plain-language-message-procedure",
   "prerequisites": [
     "OMS-06-COM-003"
@@ -12,7 +12,7 @@
     "Check equipment",
     "Send and confirm a safety message"
   ],
-  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
   "assessment": {
     "method": "practical",
     "criteria": [

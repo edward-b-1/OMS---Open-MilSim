@@ -3,7 +3,7 @@
   "title": "Plan cold exposure controls",
   "chapter": 4,
   "status": "draft",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "source_section": "04-cold-weather/index.md#46-plan-for-changing-exposure",
   "prerequisites": [],
   "learning_outcomes": [
@@ -22,7 +22,7 @@
       "Retained plan, log or scenario sheet where the task produces one"
     ],
     "safety_stops": [
-      "Stop for real illness, unsafe exposure, attempted treatment on a volunteer or confusion between simulation and a real emergency"
+      "Stop for real illness, unsafe exposure, attempted treatment on a casualty actor or confusion between simulation and a real emergency"
     ]
   },
   "references": [

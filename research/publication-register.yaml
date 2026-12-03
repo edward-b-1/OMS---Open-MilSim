@@ -126,7 +126,7 @@
         "https://www.gov.uk/government/publications/jsp-375-review-programme-and-feedback-form",
         "https://www.gov.uk/government/publications/management-of-health-and-safety-in-defence-arrangements-jsp-375-volume-1-chapter-41"
       ],
-      "notes": "Scope: recreational education, administration and safety only. No combat procedures adopted."
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
     },
     {
       "key": "UK-JSP375-42",
@@ -182,13 +182,13 @@
       ],
       "review_status": "scoped_comparison",
       "identified_gaps": [
-        "Confirm event-specific first-aid provision with a competent provider; military trauma training must not be assumed equivalent to civilian first aid."
+        "Confirm exercise-specific first-aid provision with a competent provider; military trauma training must not be assumed equivalent to civilian first aid."
       ],
       "verification_date": "2026-12-03",
       "verification_evidence": [
         "https://www.gov.uk/government/publications/jsp-375-health-and-safety-handbook-volume-2"
       ],
-      "notes": "Scope: recreational education, administration and safety only. No combat procedures adopted."
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
     },
     {
       "key": "UK-JSP375-08",
@@ -219,7 +219,7 @@
       "verification_evidence": [
         "https://www.gov.uk/government/publications/jsp-375-health-and-safety-handbook-volume-2"
       ],
-      "notes": "Scope: recreational education, administration and safety only. No combat procedures adopted."
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
     },
     {
       "key": "UK-JSP822-03",
@@ -274,13 +274,13 @@
       ],
       "review_status": "metadata_checked",
       "identified_gaps": [
-        "A recreational safeguarding and complaints framework needs specialist review; Defence supervisory rules cannot simply be transplanted."
+        "A training safeguarding and complaints framework needs specialist review; Defence supervisory rules cannot simply be transplanted."
       ],
       "verification_date": "2026-12-03",
       "verification_evidence": [
         "https://www.gov.uk/government/publications/jsp-822-governance-and-management-of-defence-individual-training-education-and-skills"
       ],
-      "notes": "Scope: recreational education, administration and safety only. No combat procedures adopted."
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
     },
     {
       "key": "UK-JDP001-6",
@@ -310,7 +310,7 @@
       "verification_evidence": [
         "https://www.gov.uk/government/publications/uk-defence-doctrine-jdp-0-01"
       ],
-      "notes": "Scope: recreational education, administration and safety only. No combat procedures adopted."
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
     },
     {
       "key": "UK-ALD-2021",
@@ -333,13 +333,13 @@
       ],
       "review_status": "indexed_only",
       "identified_gaps": [
-        "Verify current edition and select recreational leadership examples before adding source-specific teaching."
+        "Verify current edition and select training leadership examples before adding source-specific teaching."
       ],
       "verification_date": "2026-12-03",
       "verification_evidence": [
         "https://www.army.mod.uk/support-and-training/our-schools-and-colleges/centre-for-army-leadership/army-leadership-publications"
       ],
-      "notes": "Scope: recreational education, administration and safety only. No combat procedures adopted."
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
     },
     {
       "key": "UK-LAND-2022-LEAD",
@@ -399,7 +399,7 @@
       "verification_evidence": [
         "https://www.army.mod.uk/support-and-training/our-schools-and-colleges/centre-for-army-leadership/centre-for-army-leadership-research-institute/cal-research-publications/mission-command-and-leadership-on-operations-since-1991/"
       ],
-      "notes": "Scope: recreational education, administration and safety only. No combat procedures adopted."
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
     },
     {
       "key": "UK-LAND-2017",
@@ -515,7 +515,7 @@
       "verification_evidence": [
         "https://assets.publishing.service.gov.uk/media/66f42835c71e42688b65ec29/JSP_375_Chapter_5-First_Aid.pdf"
       ],
-      "notes": "Scope: recreational education, administration and safety only. No combat procedures adopted."
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
     },
     {
       "key": "US-TB508-2026",
@@ -630,13 +630,13 @@
       ],
       "review_status": "indexed_only",
       "identified_gaps": [
-        "Expand feedback examples after review; military personnel counselling policy is not a recreational requirement."
+        "Expand feedback examples after review; military personnel counselling policy is not a training requirement."
       ],
       "verification_date": "2026-12-03",
       "verification_evidence": [
         "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/2BB99768-8195-4CE6-A8AA-97D78A14849C-1404404971500/ATP6_22x1.pdf"
       ],
-      "notes": "Scope: recreational education, administration and safety only. No combat procedures adopted."
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
     },
     {
       "key": "US-TC32526",
@@ -726,7 +726,7 @@
       "verification_evidence": [
         "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/C74C72DD-6879-402C-A7EB-490971A3776A-1462907708451/atp3-90.97.pdf"
       ],
-      "notes": "Scope: recreational education, administration and safety only. No combat procedures adopted."
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
     },
     {
       "key": "US-TC4023",
@@ -756,7 +756,7 @@
       "verification_evidence": [
         "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/1EAD57DC-E5FD-4AA0-8950-47E669AA5031-1431026487808/tc_4-02x3.pdf"
       ],
-      "notes": "Scope: recreational education, administration and safety only. No combat procedures adopted."
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
     },
     {
       "key": "US-ATP60253",
@@ -785,7 +785,7 @@
       "verification_evidence": [
         "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/0C45D378-25E0-438E-8881-749EF51DE080-1452191121290/atp6_02x53.pdf"
       ],
-      "notes": "Scope: recreational education, administration and safety only. No combat procedures adopted."
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
     },
     {
       "key": "US-TB508-2005",
@@ -837,13 +837,13 @@
       ],
       "review_status": "metadata_checked",
       "identified_gaps": [
-        "Do not mistake NATO/UK joint doctrine for an infantry recreational training syllabus; no operational procedures adopted."
+        "Do not mistake NATO/UK joint doctrine for an infantry training training syllabus; no operational procedures adopted."
       ],
       "verification_date": "2026-12-03",
       "verification_evidence": [
         "https://www.gov.uk/government/publications/allied-joint-doctrine-for-land-operations-ajp-32"
       ],
-      "notes": "Scope: recreational education, administration and safety only. No combat procedures adopted."
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
     }
   ]
 }

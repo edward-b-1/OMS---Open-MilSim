@@ -3,13 +3,13 @@
   "title": "Set up and restore a permitted shelter site",
   "chapter": 3,
   "status": "draft",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "source_section": "03-outdoor-skills/index.md#38-shelter-food-water-and-hygiene-routines",
   "prerequisites": [],
   "learning_outcomes": [
     "Select a site and use shelter without creating avoidable hazards"
   ],
-  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
   "assessment": {
     "method": "practical",
     "criteria": [
