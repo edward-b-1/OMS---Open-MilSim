@@ -1,0 +1,32 @@
+{
+  "id": "OMS-06-COM-003",
+  "title": "Verify the operating basis for event radios",
+  "chapter": 6,
+  "status": "draft",
+  "version": "0.2.0",
+  "source_section": "06-communications/index.md#69-authorisation-and-the-british-starting-point",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Locate and record current jurisdiction-specific authorisation evidence"
+  ],
+  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "assessment": {
+    "method": "written",
+    "criteria": [
+      "Records jurisdiction, equipment and the applicable exemption or licence from supplied official sources",
+      "Identifies an incompatible programmable-radio example without transmitting",
+      "Records verification date and refers unresolved conditions before use"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.ofcom.org.uk/spectrum/radio-equipment/licence-exempt-devices"
+  ],
+  "review": []
+}

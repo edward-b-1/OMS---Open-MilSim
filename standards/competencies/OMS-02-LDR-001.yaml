@@ -3,16 +3,31 @@
   "title": "Brief and coordinate a recreational group",
   "chapter": 2,
   "status": "draft",
+  "version": "0.2.0",
+  "source_section": "02-organisation-leadership/index.md#28-briefing-and-accountability-in-practice",
+  "prerequisites": [],
   "learning_outcomes": [
     "Communicate responsibilities",
     "Check participant understanding"
   ],
+  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
   "assessment": {
     "method": "practical",
     "criteria": [
-      "Delivers a clear briefing including welfare and stop procedure",
-      "Checks understanding and assigns named responsibilities"
+      "Delivers purpose, area, duration, equipment, welfare and stop procedure clearly",
+      "Assigns named responsibilities and a reporting arrangement",
+      "Checks understanding using participant explanation and addresses an identified uncertainty"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
     ]
   },
-  "references": []
+  "references": [
+    "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm"
+  ],
+  "review": []
 }

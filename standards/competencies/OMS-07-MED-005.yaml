@@ -1,0 +1,35 @@
+{
+  "id": "OMS-07-MED-005",
+  "title": "Give a factual casualty handover",
+  "chapter": 7,
+  "status": "draft",
+  "version": "0.2.0",
+  "source_section": "07-medical/index.md#710-handover-and-professional-boundaries",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Communicate observed condition and actions without unsupported diagnosis"
+  ],
+  "conditions": "Use tabletop cards, a mannequin or benign equipment demonstrations with qualified subject supervision. No induced illness, real treatment or real emergency calls.",
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "States what happened, when, location, access, hazards and number affected",
+      "Reports observed condition, changes and assistance already given, distinguishing uncertainty",
+      "Arranges a responder rendezvous and protects relevant personal information"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for real illness, unsafe exposure, attempted treatment on a volunteer or confusion between simulation and a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+    "https://www.nhs.uk/conditions/burns-and-scalds/",
+    "https://www.nhs.uk/conditions/cuts-and-grazes/"
+  ],
+  "review": []
+}

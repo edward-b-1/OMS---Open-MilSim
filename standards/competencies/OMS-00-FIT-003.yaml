@@ -1,0 +1,33 @@
+{
+  "id": "OMS-00-FIT-003",
+  "title": "Match preparation to event demands",
+  "chapter": 0,
+  "status": "draft",
+  "version": "0.2.0",
+  "source_section": "00-physical-fitness/index.md#06-planning-for-a-particular-event",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Translate an event description into a personal preparation plan"
+  ],
+  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "assessment": {
+    "method": "mixed",
+    "criteria": [
+      "Identifies route, surface, duration, equipment and shelter demands from the supplied brief",
+      "Identifies a mismatch with supplied participant readiness and proposes an adaptation",
+      "Distinguishes local event entry conditions from OMS requirements"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report/uk-chief-medical-officers-physical-activity-guidelines",
+    "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/"
+  ],
+  "review": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "OMS-03-NAV-003",
+  "title": "Navigate a supervised bounded route",
+  "chapter": 3,
+  "status": "draft",
+  "version": "0.2.0",
+  "source_section": "03-outdoor-skills/index.md#36-compass-and-digital-navigation",
+  "prerequisites": [
+    "OMS-03-NAV-001",
+    "OMS-03-NAV-002",
+    "OMS-03-FLD-001"
+  ],
+  "learning_outcomes": [
+    "Use map, compass and location checks on an easy route"
+  ],
+  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Checks map system and explains grid and magnetic north using current local information",
+      "Confirms location at each designated checkpoint using map and terrain",
+      "Stops at a supplied uncertainty inject, keeps the group together and uses the agreed safe fallback"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf",
+    "https://weather.metoffice.gov.uk/guides/mountain/forecast",
+    "https://www.hse.gov.uk/gas/domestic/co.htm"
+  ],
+  "review": []
+}

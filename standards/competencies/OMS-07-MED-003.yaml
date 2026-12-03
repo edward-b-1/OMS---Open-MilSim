@@ -1,0 +1,35 @@
+{
+  "id": "OMS-07-MED-003",
+  "title": "Prepare event first-aid information",
+  "chapter": 7,
+  "status": "draft",
+  "version": "0.2.0",
+  "source_section": "07-medical/index.md#77-first-aid-provision-before-activity",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Prepare a verified provision and location sheet"
+  ],
+  "conditions": "Use tabletop cards, a mannequin or benign equipment demonstrations with qualified subject supervision. No induced illness, real treatment or real emergency calls.",
+  "assessment": {
+    "method": "written",
+    "criteria": [
+      "Identifies responsible qualified provision, deputy, equipment and communications fallback",
+      "Records verified location format, access gate, rendezvous and contact",
+      "Checks AED accessibility and identifies unresolved provision gaps before starting"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for real illness, unsafe exposure, attempted treatment on a volunteer or confusion between simulation and a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+    "https://www.nhs.uk/conditions/burns-and-scalds/",
+    "https://www.nhs.uk/conditions/cuts-and-grazes/"
+  ],
+  "review": []
+}

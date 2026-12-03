@@ -5,6 +5,8 @@ theme:
   name: material
 nav:
   - Home: index.md
+  - Syllabus: syllabus.md
+  - Architecture: architecture.md
   - '0 – Physical Fitness': 00-physical-fitness/index.md
   - '1 – Infantry Doctrine and MilSim': 01-infantry-doctrine/index.md
   - '2 – Organisation and Leadership': 02-organisation-leadership/index.md
@@ -14,7 +16,22 @@ nav:
   - '6 – Communications': 06-communications/index.md
   - '7 – Medical': 07-medical/index.md
   - Appendices:
+      - Assessment administration: appendices/assessment-administration.md
       - Assessment reference: appendices/assessments.md
       - Glossary: appendices/glossary.md
       - References: appendices/references.md
       - Publication register: appendices/publications.md
+      - Review and release gates: appendices/release-checklist.md
+  - Chapter assessments:
+      - '0 – Physical Fitness': 00-physical-fitness/assessments.md
+      - '1 – Infantry Doctrine and MilSim': 01-infantry-doctrine/assessments.md
+      - '2 – Organisation and Leadership': 02-organisation-leadership/assessments.md
+      - '3 – Outdoor and Field Skills': 03-outdoor-skills/assessments.md
+      - '4 – Cold Weather Training': 04-cold-weather/assessments.md
+      - '5 – Hot Weather Training': 05-hot-weather/assessments.md
+      - '6 – Communications': 06-communications/assessments.md
+      - '7 – Medical': 07-medical/assessments.md
+validation:
+  links:
+    not_found: warn
+    anchors: warn

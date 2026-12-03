@@ -3,16 +3,32 @@
   "title": "Recognise suspected heat illness",
   "chapter": 5,
   "status": "draft",
+  "version": "0.2.0",
+  "source_section": "05-hot-weather/index.md#57-recognition-and-cooling",
+  "prerequisites": [],
   "learning_outcomes": [
-    "Distinguish warning signs of heat exhaustion and heatstroke",
+    "Recognise heat exhaustion and heatstroke warning signs",
     "Describe initial emergency actions"
   ],
+  "conditions": "Use tabletop cards, a mannequin or benign equipment demonstrations with qualified subject supervision. No induced illness, real treatment or real emergency calls.",
   "assessment": {
     "method": "oral",
     "criteria": [
-      "Identifies altered mental state as an emergency",
-      "Calls for emergency assistance and immediate cooling; avoids oral fluids when consciousness is impaired"
+      "Identifies altered mental state, collapse or seizures as requiring immediate emergency escalation",
+      "Calls for assistance and starts available cooling without waiting for a thermometer or transport",
+      "Avoids oral fluids when consciousness or swallowing is impaired and monitors breathing"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for real illness, unsafe exposure, attempted treatment on a volunteer or confusion between simulation and a real emergency"
     ]
   },
-  "references": []
+  "references": [
+    "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+  ],
+  "review": []
 }

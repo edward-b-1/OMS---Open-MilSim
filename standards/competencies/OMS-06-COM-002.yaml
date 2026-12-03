@@ -3,17 +3,33 @@
   "title": "Demonstrate clear event safety communication",
   "chapter": 6,
   "status": "draft",
+  "version": "0.2.0",
+  "source_section": "06-communications/index.md#68-a-plain-language-message-procedure",
+  "prerequisites": [
+    "OMS-06-COM-003"
+  ],
   "learning_outcomes": [
     "Check equipment",
     "Send and confirm a safety message"
   ],
+  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
   "assessment": {
     "method": "practical",
     "criteria": [
-      "Completes an authorised equipment check",
-      "Communicates a supplied message accurately and confirms receipt",
-      "Explains fallback and emergency stop procedure"
+      "Completes an authorised or offline equipment check",
+      "Communicates the supplied recipient, location and count accurately and confirms receipt",
+      "Corrects an injected readback error and explains the real emergency stop procedure"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
     ]
   },
-  "references": []
+  "references": [
+    "https://www.ofcom.org.uk/spectrum/radio-equipment/licence-exempt-devices"
+  ],
+  "review": []
 }

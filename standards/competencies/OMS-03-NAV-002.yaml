@@ -1,0 +1,34 @@
+{
+  "id": "OMS-03-NAV-002",
+  "title": "Prepare a route card and alternatives",
+  "chapter": 3,
+  "status": "draft",
+  "version": "0.2.0",
+  "source_section": "03-outdoor-skills/index.md#37-route-cards-and-uncertainty",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Plan a permitted walking route with checkpoints and return decisions"
+  ],
+  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "assessment": {
+    "method": "written",
+    "criteria": [
+      "Records start, finish, distance, ascent, estimated duration and checkpoints for each supplied leg",
+      "Identifies hazards, an alternative and a turnaround decision",
+      "Records route contact, expected return and weather review point"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf",
+    "https://weather.metoffice.gov.uk/guides/mountain/forecast",
+    "https://www.hse.gov.uk/gas/domestic/co.htm"
+  ],
+  "review": []
+}

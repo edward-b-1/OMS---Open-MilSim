@@ -3,16 +3,32 @@
   "title": "Select cold weather clothing",
   "chapter": 4,
   "status": "draft",
+  "version": "0.2.0",
+  "source_section": "04-cold-weather/index.md#clothing-and-equipment",
+  "prerequisites": [],
   "learning_outcomes": [
     "Explain heat loss and layering",
     "Identify exposure hazards"
   ],
+  "conditions": "Use tabletop cards, a mannequin or benign equipment demonstrations with qualified subject supervision. No induced illness, real treatment or real emergency calls.",
   "assessment": {
     "method": "practical",
     "criteria": [
-      "Selects suitable layers for a supplied forecast",
-      "Explains how to keep insulation dry and when to stop activity"
+      "Selects suitable adjustable layers for a supplied forecast and delay scenario",
+      "Demonstrates accessible dry spare insulation and usable hand controls",
+      "Explains how to manage wet equipment and when to stop exposure"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for real illness, unsafe exposure, attempted treatment on a volunteer or confusion between simulation and a real emergency"
     ]
   },
-  "references": []
+  "references": [
+    "https://www.nhs.uk/conditions/hypothermia/",
+    "https://www.nhs.uk/conditions/frostbite/"
+  ],
+  "review": []
 }

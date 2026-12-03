@@ -1,0 +1,33 @@
+{
+  "id": "OMS-04-CLD-005",
+  "title": "Distinguish cold injury concerns",
+  "chapter": 4,
+  "status": "draft",
+  "version": "0.2.0",
+  "source_section": "04-cold-weather/index.md#freezing-and-non-freezing-cold-injuries",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Distinguish freezing injury, cold/wet injury and general hypothermia concerns"
+  ],
+  "conditions": "Use tabletop cards, a mannequin or benign equipment demonstrations with qualified subject supervision. No induced illness, real treatment or real emergency calls.",
+  "assessment": {
+    "method": "oral",
+    "criteria": [
+      "Identifies freezing tissue concerns separately from prolonged cold/wet exposure",
+      "Explains that local injury and general hypothermia may coexist",
+      "Protects affected areas and seeks medical assessment without an improvised thawing experiment"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for real illness, unsafe exposure, attempted treatment on a volunteer or confusion between simulation and a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.nhs.uk/conditions/hypothermia/",
+    "https://www.nhs.uk/conditions/frostbite/"
+  ],
+  "review": []
+}

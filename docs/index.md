@@ -16,3 +16,7 @@
 ## Using this handbook
 
 Study the instructional material, practise under appropriate supervision, then undertake the corresponding assessment. Record the competency identifier, version, assessor, date, evidence and result. A completed assessment is not evidence of competence outside its defined scope. Stop any exercise when safety is compromised.
+
+The [delivery syllabus](syllabus.md) explains the instructional sequence. Each chapter ends with a link to generated assessment standards; the [consolidated reference](appendices/assessments.md) presents the same requirements. Read the [assessment administration](appendices/assessment-administration.md) before recording results.
+
+Development version: **0.2.0-dev.0**. All 40 competency records remain draft. Clinical, outdoor, fitness and regulatory review is outstanding; see the [release gates](appendices/release-checklist.md). This handbook concerns recreational participation and civilian safety, with no real-world combat instruction or claim of military accreditation.

@@ -9,3 +9,28 @@ OMS aims to establish rigorous, transferable knowledge and practical competency 
 See [the handbook](docs/index.md), [roadmap](ROADMAP.md), [contribution process](CONTRIBUTING.md) and [project instructions](AGENTS.md).
 
 Documentation: CC BY-SA 4.0. Software: MIT. British English and SI units.
+
+Current development version: **0.2.0-dev.0** (see `VERSION`). Eight instructional chapters and 40 draft competencies are available. The [delivery syllabus](docs/syllabus.md), [assessment administration](docs/appendices/assessment-administration.md) and [release gates](docs/appendices/release-checklist.md) define the scope and outstanding review. No stable release or professional accreditation is claimed.
+
+## Local development
+
+Use Python 3.12 or later and a virtual environment:
+
+```text
+python -m venv .venv
+```
+
+Activate it (`.venv\Scripts\Activate.ps1` on PowerShell or `source .venv/bin/activate` on POSIX), then run:
+
+```text
+python -m pip install -r requirements.txt
+python scripts/build_standards.py
+python scripts/build_standards.py --check
+python -m unittest discover -s tests -v
+python -m mkdocs build --strict
+python -m mkdocs serve
+```
+
+YAML records are canonical for standards and assessment. Markdown is canonical for instruction. Generated assessment views are committed and checked in CI; see [architecture decisions](docs/architecture.md) and the [registry guide](standards/README.md).
+
+`LICENSE` applies to handbook prose, standards and research metadata. `LICENSE-CODE` applies to scripts, tests and automation code. Third-party publications retain their own rights; a link or register entry does not relicense them.

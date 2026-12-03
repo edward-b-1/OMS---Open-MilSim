@@ -1,6 +1,19 @@
 # Competency registry
 
-Each record has a permanent ID, chapter, review status, learning outcomes and observable assessment criteria. The initial records use JSON-compatible YAML. Run the generator from the repository root before building the website.
+Each record has a permanent ID, semantic record version, chapter, review status, instructional section, prerequisites, learning outcomes, conditions, criteria, evidence, safety stops, sources and review evidence. Records use JSON-compatible YAML and UTF-8. The JSON Schema is the record contract. Run the generator from the repository root before building the website.
+
+```text
+python scripts/build_standards.py
+python scripts/build_standards.py --check
+python -m unittest discover -s tests -v
+python -m mkdocs build --strict
+```
+
+The generator writes the chapter assessment pages and consolidated reference. `--check` fails on drift without rewriting files. Validation checks filenames, chapter consistency, instructional anchors, prerequisite existence/cycles and the identifier ledger. Safety-related records require source links. Reviewed/established records require review metadata, but humans must verify the reviewer's independence and qualifications.
+
+## Permanent identifiers
+
+Append new IDs to `identifier-ledger.yaml` when allocating them. Never remove allocated IDs. To retire an ID, keep its record, set status to `deprecated` and append the ID to `retired_ids`. Retain its old meaning as a tombstone and document any replacement separately. The validator prevents reuse of retired IDs against the current ledger; reviewers must use Git history to detect unauthorised ledger changes. Never rename an existing competency to conceal a different requirement. Increment record versions when requirements change and explain the change in the changelog.
 
 ## Assessment administration
 

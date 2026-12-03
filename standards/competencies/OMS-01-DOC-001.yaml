@@ -3,16 +3,29 @@
   "title": "Explain doctrine and organisation",
   "chapter": 1,
   "status": "draft",
+  "version": "0.2.0",
+  "source_section": "01-infantry-doctrine/index.md#15-reading-doctrine-critically",
+  "prerequisites": [],
   "learning_outcomes": [
     "Distinguish doctrine, procedures and rules",
     "Describe historical organisational terminology"
   ],
+  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
   "assessment": {
     "method": "oral",
     "criteria": [
-      "Correctly distinguishes the three concepts",
-      "Explains why terminology varies by period and institution"
+      "Correctly distinguishes doctrine, procedures and rules using one example each",
+      "Explains why terminology varies by period and institution",
+      "Identifies issuer, date, audience and uncertainty in a supplied source description"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
     ]
   },
-  "references": []
+  "references": [],
+  "review": []
 }

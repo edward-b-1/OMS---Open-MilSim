@@ -1,0 +1,30 @@
+{
+  "id": "OMS-01-SIM-003",
+  "title": "Brief participation and stop procedures",
+  "chapter": 1,
+  "status": "draft",
+  "version": "0.2.0",
+  "source_section": "01-infantry-doctrine/index.md#rules-and-safety",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Communicate the site participation rules before an activity"
+  ],
+  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Identifies boundaries, protective requirements, safe zones and the actual marshal",
+      "States the real stop wording and explains the immediate participant response",
+      "Checks another participant can explain the stop and welfare arrangements"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
+    ]
+  },
+  "references": [],
+  "review": []
+}
