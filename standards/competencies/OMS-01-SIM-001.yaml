@@ -1,0 +1,18 @@
+{
+  "id": "OMS-01-SIM-001",
+  "title": "Design a rules-based recreational exercise",
+  "chapter": 1,
+  "status": "draft",
+  "learning_outcomes": [
+    "Define a fictional objective and scoring",
+    "Identify safety controls"
+  ],
+  "assessment": {
+    "method": "written",
+    "criteria": [
+      "Provides clear boundaries, permitted actions and termination conditions",
+      "Identifies marshal authority and emergency stop arrangements"
+    ]
+  },
+  "references": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "OMS-00-FIT-001",
+  "title": "Record a repeatable fitness baseline",
+  "chapter": 0,
+  "status": "draft",
+  "learning_outcomes": [
+    "Select a suitable submaximal activity",
+    "Record conditions and perceived exertion"
+  ],
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Chooses an appropriate safe activity and explains stopping criteria",
+      "Records distance or repetitions, duration, conditions and exertion consistently"
+    ]
+  },
+  "references": []
+}

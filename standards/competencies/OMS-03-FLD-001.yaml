@@ -1,0 +1,18 @@
+{
+  "id": "OMS-03-FLD-001",
+  "title": "Prepare for a recreational outdoor activity",
+  "chapter": 3,
+  "status": "draft",
+  "learning_outcomes": [
+    "Select appropriate clothing and equipment",
+    "Plan food, water and hygiene"
+  ],
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Explains equipment choices for supplied weather and route",
+      "Includes navigation backup, emergency contact and waste arrangements"
+    ]
+  },
+  "references": []
+}

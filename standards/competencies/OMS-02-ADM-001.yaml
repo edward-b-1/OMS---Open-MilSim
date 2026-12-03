@@ -1,0 +1,18 @@
+{
+  "id": "OMS-02-ADM-001",
+  "title": "Prepare an event administration plan",
+  "chapter": 2,
+  "status": "draft",
+  "learning_outcomes": [
+    "Manage attendance and accountability",
+    "Identify hazards and emergency arrangements"
+  ],
+  "assessment": {
+    "method": "written",
+    "criteria": [
+      "Includes participant checks, emergency access and responsible contacts",
+      "Assigns controls and identifies cancellation conditions"
+    ]
+  },
+  "references": []
+}

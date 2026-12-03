@@ -1,0 +1,18 @@
+{
+  "id": "OMS-05-HEAT-002",
+  "title": "Recognise suspected heat illness",
+  "chapter": 5,
+  "status": "draft",
+  "learning_outcomes": [
+    "Distinguish warning signs of heat exhaustion and heatstroke",
+    "Describe initial emergency actions"
+  ],
+  "assessment": {
+    "method": "oral",
+    "criteria": [
+      "Identifies altered mental state as an emergency",
+      "Calls for emergency assistance and immediate cooling; avoids oral fluids when consciousness is impaired"
+    ]
+  },
+  "references": []
+}

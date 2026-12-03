@@ -1,0 +1,18 @@
+{
+  "id": "OMS-02-LDR-001",
+  "title": "Brief and coordinate a recreational group",
+  "chapter": 2,
+  "status": "draft",
+  "learning_outcomes": [
+    "Communicate responsibilities",
+    "Check participant understanding"
+  ],
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Delivers a clear briefing including welfare and stop procedure",
+      "Checks understanding and assigns named responsibilities"
+    ]
+  },
+  "references": []
+}

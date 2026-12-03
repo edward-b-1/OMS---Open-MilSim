@@ -1,0 +1,18 @@
+{
+  "id": "OMS-00-FIT-002",
+  "title": "Plan progressive physical training",
+  "chapter": 0,
+  "status": "draft",
+  "learning_outcomes": [
+    "Explain progression and recovery",
+    "Adapt training to current ability"
+  ],
+  "assessment": {
+    "method": "written",
+    "criteria": [
+      "Produces a realistic weekly plan with recovery",
+      "Explains when to reduce intensity or seek advice"
+    ]
+  },
+  "references": []
+}

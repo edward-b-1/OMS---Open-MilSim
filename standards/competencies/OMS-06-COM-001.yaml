@@ -1,0 +1,18 @@
+{
+  "id": "OMS-06-COM-001",
+  "title": "Explain radio interoperability",
+  "chapter": 6,
+  "status": "draft",
+  "learning_outcomes": [
+    "Distinguish analogue and digital systems",
+    "Explain compatibility and authorisation"
+  ],
+  "assessment": {
+    "method": "oral",
+    "criteria": [
+      "Identifies frequency, modulation and protocol as compatibility factors",
+      "Explains how to verify legal operating conditions"
+    ]
+  },
+  "references": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "OMS-01-DOC-001",
+  "title": "Explain doctrine and organisation",
+  "chapter": 1,
+  "status": "draft",
+  "learning_outcomes": [
+    "Distinguish doctrine, procedures and rules",
+    "Describe historical organisational terminology"
+  ],
+  "assessment": {
+    "method": "oral",
+    "criteria": [
+      "Correctly distinguishes the three concepts",
+      "Explains why terminology varies by period and institution"
+    ]
+  },
+  "references": []
+}

@@ -1,0 +1,19 @@
+{
+  "id": "OMS-03-NAV-001",
+  "title": "Interpret a topographic map",
+  "chapter": 3,
+  "status": "draft",
+  "learning_outcomes": [
+    "Interpret contours and symbols",
+    "Calculate map distance and identify a grid location"
+  ],
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Correctly identifies features using the supplied legend",
+      "Calculates three supplied distances within 10 percent",
+      "Provides a correct grid reference for a designated point"
+    ]
+  },
+  "references": []
+}

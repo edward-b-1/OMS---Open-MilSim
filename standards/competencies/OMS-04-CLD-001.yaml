@@ -1,0 +1,18 @@
+{
+  "id": "OMS-04-CLD-001",
+  "title": "Select cold weather clothing",
+  "chapter": 4,
+  "status": "draft",
+  "learning_outcomes": [
+    "Explain heat loss and layering",
+    "Identify exposure hazards"
+  ],
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Selects suitable layers for a supplied forecast",
+      "Explains how to keep insulation dry and when to stop activity"
+    ]
+  },
+  "references": []
+}

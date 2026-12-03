@@ -1,0 +1,18 @@
+{
+  "id": "OMS-07-MED-002",
+  "title": "Explain first-aid scope and escalation",
+  "chapter": 7,
+  "status": "draft",
+  "learning_outcomes": [
+    "Identify serious injury warning signs",
+    "Explain limits of participant training"
+  ],
+  "assessment": {
+    "method": "oral",
+    "criteria": [
+      "Identifies serious bleeding and altered consciousness as requiring escalation",
+      "Describes appropriate initial assistance and distinguishes professional interventions"
+    ]
+  },
+  "references": []
+}
