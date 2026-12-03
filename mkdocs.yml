@@ -21,6 +21,9 @@ nav:
       - Glossary: appendices/glossary.md
       - References: appendices/references.md
       - Publication register: appendices/publications.md
+      - Research method: appendices/research-method.md
+      - Gap analysis: appendices/gap-analysis.md
+      - Publication process: appendices/publication-process.md
       - Review and release gates: appendices/release-checklist.md
   - Chapter assessments:
       - '0 – Physical Fitness': 00-physical-fitness/assessments.md

@@ -32,6 +32,8 @@ Name the person coordinating provision, qualified responders and deputies. Confi
 
 Create a location sheet: site address, verified grid reference or coordinates with datum, access gate, rendezvous, gate-opening arrangements, known hazards and contact number. Check that a phone can make contact from the intended area and establish a fallback. Identify AED availability and accessibility without assuming a nearby device can always be retrieved. Brief all participants on how to summon help.
 
+The October 2026 [JSP 375 first-aid chapter](https://assets.publishing.service.gov.uk/media/6accc37fb8542d3693fd4322/20261012-JSP_375_Volume_1_Chapter_5_-_First_Aid_V1.7.pdf), paragraphs 35-41, distinguishes military trauma training from civilian first-aid provision. For OMS, the practical implication is to verify the provider's actual qualifications and event scope rather than assume a military background or simulation role establishes suitability. This is an editorial application to recreation, not adoption of MOD policy.
+
 ## 7.8 CPR and AED learning
 
 The adult guidance linked above recommends compressions at 100–120 per minute, 5–6 cm deep, allowing recoil. Trained rescuers can use 30 compressions to 2 breaths; otherwise give continuous compressions and follow dispatcher guidance. Use an AED promptly and follow its instructions. Learn and practise with an instructor and a mannequin; this is adult introductory content, not a paediatric or specialist resuscitation course.

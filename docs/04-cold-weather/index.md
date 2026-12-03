@@ -49,6 +49,8 @@ The [NHS frostbite guidance](https://www.nhs.uk/conditions/frostbite/) supports 
 
 Non-freezing cold injury concerns prolonged cold/wet exposure without tissue freezing. Persistent sensory changes or pain after such exposure need medical assessment. Do not use an ordinary blister routine or a rapid-heating experiment as a substitute. The detailed evidence and response pathway for this topic remains a specific clinical review item in the gap analysis.
 
+For the deferred specialist comparison, use [TB MED 508 dated 9 February 2026](https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45918-TB_MED_508-000-WEB-1.pdf), particularly chapter 5, alongside the British [JSP 375 cold-injury chapter and annexes](https://www.gov.uk/government/publications/management-of-health-and-safety-in-defence-arrangements-jsp-375-volume-1-chapter-42). The new US bulletin supersedes the 2005 edition. It is a military medical reference, not a participant treatment authorisation.
+
 ## 4.9 Safe teaching exercise
 
 Use a dry indoor equipment layout and a forecast card. Ask a participant to pack for a short route with an unexpected delay, identify wet-equipment failure points and explain the return decision. Then give a tabletop report of a companion becoming confused and clumsy. Assess the decision to stop, summon help and protect the person; do not assess ability to diagnose severity.

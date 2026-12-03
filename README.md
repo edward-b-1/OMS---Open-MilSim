@@ -23,9 +23,11 @@ python -m venv .venv
 Activate it (`.venv\Scripts\Activate.ps1` on PowerShell or `source .venv/bin/activate` on POSIX), then run:
 
 ```text
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.lock.txt
 python scripts/build_standards.py
+python scripts/build_publications.py
 python scripts/build_standards.py --check
+python scripts/build_publications.py --check
 python -m unittest discover -s tests -v
 python -m mkdocs build --strict
 python -m mkdocs serve
@@ -33,4 +35,6 @@ python -m mkdocs serve
 
 YAML records are canonical for standards and assessment. Markdown is canonical for instruction. Generated assessment views are committed and checked in CI; see [architecture decisions](docs/architecture.md) and the [registry guide](standards/README.md).
 
-`LICENSE` applies to handbook prose, standards and research metadata. `LICENSE-CODE` applies to scripts, tests and automation code. Third-party publications retain their own rights; a link or register entry does not relicense them.
+The [publication survey](docs/appendices/publications.md) contains 25 official-source entries; the [research method](docs/appendices/research-method.md) records unresolved retrieval and currency checks. The [gap analysis](docs/appendices/gap-analysis.md) distinguishes implemented draft corrections from open review work. See the [publication process](docs/appendices/publication-process.md) for the manual Pages workflow. No deployment is implied by a successful local build.
+
+`LICENSE` applies to handbook prose, competency records and research metadata. `LICENSE-CODE` applies to scripts, tests, validation schemas and automation code. Third-party publications retain their own rights; a link or register entry does not relicense them.

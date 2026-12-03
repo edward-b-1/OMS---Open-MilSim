@@ -8,3 +8,9 @@ All new material is draft until independently reviewed. Medical and safety-criti
 Infrastructure; syllabus; substantive handbook; assessments; publication research; gap analysis; stable release. Do not undertake comprehensive military publication research before the initial handbook and assessments are written. Afterwards prioritise current British, recent British, current US, recent US military publications, then other authoritative sources. Prefer official sources. Record title, identifier, issuer, edition/revision, date, current/superseded status, official URL, accessibility, copyright/licence, relevant sections, review status and gaps. Public access is not permission to reproduce. Compare recreational, educational and safety content only.
 
 Inspect current repository before editing. Validate builds and records, use meaningful commits and report failures. Do not mark unreviewed content established.
+
+## Current development state
+
+The expanded manuscript and 40-record assessment baseline is commit `3d2d9bb`. The initial post-manuscript survey is in `research/publication-register.yaml`; comprehensive discovery and detailed comparison remain open. Continue from `docs/appendices/research-method.md` and `gap-analysis.md` rather than repeating the scaffold or assuming the survey is exhaustive. Preserve uncertainty and superseded editions. British originals not yet retrieved and failed US links remain explicit research tasks.
+
+Run `python scripts/build_standards.py --check`, `python scripts/build_publications.py --check`, `python -m unittest discover -s tests -v` and `python -m mkdocs build --strict`. Regenerate the corresponding views after canonical edits. Keep the identifier ledger append-only and retain retired records as tombstones. A successful schema check cannot verify reviewer independence or clinical qualifications.
