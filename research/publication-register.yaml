@@ -1,0 +1,15 @@
+status: deferred
+publications: []
+required_fields:
+  - title
+  - identifier
+  - issuing_organisation
+  - edition_revision
+  - publication_date
+  - currency_status
+  - official_url
+  - accessibility
+  - copyright_licence
+  - relevant_oms_sections
+  - review_status
+  - identified_gaps

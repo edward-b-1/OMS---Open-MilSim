@@ -1,0 +1,20 @@
+site_name: OMS – Open MilSim
+site_url: https://edward-b-1.github.io/OMS---Open-MilSim/
+repo_url: https://github.com/edward-b-1/OMS---Open-MilSim
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - '0 – Physical Fitness': 00-physical-fitness/index.md
+  - '1 – Infantry Doctrine and MilSim': 01-infantry-doctrine/index.md
+  - '2 – Organisation and Leadership': 02-organisation-leadership/index.md
+  - '3 – Outdoor and Field Skills': 03-outdoor-skills/index.md
+  - '4 – Cold Weather Training': 04-cold-weather/index.md
+  - '5 – Hot Weather Training': 05-hot-weather/index.md
+  - '6 – Communications': 06-communications/index.md
+  - '7 – Medical': 07-medical/index.md
+  - Appendices:
+      - Assessment reference: appendices/assessments.md
+      - Glossary: appendices/glossary.md
+      - References: appendices/references.md
+      - Publication register: appendices/publications.md
