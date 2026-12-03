@@ -1,0 +1,39 @@
+{
+  "id": "OMS-00-FIT-006",
+  "title": "Distinguish infantry fitness assessments",
+  "chapter": 0,
+  "status": "draft",
+  "version": "0.1.2",
+  "source_section": "00-physical-fitness/index.md#01-fitness-standards",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Distinguish entry, trained-soldier and conditioning assessments",
+    "Identify the conditions required for a valid infantry fitness assessment"
+  ],
+  "conditions": "Use the cited official sources and a soldier training log. This knowledge/planning assessment does not award physical fitness achievement.",
+  "assessment": {
+    "method": "oral",
+    "criteria": [
+      "Identifies RFT(E) as entry fitness and the Infantry/RAC GCC RFT(S) as the published trained-soldier benchmark",
+      "Explains that SCA results do not replace RFT(S) performance",
+      "Explains that a complete assessment needs authorised test instructions and that missing or altered conditions prevent a full-standard result"
+    ],
+    "evidence": [
+      "Soldier explanation of test purposes and required assessment conditions",
+      "Assessor notes against every criterion"
+    ],
+    "safety_stops": [
+      "Stop for pain, collapse, unusual breathing, confusion, loss of safe technique, unsafe environmental conditions or withdrawal of consent",
+      "Do not start heavy or maximal work without the agreed preparation, qualified supervision and verified protocol"
+    ]
+  },
+  "references": [
+    "https://jobs.army.mod.uk/roles/infantry/infantry-soldier/",
+    "https://jobs.army.mod.uk/how-to-join/can-i-apply/fitness/",
+    "https://www.army.mod.uk/media/8240/fit-to-fight-the-new-role-fitness-test-e.pdf",
+    "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/",
+    "https://www.army.mod.uk/support-and-training/health-performance-and-wellbeing/healthy-lifestyle-factors/",
+    "https://pubmed.ncbi.nlm.nih.gov/40404303/"
+  ],
+  "review": []
+}

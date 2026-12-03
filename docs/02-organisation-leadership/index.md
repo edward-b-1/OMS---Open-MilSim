@@ -1,27 +1,66 @@
 # Chapter 2 – Organisation and Leadership
 
-**Status: draft.**
+**Status: draft.** Effective command requires clear orders, defined responsibilities, accurate personnel accounting and disciplined follow-up.
 
 ## Roles and responsibilities
 
-Assign a responsible event organiser, group leaders, a welfare contact and a communications contact where appropriate. A role description should identify its responsibilities, limits, reporting arrangements and substitute. Avoid concentrating all safety responsibilities in one person without backup.
+Appoint an exercise director, commanders, directing staff and the medical, welfare and communications appointments required for the training. Define each appointment's responsibilities, limits, reporting arrangements and deputy. Ensure that deputies have the information and access needed to act. Do not depend on one individual for every essential control.
 
 ## Leadership principles
 
-Give clear instructions, explain their purpose, check understanding and invite participants to report uncertainty. Delegation transfers a task, not the leader's responsibility for appropriate oversight. Respectful correction is more effective than humiliation. Any participant must be able to raise a safety concern without penalty.
+Give clear orders, explain their purpose and check understanding. Soldiers must be able to report uncertainty and safety concerns promptly. Delegating a task requires appropriate oversight and confirmation of completion. Correct errors clearly and professionally; humiliation does not improve the standard of instruction.
 
 ## Administration and accountability
 
-Maintain a participant register, consent and emergency contact arrangements, attendance checks and an incident reporting procedure. Collect only necessary personal data and restrict access. Conduct headcounts at departure, arrival, planned breaks and after changes in group membership. Missing participants require immediate escalation according to the event's emergency plan.
+Maintain a current nominal roll, relevant consent and emergency-contact arrangements, and an incident-reporting procedure. Collect only necessary personal information and restrict access. Account for soldiers at departure, arrival, checks and changes of grouping. Escalate a missing soldier under the emergency plan without waiting for the exercise task to finish.
 
-## Event planning
+## Exercise planning
 
-Define the objective, site permission, access arrangements, expected attendance, duration, equipment requirements, weather limits, transport and emergency arrangements. Identify hazards, assign controls and name the person responsible for each. Brief the group before starting. Confirm the emergency rendezvous and how emergency services can reach it. Cancel or modify the event if critical controls cannot be maintained.
+Define the training aim, land permissions, access, troops, duration, equipment, weather limits, transport and medical provision. Identify hazards, controls, responsible appointments and decisions if a control fails. Brief soldiers before starting. Confirm the emergency rendezvous, access route and means of opening gates. Modify or cancel training if essential controls cannot be maintained.
 
 ## Review
 
-After an event, compare intended and actual outcomes. Record what happened, contributing factors, corrective actions, owners and deadlines. Separate observations from interpretations and protect confidential information.
+Compare intended and actual outcomes after training. Record what happened, contributing factors, corrective actions, owners and deadlines. Separate observations from interpretations and protect confidential information.
+
+## 2.6 Command and staff appointments
+
+Publish the exercise command and control arrangements. Soldiers must know who can start or stop training, who controls the area, who maintains the nominal roll and who coordinates medical provision and communications. One individual may hold several appointments where appropriate, but absence or incapacity must not leave an essential function uncovered.
+
+| Appointment | Responsibility and handover information |
+| --- | --- |
+| Exercise director | Authority, scope, land permissions, cancellation and emergency plan |
+| Directing staff / safety officer | Instructions, boundaries, cease-training and restart decisions |
+| Commander | Named soldiers, assigned task, welfare checks and reporting |
+| Administration appointment | Nominal roll, arrivals, departures, transfers and controlled records |
+| Medical lead | Qualified provision, equipment, access and escalation |
+| Communications appointment | Authorised equipment, checks and fallback |
+
+Commanders direct assigned tasks within the exercise instructions. Directing staff and safety appointments control the conduct of training. When an appointment changes, hand over current personnel, outstanding tasks and concerns, the next check and contact arrangements. Obtain confirmation from the incoming appointment holder.
+
+## 2.7 Planning under uncertainty
+
+Consider the task, troops, terrain, conditions and available support. Identify what could prevent safe delivery. For each hazard, record who may be affected, existing controls, further action, the responsible appointment and the decision if the control fails. Include civilian access, slips and falls, missing soldiers, exposure, vehicle movements and communications gaps. Reassess when troops, area, task or forecast changes.
+
+Rehearse the emergency arrangements before committing troops. Check access, communications, medical provision and the authority to suspend training. Obtain competent advice for unresolved planning requirements.
+
+Set decision points before departure, on arrival and during execution. Name the appointment monitoring conditions and the authority to modify or cancel. Suspend the affected activity if emergency access, personnel accounting or another essential control fails. Restore the control before restarting; exercise timings do not override it.
+
+## 2.8 Orders and personnel accounting
+
+Deliver orders where every soldier can hear. Cover the aim, task, area or route, timings, grouping, appointments, equipment, welfare, communications, emergency arrangements and return instructions. Check understanding by requiring soldiers to explain their own task and the cease-training response. Resolve individual restrictions or adjustments privately.
+
+Use one current nominal roll. Record arrivals, transfers and departures with times and the responsible appointment. Reconcile names rather than relying only on a headcount: an extra soldier and a missing soldier can produce the expected total. When someone is unaccounted for, stop relevant training, establish the last confirmed information and activate the emergency plan. Do not improvise an unsupervised search that creates additional missing personnel.
+
+## 2.9 Incident rehearsal and handover
+
+Rehearse a missed return check combined with loss of radio contact. Directing staff issue information as the exercise develops. Soldiers must establish who is missing, the last confirmed location, hazards, available contacts and the escalation decision. Clearly identify practice calls as exercise traffic. Examine how an inaccurate nominal roll, poor reception or an unclear return time affected the response.
+
+Give a factual handover: what happened, when and where; personnel affected; their observed condition or remaining uncertainty; action already taken; hazards; support required; and the coordinating appointment. Keep speculation separate. After an actual incident, preserve records, protect privacy and follow reporting arrangements. Arrange support for affected soldiers.
+
+## 2.10 Review and improvement
+
+Conduct an after-action review while the evidence is fresh. Establish what was intended, what was observed, why the difference matters and what will change. Give each corrective action an owner and review date. Check at the next training serial whether the action worked. Share anonymised lessons while retaining sensitive incident details under controlled access.
 
 ## Assessment
 
-See [OMS-02-LDR-001 and OMS-02-ADM-001](../appendices/assessments.md).
+Use the [chapter 2 assessment standards](assessments.md) for orders, planning, accountability, handover and review.

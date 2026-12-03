@@ -1,0 +1,32 @@
+{
+  "id": "OMS-02-ADM-002",
+  "title": "Reconcile attendance and escalate uncertainty",
+  "chapter": 2,
+  "status": "draft",
+  "version": "0.2.1",
+  "source_section": "02-organisation-leadership/index.md#28-orders-and-personnel-accounting",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Maintain accurate accountability through group changes"
+  ],
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Reconciles names against the supplied nominal roll including a transfer and departure",
+      "Identifies a missing soldier despite an unchanged numerical headcount",
+      "Stops relevant activity and uses the emergency plan without launching an unsupervised search"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm"
+  ],
+  "review": []
+}

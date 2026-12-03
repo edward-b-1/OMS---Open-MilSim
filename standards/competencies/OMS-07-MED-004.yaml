@@ -1,0 +1,36 @@
+{
+  "id": "OMS-07-MED-004",
+  "title": "Explain initial civilian injury assistance",
+  "chapter": 7,
+  "status": "draft",
+  "version": "0.2.1",
+  "source_section": "07-medical/index.md#79-bleeding-injuries-and-ongoing-observation",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Explain introductory bleeding, minor wound and burn assistance"
+  ],
+  "conditions": "Use tabletop cards, a mannequin or benign equipment demonstrations with qualified subject supervision. No induced illness, real treatment or real emergency calls.",
+  "assessment": {
+    "method": "oral",
+    "criteria": [
+      "Describes an early emergency call and firm direct pressure for serious external bleeding without removing an embedded object",
+      "Distinguishes a small cleanable wound from a serious injury needing escalation",
+      "Describes 20 minutes of cool running water for a thermal burn while avoiding general chilling, ice and creams",
+      "Refers specialist equipment use and uncertain injuries to appropriate training and care"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for real illness, unsafe exposure, attempted treatment on a casualty actor or confusion between simulation and a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+    "https://www.nhs.uk/conditions/burns-and-scalds/",
+    "https://www.nhs.uk/conditions/cuts-and-grazes/"
+  ],
+  "review": []
+}

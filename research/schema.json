@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status",
+    "as_of",
+    "baseline_commit",
+    "scope",
+    "publications"
+  ],
+  "properties": {
+    "status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "baseline_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{7,40}$"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publications": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "key",
+          "priority",
+          "title",
+          "identifier",
+          "issuing_organisation",
+          "edition_revision",
+          "publication_date",
+          "currency_status",
+          "official_url",
+          "document_url",
+          "accessibility",
+          "copyright_licence",
+          "relevant_oms_sections",
+          "relevant_publication_sections",
+          "review_status",
+          "identified_gaps",
+          "verification_date",
+          "verification_evidence",
+          "notes"
+        ],
+        "properties": {
+          "key": {
+            "type": "string",
+            "minLength": 1
+          },
+          "priority": {
+            "enum": [
+              "current_british",
+              "recent_british",
+              "current_us",
+              "recent_us",
+              "other_authoritative"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "identifier": {
+            "type": "string",
+            "minLength": 1
+          },
+          "issuing_organisation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "edition_revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publication_date": {
+            "type": "string",
+            "minLength": 1
+          },
+          "currency_status": {
+            "enum": [
+              "currently_listed",
+              "currency_unconfirmed",
+              "superseded",
+              "withdrawn"
+            ]
+          },
+          "official_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "document_url": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              }
+            ]
+          },
+          "accessibility": {
+            "type": "string",
+            "minLength": 1
+          },
+          "copyright_licence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relevant_oms_sections": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "relevant_publication_sections": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "review_status": {
+            "enum": [
+              "metadata_checked",
+              "indexed_only",
+              "scoped_comparison"
+            ]
+          },
+          "identified_gaps": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "verification_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "verification_evidence": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

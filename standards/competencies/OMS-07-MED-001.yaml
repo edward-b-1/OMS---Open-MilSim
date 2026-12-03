@@ -3,17 +3,35 @@
   "title": "Recognise a medical emergency and summon assistance",
   "chapter": 7,
   "status": "draft",
+  "version": "0.2.1",
+  "source_section": "07-medical/index.md#emergency-casualty-assessment",
+  "prerequisites": [],
   "learning_outcomes": [
     "Check scene safety and responsiveness",
     "Communicate with emergency services"
   ],
+  "conditions": "Use tabletop cards, a mannequin or benign equipment demonstrations with qualified subject supervision. No induced illness, real treatment or real emergency calls.",
   "assessment": {
     "method": "practical",
     "criteria": [
-      "Uses a simulated casualty and identifies hazards",
-      "Recognises abnormal breathing and requests emergency assistance",
-      "Provides accurate location and casualty information"
+      "Uses a simulated casualty and identifies scene hazards before approaching",
+      "Initiates a simulated immediate emergency call for an unresponsive adult, then assesses breathing while connecting",
+      "Recognises abnormal breathing and states the need for CPR and an AED following dispatcher guidance",
+      "Provides accurate location, access and observed casualty information"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for real illness, unsafe exposure, attempted treatment on a casualty actor or confusion between simulation and a real emergency"
     ]
   },
-  "references": []
+  "references": [
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+    "https://www.nhs.uk/conditions/burns-and-scalds/",
+    "https://www.nhs.uk/conditions/cuts-and-grazes/"
+  ],
+  "review": []
 }

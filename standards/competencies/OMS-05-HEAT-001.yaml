@@ -3,16 +3,32 @@
   "title": "Plan safe activity in hot weather",
   "chapter": 5,
   "status": "draft",
+  "version": "0.2.1",
+  "source_section": "05-hot-weather/index.md#55-planning-workload-and-adaptation",
+  "prerequisites": [],
   "learning_outcomes": [
     "Explain heat stress factors",
     "Plan rest, shade and water access"
   ],
+  "conditions": "Use tabletop cards, a mannequin or benign equipment demonstrations with qualified subject supervision. No induced illness, real treatment or real emergency calls.",
   "assessment": {
     "method": "written",
     "criteria": [
-      "Identifies environmental and exertional risks",
-      "Provides appropriate modification or cancellation criteria"
+      "Identifies environmental, clothing, workload and individual factors in the brief",
+      "Provides water, rest, shade, monitoring and alternative activity arrangements",
+      "Provides modification or cancellation decisions without removing required protective equipment"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for real illness, unsafe exposure, attempted treatment on a casualty actor or confusion between simulation and a real emergency"
     ]
   },
-  "references": []
+  "references": [
+    "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+  ],
+  "review": []
 }

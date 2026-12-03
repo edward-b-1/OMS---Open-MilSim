@@ -1,6 +1,6 @@
 # Chapter 5 – Hot Weather Training
 
-**Status: draft; clinical and outdoor specialist review required.**
+**Status: draft.**
 
 ## Heat physiology and acclimatisation
 
@@ -20,6 +20,32 @@ Suspected heatstroke is a medical emergency, particularly when altered mental st
 
 Use forecasts, heat warnings and site-specific risk assessment. Reduce duration and intensity, schedule rest and provide shade. Allow anyone to stop without penalty. Do not rely on air temperature alone: humidity, radiant heat, clothing and effort matter.
 
+## 5.5 Planning workload and adaptation
+
+Review the planned work, clothing, terrain, waiting areas and access to cooling together. A shaded briefing does not make a long exposed route safe. Shorten legs, reduce carried equipment, increase opportunities to stop and choose a cooler time or different activity when needed. Do not remove site-required protective equipment to maintain a scenario; change or suspend the activity.
+
+Acclimatisation is a gradual adaptation rather than an entry test. This handbook does not prescribe a fixed number of exposure days or a military work/rest table. Returning soldiers may have different tolerance after illness or a break. Obtain qualified advice for demanding activities and individual concerns. No soldier should be required to prove tolerance by remaining in heat.
+
+Include a written decision table in the exercise instructions: who checks forecasts and warnings, what local conditions are observed, what modifications are available and who can cancel training. Absence of a warning is not proof that the planned workload is safe.
+
+## 5.6 Water, food and welfare access
+
+Make water accessible during activity, with a replenishment plan and reserve if the route changes. Check that soldiers can reach it without waiting for a scenario break. Provide normal food and shaded rest opportunities. Individual needs vary; do not award assessment credit for drinking a fixed volume or tolerating thirst. Avoid forced fluid intake and unreviewed salt-tablet schedules. People with relevant medical conditions should follow their own clinician's advice.
+
+Watch for changing behaviour, deteriorating coordination or soldiers quietly dropping behind. Check on people who withdraw to a shelter or vehicle; ensure the location itself is safe. Record any reduction in activity and confirm safe transport or handover rather than assuming someone who has stopped is being looked after.
+
+## 5.7 Recognition and cooling
+
+Recognise tiredness, dizziness, nausea, headache and cramps as possible heat-exhaustion symptoms. Move the person to a cooler place, reduce excess clothing, cool the skin and give fluids only when alert and swallowing safely. Stay with them. Obtain advice if treatment is difficult; call 999 for heatstroke signs or if still unwell after 30 minutes of cooling and rest. Serious signs require an immediate call rather than waiting.
+
+Treat altered mental state with suspected heatstroke as an emergency and begin prompt active cooling. Exertional heatstroke can occur without extreme air temperatures. Do not rule it out because the person is sweating or because no thermometer is available. Call 999, remove the heat exposure and begin available cooling while following the dispatcher. Wet and fan the skin without delaying help. Any immersion plan needs trained staff, airway protection and qualified exercise-specific review.
+
+## 5.8 Rehearsal and follow-up
+
+Practise with a paper scenario: an exposed route has become slower than expected, one water refill point is unavailable and a soldier reports dizziness. The group must revise the plan, stop the affected activity, organise assistance and explain what changes would make emergency escalation immediate. Add confusion as a later scenario card to test recognition of deterioration.
+
+Do not heat a room, restrict water or exercise a casualty actor to produce symptoms. Keep all cooling demonstrations benign and consented. After a real illness, record a factual handover and seek appropriate clinical guidance before any return to activity. An assessor cannot clear someone medically because they later answer the scenario correctly.
+
 ## Assessment
 
-See [OMS-05-HEAT-001 and OMS-05-HEAT-002](../appendices/assessments.md).
+Use the [chapter 5 assessment standards](assessments.md).

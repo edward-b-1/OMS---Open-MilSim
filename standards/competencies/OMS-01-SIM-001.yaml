@@ -1,18 +1,31 @@
 {
   "id": "OMS-01-SIM-001",
-  "title": "Design a rules-based recreational exercise",
+  "title": "Design a rules-based training exercise",
   "chapter": 1,
   "status": "draft",
+  "version": "0.2.1",
+  "source_section": "01-infantry-doctrine/index.md#16-preparing-an-exercise-order",
+  "prerequisites": [],
   "learning_outcomes": [
-    "Define a fictional objective and scoring",
+    "Define a training aim and assessment criteria",
     "Identify safety controls"
   ],
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
   "assessment": {
     "method": "written",
     "criteria": [
-      "Provides clear boundaries, permitted actions and termination conditions",
-      "Identifies marshal authority and emergency stop arrangements"
+      "Provides purpose, boundaries, permitted actions, roles, scoring and termination conditions",
+      "Identifies directing staff authority, welfare access and emergency stop arrangements",
+      "Uses scoring that measures the stated learning purpose without encouraging unnecessary risk"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
     ]
   },
-  "references": []
+  "references": [],
+  "review": []
 }

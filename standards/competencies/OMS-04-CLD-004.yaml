@@ -1,0 +1,33 @@
+{
+  "id": "OMS-04-CLD-004",
+  "title": "Carry out a simulated cold welfare check",
+  "chapter": 4,
+  "status": "draft",
+  "version": "0.2.1",
+  "source_section": "04-cold-weather/index.md#47-welfare-checks-and-decisions",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Recognise and report a change in companion welfare"
+  ],
+  "conditions": "Use tabletop cards, a mannequin or benign equipment demonstrations with qualified subject supervision. No induced illness, real treatment or real emergency calls.",
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Asks about wetness, warmth, hand function and feet without applying pressure to continue",
+      "Responds to the supplied coordination change by stopping exposure and getting help",
+      "Communicates location and observed changes without claiming a diagnosis"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for real illness, unsafe exposure, attempted treatment on a casualty actor or confusion between simulation and a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.nhs.uk/conditions/hypothermia/",
+    "https://www.nhs.uk/conditions/frostbite/"
+  ],
+  "review": []
+}

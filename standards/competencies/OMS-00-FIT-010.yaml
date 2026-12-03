@@ -1,0 +1,41 @@
+{
+  "id": "OMS-00-FIT-010",
+  "title": "Prepare a benchmark-based infantry fitness programme",
+  "chapter": 0,
+  "status": "draft",
+  "version": "0.1.2",
+  "source_section": "00-physical-fitness/index.md#04-building-towards-the-benchmark",
+  "prerequisites": [
+    "OMS-00-FIT-006"
+  ],
+  "learning_outcomes": [
+    "Plan measurable progression towards the selected infantry benchmark"
+  ],
+  "conditions": "Use the selected infantry benchmark and a soldier training log. This knowledge/planning assessment does not award physical fitness achievement.",
+  "assessment": {
+    "method": "written",
+    "criteria": [
+      "Compares recorded starting performance with each component of the selected entry or trained-soldier profile",
+      "Provides running, strength, power, load-carriage and handling preparation relevant to the identified gaps, with actual session prescriptions set by a competent coach",
+      "Schedules progression, recovery, injury/illness decisions and supervised reassessment rather than repeated maximal batteries",
+      "Distinguishes the original OMS plan from Army-issued training and does not award a physical pass for planning alone"
+    ],
+    "evidence": [
+      "Soldier's source comparison or training plan",
+      "Assessor notes against every criterion"
+    ],
+    "safety_stops": [
+      "Stop for pain, collapse, unusual breathing, confusion, loss of safe technique, unsafe environmental conditions or withdrawal of consent",
+      "Do not start heavy or maximal work without the agreed preparation, qualified supervision and verified protocol"
+    ]
+  },
+  "references": [
+    "https://jobs.army.mod.uk/roles/infantry/infantry-soldier/",
+    "https://jobs.army.mod.uk/how-to-join/can-i-apply/fitness/",
+    "https://www.army.mod.uk/media/8240/fit-to-fight-the-new-role-fitness-test-e.pdf",
+    "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/",
+    "https://www.army.mod.uk/support-and-training/health-performance-and-wellbeing/healthy-lifestyle-factors/",
+    "https://pubmed.ncbi.nlm.nih.gov/40404303/"
+  ],
+  "review": []
+}

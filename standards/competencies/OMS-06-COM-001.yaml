@@ -3,16 +3,31 @@
   "title": "Explain radio interoperability",
   "chapter": 6,
   "status": "draft",
+  "version": "0.2.1",
+  "source_section": "06-communications/index.md#66-radio-concepts-in-practical-use",
+  "prerequisites": [],
   "learning_outcomes": [
     "Distinguish analogue and digital systems",
     "Explain compatibility and authorisation"
   ],
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
   "assessment": {
     "method": "oral",
     "criteria": [
-      "Identifies frequency, modulation and protocol as compatibility factors",
-      "Explains how to verify legal operating conditions"
+      "Identifies frequency, modulation, protocol and signalling as compatibility factors",
+      "Explains why identical channel numbers do not prove compatibility",
+      "Explains why tone settings do not provide confidentiality"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
     ]
   },
-  "references": []
+  "references": [
+    "https://www.ofcom.org.uk/spectrum/radio-equipment/licence-exempt-devices"
+  ],
+  "review": []
 }

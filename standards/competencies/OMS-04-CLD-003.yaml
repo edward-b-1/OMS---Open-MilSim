@@ -1,0 +1,33 @@
+{
+  "id": "OMS-04-CLD-003",
+  "title": "Plan cold exposure controls",
+  "chapter": 4,
+  "status": "draft",
+  "version": "0.2.1",
+  "source_section": "04-cold-weather/index.md#46-plan-for-changing-exposure",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Plan shelter, delays and return arrangements"
+  ],
+  "conditions": "Use tabletop cards, a mannequin or benign equipment demonstrations with qualified subject supervision. No induced illness, real treatment or real emergency calls.",
+  "assessment": {
+    "method": "written",
+    "criteria": [
+      "Accounts for activity and waiting periods in the supplied outing",
+      "Names a monitor and verifies warm shelter, dry reserve and return arrangements",
+      "Modifies or cancels activity when supplied essential controls are unavailable"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for real illness, unsafe exposure, attempted treatment on a casualty actor or confusion between simulation and a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.nhs.uk/conditions/hypothermia/",
+    "https://www.nhs.uk/conditions/frostbite/"
+  ],
+  "review": []
+}

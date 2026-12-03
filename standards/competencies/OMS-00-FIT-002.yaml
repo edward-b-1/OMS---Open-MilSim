@@ -2,17 +2,34 @@
   "id": "OMS-00-FIT-002",
   "title": "Plan progressive physical training",
   "chapter": 0,
-  "status": "draft",
+  "status": "deprecated",
+  "version": "0.2.1",
+  "source_section": "00-physical-fitness/index.md#08-an-adaptable-training-programme",
+  "prerequisites": [],
   "learning_outcomes": [
     "Explain progression and recovery",
     "Adapt training to current ability"
   ],
+  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
   "assessment": {
     "method": "written",
     "criteria": [
-      "Produces a realistic weekly plan with recovery",
-      "Explains when to reduce intensity or seek advice"
+      "Produces a feasible weekly plan with recovery and an easier alternative",
+      "Uses the training log to justify repeating, reducing or progressing one variable",
+      "Explains when to stop, reduce effort or seek individual advice"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
     ]
   },
-  "references": []
+  "references": [
+    "https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report/uk-chief-medical-officers-physical-activity-guidelines",
+    "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/"
+  ],
+  "review": [],
+  "retirement": "Withdrawn with the rejected generic fitness chapter on 3 December 2026. Original definition retained as a tombstone; no credit transfers to the new infantry benchmark."
 }

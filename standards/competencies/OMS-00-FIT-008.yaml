@@ -1,0 +1,57 @@
+{
+  "id": "OMS-00-FIT-008",
+  "title": "Meet the Infantry/RAC load-carriage standard",
+  "chapter": 0,
+  "status": "draft",
+  "version": "0.1.2",
+  "source_section": "00-physical-fitness/index.md#03-trained-infantry-load-carriage-and-repeated-work",
+  "prerequisites": [
+    "OMS-00-FIT-006"
+  ],
+  "learning_outcomes": [
+    "Demonstrate both parts of the published infantry load-carriage benchmark"
+  ],
+  "conditions": "Qualified physical-training and safety review, appropriate soldier screening and progressive preparation are required before use. Verify and retain the complete current protocol, equipment and conditions before awarding a benchmark result. No substitutions may be counted as equivalent.",
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Completes both benchmark stages within their separate limits using the verified full protocol",
+      "Records actual loads and their components, both times, measured route, dress, surface and transition",
+      "Identifies any substitution or incomplete protocol and withholds a full benchmark result"
+    ],
+    "evidence": [
+      "Assessor-signed test sheet with actual measured results for every target",
+      "Verified protocol/source revision, equipment and calibration, soldier preparation, conditions and any stop or invalid attempt"
+    ],
+    "safety_stops": [
+      "Stop for pain, collapse, unusual breathing, confusion, loss of safe technique, unsafe environmental conditions or withdrawal of consent",
+      "Do not start heavy or maximal work without the agreed preparation, qualified supervision and verified protocol"
+    ]
+  },
+  "references": [
+    "https://jobs.army.mod.uk/roles/infantry/infantry-soldier/",
+    "https://jobs.army.mod.uk/how-to-join/can-i-apply/fitness/",
+    "https://www.army.mod.uk/media/8240/fit-to-fight-the-new-role-fitness-test-e.pdf",
+    "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/",
+    "https://www.army.mod.uk/support-and-training/health-performance-and-wellbeing/healthy-lifestyle-factors/",
+    "https://pubmed.ncbi.nlm.nih.gov/40404303/"
+  ],
+  "review": [],
+  "benchmark": {
+    "profile": "Published GCC RFT(S), Infantry/RAC — load carriage",
+    "source_url": "https://www.army.mod.uk/media/8240/fit-to-fight-the-new-role-fitness-test-e.pdf",
+    "source_locator": "PDF page 4, event 1 (regular trained-soldier panel)",
+    "currency": "Public Army introduction poster retrieved 3 December 2026; complete current amendment state not verified.",
+    "targets": [
+      {
+        "activity": "Stage 1",
+        "requirement": "4 km carrying 40 kg within 50 min."
+      },
+      {
+        "activity": "Stage 2",
+        "requirement": "A further 2 km carrying 25 kg within 15 min."
+      }
+    ],
+    "protocol_limits": "Before assessment, obtain authorised instructions for load composition, dress, route and surface, inter-stage transition, sequence and medical and environmental controls. If any required condition is unresolved, conduct component training only and award no full-standard result."
+  }
+}

@@ -1,15 +1,849 @@
-status: deferred
-publications: []
-required_fields:
-  - title
-  - identifier
-  - issuing_organisation
-  - edition_revision
-  - publication_date
-  - currency_status
-  - official_url
-  - accessibility
-  - copyright_licence
-  - relevant_oms_sections
-  - review_status
-  - identified_gaps
+{
+  "status": "initial_survey_complete_detailed_review_pending",
+  "as_of": "2026-12-03",
+  "baseline_commit": "3d2d9bb",
+  "scope": "Official-source discovery across all OMS chapters after the initial manuscript and assessment set. Metadata checks and selected comparisons only; not an exhaustive catalogue or independent specialist review. Chapter 0 replacement adds targeted British infantry entry, GCC benchmark and October 2026 policy-status sources.",
+  "publications": [
+    {
+      "priority": "current_british",
+      "issuing_organisation": "British Army / UK Ministry of Defence",
+      "relevant_oms_sections": [
+        "00-physical-fitness/index.md"
+      ],
+      "review_status": "scoped_comparison",
+      "verification_date": "2026-12-03",
+      "copyright_licence": "MOD Crown copyright. Numerical benchmarks are referenced in original OMS text; no poster artwork is reproduced. Specific reuse rights must be verified before copying or adapting source content.",
+      "key": "UK-INFANTRY-RFTE",
+      "title": "Infantry Soldier: regular entry fitness requirements",
+      "identifier": "Army Jobs, Infantry Soldier role page / RFT(E)",
+      "edition_revision": "Live role page and fitness-method page retrieved 3 December 2026",
+      "publication_date": "Undated live page",
+      "currency_status": "currently_listed",
+      "official_url": "https://jobs.army.mod.uk/roles/infantry/infantry-soldier/",
+      "document_url": "https://jobs.army.mod.uk/how-to-join/can-i-apply/fitness/",
+      "accessibility": "Both official HTML pages retrieved; regular and Reserve figures explicitly distinguished.",
+      "relevant_publication_sections": [
+        "Role details / Entry requirements / Fitness",
+        "Army fitness standards / assessment methods"
+      ],
+      "identified_gaps": [
+        "Current entry profile sourced. Qualified review and validated administration remain necessary; entry performance does not establish trained-infantry performance."
+      ],
+      "verification_evidence": [
+        "https://jobs.army.mod.uk/roles/infantry/infantry-soldier/",
+        "https://jobs.army.mod.uk/how-to-join/can-i-apply/fitness/"
+      ],
+      "notes": "Use the live soldier role and methods pages over contradictory older recruitment Q&A. Mid-thigh pull is an isometric force reading, not a barbell deadlift mass."
+    },
+    {
+      "priority": "current_british",
+      "issuing_organisation": "British Army / UK Ministry of Defence",
+      "relevant_oms_sections": [
+        "00-physical-fitness/index.md"
+      ],
+      "review_status": "scoped_comparison",
+      "verification_date": "2026-12-03",
+      "copyright_licence": "MOD Crown copyright. Numerical benchmarks are referenced in original OMS text; no poster artwork is reproduced. Specific reuse rights must be verified before copying or adapting source content.",
+      "key": "UK-INFANTRY-GCC-RFTS",
+      "title": "Fit to Fight: the new GCC Physical Employment Standards",
+      "identifier": "British Army Fit to Fight public poster; formal policy identifier not verified",
+      "edition_revision": "Undated introductory five-page PDF; 2019 implementation referenced internally",
+      "publication_date": "Undated (2019-era introduction)",
+      "currency_status": "currency_unconfirmed",
+      "official_url": "https://www.army.mod.uk/media/8240/fit-to-fight-the-new-role-fitness-test-e.pdf",
+      "document_url": null,
+      "accessibility": "Official five-page PDF retrieved. Page 4 provides the regular Infantry/RAC GCC figures; page 5 is explicitly an interim Reserve panel.",
+      "relevant_publication_sections": [
+        "PDF page 4: GCC RFT(S), events 1-6",
+        "PDF pages 1-3: distinguish entry, basic training and historical SCR"
+      ],
+      "identified_gaps": [
+        "Complete current AGAI 7/ITR test instructions, load composition, dress, pacing, geometry, transitions and rest rules must be obtained and qualified review completed before equivalent assessment."
+      ],
+      "verification_evidence": [
+        "https://www.army.mod.uk/media/8240/fit-to-fight-the-new-role-fitness-test-e.pdf",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/"
+      ],
+      "notes": "Headline numbers adopted as the published OMS infantry benchmark, with explicit currency limits. Official hosting and the 2026 confirmation of RFT(S) do not verify every poster detail as current policy. Do not transplant non-GCC or Reserve-interim tables."
+    },
+    {
+      "priority": "current_british",
+      "issuing_organisation": "British Army / UK Ministry of Defence",
+      "relevant_oms_sections": [
+        "00-physical-fitness/index.md"
+      ],
+      "review_status": "scoped_comparison",
+      "verification_date": "2026-12-03",
+      "copyright_licence": "UK Parliament copyright/terms apply to the parliamentary page. Original OMS paraphrase and reference only; no blanket reuse claim.",
+      "key": "UK-MOD-FITNESS-2026",
+      "title": "MOD answer on adequacy of Army fitness requirements",
+      "identifier": "UK Parliament written question 29490 (tabled 14 September 2026)",
+      "edition_revision": "Written answer, 12 October 2026",
+      "publication_date": "2026-10-12",
+      "currency_status": "currently_listed",
+      "official_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/",
+      "document_url": null,
+      "accessibility": "Official parliamentary HTML answer retrieved.",
+      "relevant_publication_sections": [
+        "MOD answer: SCA introduced April 2026; CPRE; formal review of RFT(S)"
+      ],
+      "identified_gaps": [
+        "Confirms the role-specific framework and current review, but supplies no numerical RFT(S) matrix or complete administration protocol."
+      ],
+      "verification_evidence": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/"
+      ],
+      "notes": "Use to distinguish current conditioning policy from the older SCR poster. It is not evidence that an RFT review has already changed particular pass thresholds."
+    },
+    {
+      "key": "UK-JSP375-41",
+      "priority": "current_british",
+      "title": "Heat illness prevention",
+      "identifier": "JSP 375, Volume 1, Chapter 41",
+      "issuing_organisation": "UK Ministry of Defence",
+      "edition_revision": "V1.8",
+      "publication_date": "2025-05-09",
+      "currency_status": "currently_listed",
+      "official_url": "https://www.gov.uk/government/publications/management-of-health-and-safety-in-defence-arrangements-jsp-375-volume-1-chapter-41",
+      "document_url": "https://assets.publishing.service.gov.uk/media/6821e500c66deec8488f7f2e/Heat_illness_prevention__V1.8_May_2025_.pdf",
+      "accessibility": "Official landing page and 25-page PDF retrieved; separate annexes A-H listed.",
+      "copyright_licence": "Crown copyright. Verify the document's own reuse conditions and third-party rights; no blanket permission to reproduce is assumed.",
+      "relevant_oms_sections": [
+        "05-hot-weather/index.md",
+        "00-physical-fitness/index.md",
+        "02-organisation-leadership/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Policy statements, pp. 8-23",
+        "Annexes A, C, E and F: planning, work/rest, acclimatisation and hydration"
+      ],
+      "review_status": "scoped_comparison",
+      "identified_gaps": [
+        "Qualified comparison of workload controls and individual opt-out arrangements remains necessary; do not import military work/rest tables."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.gov.uk/government/publications/jsp-375-review-programme-and-feedback-form",
+        "https://www.gov.uk/government/publications/management-of-health-and-safety-in-defence-arrangements-jsp-375-volume-1-chapter-41"
+      ],
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
+    },
+    {
+      "key": "UK-JSP375-42",
+      "priority": "current_british",
+      "title": "Cold injury prevention",
+      "identifier": "JSP 375, Volume 1, Chapter 42",
+      "issuing_organisation": "UK Ministry of Defence",
+      "edition_revision": "V1.4",
+      "publication_date": "2024-12-17",
+      "currency_status": "currently_listed",
+      "official_url": "https://www.gov.uk/government/publications/management-of-health-and-safety-in-defence-arrangements-jsp-375-volume-1-chapter-42",
+      "document_url": "https://assets.publishing.service.gov.uk/media/674dccf7d1ab8280db56af87/Cold_injury_prevention.pdf",
+      "accessibility": "Official landing page and 18-page PDF retrieved; annexes A-F separately listed.",
+      "copyright_licence": "Crown copyright. Verify the document's own reuse conditions and third-party rights; no blanket permission to reproduce is assumed.",
+      "relevant_oms_sections": [
+        "04-cold-weather/index.md",
+        "03-outdoor-skills/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Policy statements, pp. 6-16",
+        "Annex D: hand/foot inspections; Annex E: NFCI field assessment tool"
+      ],
+      "review_status": "scoped_comparison",
+      "identified_gaps": [
+        "Cold/wet injury pathway, consented welfare checks and evacuation decisions need clinical/outdoor comparison."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.gov.uk/government/publications/management-of-health-and-safety-in-defence-arrangements-jsp-375-volume-1-chapter-42"
+      ],
+      "notes": "PDF amendment record gives 17 December 2024; landing page updated 18 December. Last PDF page retains V1.3 footer: verify amendment state before detailed use."
+    },
+    {
+      "key": "UK-JSP375-05",
+      "priority": "current_british",
+      "title": "First Aid",
+      "identifier": "JSP 375, Volume 1, Chapter 5",
+      "issuing_organisation": "UK Ministry of Defence",
+      "edition_revision": "V1.7",
+      "publication_date": "2026-10-12",
+      "currency_status": "currently_listed",
+      "official_url": "https://www.gov.uk/government/publications/jsp-375-health-and-safety-handbook-volume-2",
+      "document_url": "https://assets.publishing.service.gov.uk/media/6accc37fb8542d3693fd4322/20261012-JSP_375_Volume_1_Chapter_5_-_First_Aid_V1.7.pdf",
+      "accessibility": "Official volume landing page and 22-page PDF retrieved.",
+      "copyright_licence": "Crown copyright. Verify the document's own reuse conditions and third-party rights; no blanket permission to reproduce is assumed.",
+      "relevant_oms_sections": [
+        "07-medical/index.md",
+        "02-organisation-leadership/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Policy Statement 4, paras 35-41 (PDF pp. 9-10)",
+        "Part 2: training courses, pp. 14-19; Annex A"
+      ],
+      "review_status": "scoped_comparison",
+      "identified_gaps": [
+        "Confirm exercise-specific first-aid provision with a competent provider; military trauma training must not be assumed equivalent to civilian first aid."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.gov.uk/government/publications/jsp-375-health-and-safety-handbook-volume-2"
+      ],
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
+    },
+    {
+      "key": "UK-JSP375-08",
+      "priority": "current_british",
+      "title": "Safety risk assessment and safe systems of work",
+      "identifier": "JSP 375, Volume 1, Chapter 8",
+      "issuing_organisation": "UK Ministry of Defence",
+      "edition_revision": "V1.7",
+      "publication_date": "2025-06-26",
+      "currency_status": "currently_listed",
+      "official_url": "https://www.gov.uk/government/publications/jsp-375-health-and-safety-handbook-volume-2",
+      "document_url": "https://assets.publishing.service.gov.uk/media/689dd1f81fedc616bb1339b9/JSP375_Vol1_Chapter_08_Safety_risk_assessment_and_safe_systems_of_work_V1.7_Jun_2025.pdf",
+      "accessibility": "Official 32-page PDF retrieved; amendment record examined.",
+      "copyright_licence": "Crown copyright. Verify the document's own reuse conditions and third-party rights; no blanket permission to reproduce is assumed.",
+      "relevant_oms_sections": [
+        "02-organisation-leadership/index.md",
+        "01-infantry-doctrine/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Policy statements, pp. 8-20",
+        "Part 2, pp. 21-26; Annexes A-B"
+      ],
+      "review_status": "scoped_comparison",
+      "identified_gaps": [
+        "Add a reusable event risk assessment example and verify treatment of public access and changed conditions."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.gov.uk/government/publications/jsp-375-health-and-safety-handbook-volume-2"
+      ],
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
+    },
+    {
+      "key": "UK-JSP822-03",
+      "priority": "current_british",
+      "title": "Defence direction and guidance for training and education: Individual Training",
+      "identifier": "JSP 822, Chapter 3",
+      "issuing_organisation": "UK Ministry of Defence",
+      "edition_revision": "Policy and chapter V8.1 (October 2026)",
+      "publication_date": "2026-10",
+      "currency_status": "currently_listed",
+      "official_url": "https://www.gov.uk/government/publications/jsp-822-governance-and-management-of-defence-individual-training-education-and-skills",
+      "document_url": "https://assets.publishing.service.gov.uk/media/6aecb1c47114b585be743586/Individual_Training.pdf",
+      "accessibility": "Official 63-page chapter PDF and 21-page preface retrieved; ODT alternatives listed.",
+      "copyright_licence": "Crown copyright. Verify the document's own reuse conditions and third-party rights; no blanket permission to reproduce is assumed.",
+      "relevant_oms_sections": [
+        "syllabus.md",
+        "appendices/assessment-administration.md"
+      ],
+      "relevant_publication_sections": [
+        "Sections 5-8: analysis, design, delivery and evaluation (pp. 28-63)"
+      ],
+      "review_status": "scoped_comparison",
+      "identified_gaps": [
+        "Trial teaching, moderation and documented evaluation remain unperformed; compare educational processes without adopting Defence governance."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.gov.uk/government/publications/jsp-822-governance-and-management-of-defence-individual-training-education-and-skills"
+      ],
+      "notes": "Landing page updated 10 November 2026; document edition is October 2026. Older volume numbering must not be used for the current chapter."
+    },
+    {
+      "key": "UK-JSP822-04",
+      "priority": "current_british",
+      "title": "Care and welfare in training",
+      "identifier": "JSP 822, Chapter 4",
+      "issuing_organisation": "UK Ministry of Defence",
+      "edition_revision": "Chapter V3.4 within policy V8.1 (October 2026)",
+      "publication_date": "2026-10",
+      "currency_status": "currently_listed",
+      "official_url": "https://www.gov.uk/government/publications/jsp-822-governance-and-management-of-defence-individual-training-education-and-skills",
+      "document_url": "https://assets.publishing.service.gov.uk/media/6aeda872c6ec9e28ff7bd09d/Care_and_welfare_in_training.pdf",
+      "accessibility": "Official 61-page PDF retrieved; chapter version checked.",
+      "copyright_licence": "Crown copyright. Verify the document's own reuse conditions and third-party rights; no blanket permission to reproduce is assumed.",
+      "relevant_oms_sections": [
+        "01-infantry-doctrine/index.md",
+        "02-organisation-leadership/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Care and welfare directed tasks",
+        "Annexes A-B: risk assessment and supervisory care"
+      ],
+      "review_status": "metadata_checked",
+      "identified_gaps": [
+        "A training safeguarding and complaints framework needs specialist review; Defence supervisory rules cannot simply be transplanted."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.gov.uk/government/publications/jsp-822-governance-and-management-of-defence-individual-training-education-and-skills"
+      ],
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
+    },
+    {
+      "key": "UK-JDP001-6",
+      "priority": "current_british",
+      "title": "UK Defence Doctrine",
+      "identifier": "JDP 0-01",
+      "issuing_organisation": "UK Ministry of Defence, Development, Concepts and Doctrine Centre",
+      "edition_revision": "Sixth edition",
+      "publication_date": "2022-11",
+      "currency_status": "currently_listed",
+      "official_url": "https://www.gov.uk/government/publications/uk-defence-doctrine-jdp-0-01",
+      "document_url": "https://assets.publishing.service.gov.uk/media/63776f4de90e0728553b568b/UK_Defence_Doctrine_Ed6.pdf",
+      "accessibility": "Official landing page and 68-page PDF retrieved.",
+      "copyright_licence": "PDF pp. i-ii impose MOD Crown copyright conditions and refer external reuse authority to Defence Intellectual Property Rights. The landing page's generic OGL footer must not be treated as overriding the PDF. Link/reference only unless permission is established.",
+      "relevant_oms_sections": [
+        "01-infantry-doctrine/index.md",
+        "02-organisation-leadership/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Preface and terminology; conceptual context only"
+      ],
+      "review_status": "metadata_checked",
+      "identified_gaps": [
+        "Chapter 1 needs independently checked, precisely attributed historical examples; operational methods remain outside scope."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.gov.uk/government/publications/uk-defence-doctrine-jdp-0-01"
+      ],
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
+    },
+    {
+      "key": "UK-ALD-2021",
+      "priority": "current_british",
+      "title": "Army Leadership Doctrine",
+      "identifier": "AC 72029",
+      "issuing_organisation": "British Army, Centre for Army Leadership",
+      "edition_revision": "2021 edition; current amendment state unconfirmed",
+      "publication_date": "2021",
+      "currency_status": "currency_unconfirmed",
+      "official_url": "https://www.army.mod.uk/support-and-training/our-schools-and-colleges/centre-for-army-leadership/army-leadership-publications",
+      "document_url": "https://www.army.mod.uk/media/24335/20210923_army-leadership-doctrine-web_final.pdf",
+      "accessibility": "Official publication and PDF indexed by search; direct fetch failed in this environment.",
+      "copyright_licence": "Crown copyright. Verify the document's own reuse conditions and third-party rights; no blanket permission to reproduce is assumed.",
+      "relevant_oms_sections": [
+        "02-organisation-leadership/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Leadership and followership; detailed sections await retrieval"
+      ],
+      "review_status": "indexed_only",
+      "identified_gaps": [
+        "Verify current edition and select training leadership examples before adding source-specific teaching."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.army.mod.uk/support-and-training/our-schools-and-colleges/centre-for-army-leadership/army-leadership-publications"
+      ],
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
+    },
+    {
+      "key": "UK-LAND-2022-LEAD",
+      "priority": "current_british",
+      "title": "Land Operations",
+      "identifier": "ADP Land Operations / AC 72202",
+      "issuing_organisation": "British Army",
+      "edition_revision": "2022 edition cited in official Army publication; copy not located",
+      "publication_date": "2022",
+      "currency_status": "currency_unconfirmed",
+      "official_url": "https://www.army.mod.uk/support-and-training/our-schools-and-colleges/centre-for-army-leadership/centre-for-army-leadership-research-institute/cal-research-publications/mission-command-and-leadership-on-operations-since-1991/",
+      "document_url": null,
+      "accessibility": "Official citation located; original 2022 document not retrieved.",
+      "copyright_licence": "Crown copyright. Verify the document's own reuse conditions and third-party rights; no blanket permission to reproduce is assumed.",
+      "relevant_oms_sections": [
+        "01-infantry-doctrine/index.md",
+        "02-organisation-leadership/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Part 2 and Part 3 cited by the Army leadership publication; scope not yet inspected"
+      ],
+      "review_status": "indexed_only",
+      "identified_gaps": [
+        "Obtain a lawful official public copy; do not substitute the withdrawn 2017 manual or present this lead as a reviewed original."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.army.mod.uk/support-and-training/our-schools-and-colleges/centre-for-army-leadership/centre-for-army-leadership-research-institute/cal-research-publications/mission-command-and-leadership-on-operations-since-1991/"
+      ],
+      "notes": "Discovery lead only: official_url is the official source of the citation, not a download of AC 72202."
+    },
+    {
+      "key": "UK-MISSION-2024",
+      "priority": "current_british",
+      "title": "Mission Command and Leadership on Operations Since 1991",
+      "identifier": "Centre for Army Leadership research publication (no separate number verified)",
+      "issuing_organisation": "British Army, Centre for Army Leadership",
+      "edition_revision": "2024 edition; amendment state unconfirmed",
+      "publication_date": "2024",
+      "currency_status": "currency_unconfirmed",
+      "official_url": "https://www.army.mod.uk/support-and-training/our-schools-and-colleges/centre-for-army-leadership/centre-for-army-leadership-research-institute/cal-research-publications/mission-command-and-leadership-on-operations-since-1991/",
+      "document_url": "https://www.army.mod.uk/media/25267/cal-mission-command-and-leadership-on-operations-2024-final-v2.pdf",
+      "accessibility": "Official landing page and PDF extracts indexed; full file retrieval unverified.",
+      "copyright_licence": "Crown copyright. Verify the document's own reuse conditions and third-party rights; no blanket permission to reproduce is assumed.",
+      "relevant_oms_sections": [
+        "01-infantry-doctrine/index.md",
+        "02-organisation-leadership/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Foreword and bibliography; historical interpretation only"
+      ],
+      "review_status": "indexed_only",
+      "identified_gaps": [
+        "Use to identify original doctrine and contextual examples after independent review; no case-study tactics imported."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.army.mod.uk/support-and-training/our-schools-and-colleges/centre-for-army-leadership/centre-for-army-leadership-research-institute/cal-research-publications/mission-command-and-leadership-on-operations-since-1991/"
+      ],
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
+    },
+    {
+      "key": "UK-LAND-2017",
+      "priority": "recent_british",
+      "title": "Land Operations (listed under Operations (ADP))",
+      "identifier": "ADP Land Operations; identifier to confirm from cover",
+      "issuing_organisation": "UK Ministry of Defence / British Army",
+      "edition_revision": "2017 web edition",
+      "publication_date": "2017-03",
+      "currency_status": "withdrawn",
+      "official_url": "https://www.gov.uk/government/publications/army-doctrine-publication-operations",
+      "document_url": null,
+      "accessibility": "Official landing page retains a 218-page PDF labelled withdrawn 25 May 2022.",
+      "copyright_licence": "Crown copyright. Verify the document's own reuse conditions and third-party rights; no blanket permission to reproduce is assumed.",
+      "relevant_oms_sections": [
+        "01-infantry-doctrine/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Historical terminology only; no tactical sections selected"
+      ],
+      "review_status": "metadata_checked",
+      "identified_gaps": [
+        "Distinguish archived terminology from later doctrine; verify original identifier before citation."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.gov.uk/government/publications/army-doctrine-publication-operations"
+      ],
+      "notes": "Do not treat the still-accessible PDF or 2017 page update as proof of currency."
+    },
+    {
+      "key": "UK-PRIMER-2011",
+      "priority": "recent_british",
+      "title": "Army doctrine primer",
+      "identifier": "AC 71954",
+      "issuing_organisation": "UK Ministry of Defence / DCDC",
+      "edition_revision": "2011 public edition",
+      "publication_date": "2011-05-01",
+      "currency_status": "withdrawn",
+      "official_url": "https://www.gov.uk/government/publications/adp-army-doctrine-primer",
+      "document_url": null,
+      "accessibility": "Official page labelled Withdrawn; PDF remains linked.",
+      "copyright_licence": "Crown copyright. Verify the document's own reuse conditions and third-party rights; no blanket permission to reproduce is assumed.",
+      "relevant_oms_sections": [
+        "01-infantry-doctrine/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Part 1: reading and interpreting doctrine"
+      ],
+      "review_status": "metadata_checked",
+      "identified_gaps": [
+        "Historical context only; tactical vignettes excluded; withdrawal date/replacement not verified."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.gov.uk/government/publications/adp-army-doctrine-primer"
+      ],
+      "notes": "Older historical comparator, retained because it is a common public discovery result; outside the recent working window."
+    },
+    {
+      "key": "UK-JSP822-2024",
+      "priority": "recent_british",
+      "title": "Defence Individual Training",
+      "identifier": "JSP 822 V7.0, Volume 2",
+      "issuing_organisation": "UK Ministry of Defence",
+      "edition_revision": "Volume V3.0, policy V7.0 (February 2024)",
+      "publication_date": "2024-02",
+      "currency_status": "superseded",
+      "official_url": "https://www.gov.uk/government/publications/jsp-822-governance-and-management-of-defence-individual-training-education-and-skills",
+      "document_url": "https://assets.publishing.service.gov.uk/media/65ce3ec80f4eb1001aa9811d/JSP_822_V7.0__Vol_2_V3.0_-_Defence_Individual_Training.pdf",
+      "accessibility": "Older official PDF indexed; current landing page now uses 2026 chapters.",
+      "copyright_licence": "Crown copyright. Verify the document's own reuse conditions and third-party rights; no blanket permission to reproduce is assumed.",
+      "relevant_oms_sections": [
+        "syllabus.md"
+      ],
+      "relevant_publication_sections": [
+        "Historical comparison of training design; detailed review deferred"
+      ],
+      "review_status": "indexed_only",
+      "identified_gaps": [
+        "Replace stale volume references with current chapter/edition when citing education policy."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.gov.uk/government/publications/jsp-822-governance-and-management-of-defence-individual-training-education-and-skills"
+      ],
+      "notes": "2026 policy structure supersedes the 2024 framework; retain for edition history."
+    },
+    {
+      "key": "UK-JSP375-05-2024",
+      "priority": "recent_british",
+      "title": "First Aid",
+      "identifier": "JSP 375, Volume 1, Chapter 5",
+      "issuing_organisation": "UK Ministry of Defence",
+      "edition_revision": "V1.5",
+      "publication_date": "2024-07-23",
+      "currency_status": "superseded",
+      "official_url": "https://assets.publishing.service.gov.uk/media/66f42835c71e42688b65ec29/JSP_375_Chapter_5-First_Aid.pdf",
+      "document_url": null,
+      "accessibility": "Older official PDF indexed; new V1.7 amendment record confirms later versions.",
+      "copyright_licence": "Crown copyright. Verify the document's own reuse conditions and third-party rights; no blanket permission to reproduce is assumed.",
+      "relevant_oms_sections": [
+        "07-medical/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Historical first-aid provision framework"
+      ],
+      "review_status": "indexed_only",
+      "identified_gaps": [
+        "Avoid using an old search result instead of the October 2026 edition."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://assets.publishing.service.gov.uk/media/66f42835c71e42688b65ec29/JSP_375_Chapter_5-First_Aid.pdf"
+      ],
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
+    },
+    {
+      "key": "US-TB508-2026",
+      "priority": "current_us",
+      "title": "Prevention, Treatment, and Management of Cold Weather Injuries",
+      "identifier": "TB MED 508",
+      "issuing_organisation": "Headquarters, Department of the Army",
+      "edition_revision": "09 February 2026 revision",
+      "publication_date": "2026-02-09",
+      "currency_status": "currently_listed",
+      "official_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45918-TB_MED_508-000-WEB-1.pdf",
+      "document_url": null,
+      "accessibility": "Official APD 144-page PDF retrieved; cover, supersession statement and contents inspected.",
+      "copyright_licence": "Approved for public release, unlimited distribution. Verify third-party material and specific reuse conditions; public distribution is not a blanket licence.",
+      "relevant_oms_sections": [
+        "04-cold-weather/index.md",
+        "07-medical/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Chapters 2-3: environment and physiology",
+        "Chapter 4: frostbite; Chapter 5: NFCI; Chapter 6: hypothermia; Chapter 8: personal measures"
+      ],
+      "review_status": "scoped_comparison",
+      "identified_gaps": [
+        "Clinical comparison of NFCI prevention and escalation is a release gate; professional diagnosis and treatment remain excluded."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45918-TB_MED_508-000-WEB-1.pdf"
+      ],
+      "notes": "Explicitly supersedes TB MED 508 dated 24 April 2005. Current public revision located; future amendments require rechecking."
+    },
+    {
+      "key": "US-FM722-C2",
+      "priority": "current_us",
+      "title": "Holistic Health and Fitness",
+      "identifier": "FM 7-22",
+      "issuing_organisation": "Headquarters, Department of the Army",
+      "edition_revision": "October 2020, incorporating Change 2 dated 1 August 2025",
+      "publication_date": "2020-10-01",
+      "currency_status": "currency_unconfirmed",
+      "official_url": "https://api.army.mil/e2/c/downloads/2026/11/09/c005ad49/holistic-health-and-fitness-fm-7-22.pdf",
+      "document_url": null,
+      "accessibility": "Official Army-hosted 240-page copy retrieved; cover/change sheet inspected.",
+      "copyright_licence": "Public-release distribution statement; check third-party acknowledgements and image rights before reuse.",
+      "relevant_oms_sections": [
+        "00-physical-fitness/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Chapters 3-7: readiness, physiology, programme design and physical readiness",
+        "Sleep and nutritional readiness sections"
+      ],
+      "review_status": "metadata_checked",
+      "identified_gaps": [
+        "Supplementary conditioning context only: Chapter 0 now uses British infantry benchmarks. British protocol verification and qualified fitness review remain open."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://api.army.mil/e2/c/downloads/2026/11/09/c005ad49/holistic-health-and-fitness-fm-7-22.pdf"
+      ],
+      "notes": "Official-hosted amended copy found; APD catalogue currency not independently confirmed. Some internal date lines differ; cite the cover and change sheet explicitly."
+    },
+    {
+      "key": "US-ADP70-2024",
+      "priority": "current_us",
+      "title": "Training",
+      "identifier": "ADP 7-0",
+      "issuing_organisation": "Headquarters, Department of the Army",
+      "edition_revision": "29 April 2024 edition",
+      "publication_date": "2024-04-29",
+      "currency_status": "currency_unconfirmed",
+      "official_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN40738-ADP_7-0-000-WEB-2.pdf",
+      "document_url": null,
+      "accessibility": "Official APD 36-page PDF retrieved; publication date also corroborated by Army release article.",
+      "copyright_licence": "Approved for public release; check third-party rights before reproduction.",
+      "relevant_oms_sections": [
+        "syllabus.md",
+        "appendices/assessment-administration.md"
+      ],
+      "relevant_publication_sections": [
+        "Chapter 3: principles of training; training management cycle"
+      ],
+      "review_status": "metadata_checked",
+      "identified_gaps": [
+        "Develop observed teaching trials and moderation evidence; omit weapons/live-fire proficiency."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN40738-ADP_7-0-000-WEB-2.pdf"
+      ],
+      "notes": "Supersedes 31 July 2019 edition. Current public copy located; catalogue active status not separately verified."
+    },
+    {
+      "key": "US-ATP6221-2024",
+      "priority": "current_us",
+      "title": "Providing Feedback: Counseling–Coaching–Mentoring",
+      "identifier": "ATP 6-22.1",
+      "issuing_organisation": "Headquarters, Department of the Army",
+      "edition_revision": "13 February 2024 edition",
+      "publication_date": "2024-02-13",
+      "currency_status": "currency_unconfirmed",
+      "official_url": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/2BB99768-8195-4CE6-A8AA-97D78A14849C-1404404971500/ATP6_22x1.pdf",
+      "document_url": null,
+      "accessibility": "Official PDF extracts indexed; direct retrieval failed.",
+      "copyright_licence": "Preface explicitly states copyrighted material is incorporated, including ICF content used with permission. Do not assume that permission extends to OMS.",
+      "relevant_oms_sections": [
+        "02-organisation-leadership/index.md",
+        "appendices/assessment-administration.md"
+      ],
+      "relevant_publication_sections": [
+        "Chapter 1: communication and feedback; Chapters 3-4: coaching and mentoring"
+      ],
+      "review_status": "indexed_only",
+      "identified_gaps": [
+        "Expand feedback examples after review; military personnel counselling policy is not a training requirement."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/2BB99768-8195-4CE6-A8AA-97D78A14849C-1404404971500/ATP6_22x1.pdf"
+      ],
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
+    },
+    {
+      "key": "US-TC32526",
+      "priority": "current_us",
+      "title": "Map Reading and Land Navigation",
+      "identifier": "TC 3-25.26",
+      "issuing_organisation": "Headquarters, Department of the Army",
+      "edition_revision": "November 2013 public catalogue entry",
+      "publication_date": "2013-11-15",
+      "currency_status": "currency_unconfirmed",
+      "official_url": "https://safety.army.mil/ON-DUTY/Military-Operations-and-Training/Tactical-Safety",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_c/NOCASE-TC_3-25.26-000-WEB-0.pdf",
+      "accessibility": "Official Army safety page lists the publication; linked APD PDF could not be retrieved.",
+      "copyright_licence": "Reuse conditions not inspected because original retrieval failed; reference only.",
+      "relevant_oms_sections": [
+        "03-outdoor-skills/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Map interpretation, grids, scale and compass: section numbers await original retrieval"
+      ],
+      "review_status": "indexed_only",
+      "identified_gaps": [
+        "Obtain original and verify amendment state; British grid/datum teaching must remain locally correct."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://safety.army.mil/ON-DUTY/Military-Operations-and-Training/Tactical-Safety"
+      ],
+      "notes": "Old date does not prove withdrawal. Placement here is a current-source search candidate, not a claim of active APD status."
+    },
+    {
+      "key": "US-TB507-2022",
+      "priority": "current_us",
+      "title": "Heat Stress Control and Heat Casualty Management",
+      "identifier": "TB MED 507",
+      "issuing_organisation": "Headquarters, Department of the Army",
+      "edition_revision": "12 April 2022 revision cited by official Army sources",
+      "publication_date": "2022-04-12",
+      "currency_status": "currency_unconfirmed",
+      "official_url": "https://www.armyupress.army.mil/Journals/NCO-Journal/Archives/2022/August/Surviving-the-March/",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN35159-TB_MED_507-000-WEB-1.pdf",
+      "accessibility": "Official Army article cites the bulletin; cited APD PDF returned 404.",
+      "copyright_licence": "Original rights notice not inspected; link/reference only.",
+      "relevant_oms_sections": [
+        "05-hot-weather/index.md",
+        "07-medical/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Prevention and recognition sections await original retrieval"
+      ],
+      "review_status": "indexed_only",
+      "identified_gaps": [
+        "Recover official current copy; do not import military fluid/work-rest prescriptions from an unavailable original."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.armyupress.army.mil/Journals/NCO-Journal/Archives/2022/August/Surviving-the-March/"
+      ],
+      "notes": "official_url is the source of the precise citation; document_url is recorded as failed, not a usable download."
+    },
+    {
+      "key": "US-ATP39097",
+      "priority": "current_us",
+      "title": "Mountain Warfare and Cold Weather Operations",
+      "identifier": "ATP 3-90.97",
+      "issuing_organisation": "Headquarters, Department of the Army",
+      "edition_revision": "29 April 2016 edition",
+      "publication_date": "2016-04-29",
+      "currency_status": "currency_unconfirmed",
+      "official_url": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/C74C72DD-6879-402C-A7EB-490971A3776A-1462907708451/atp3-90.97.pdf",
+      "document_url": null,
+      "accessibility": "Official cover/contents indexed; direct retrieval failed.",
+      "copyright_licence": "Cover says approved for public release; verify individual rights before reuse.",
+      "relevant_oms_sections": [
+        "03-outdoor-skills/index.md",
+        "04-cold-weather/index.md",
+        "06-communications/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Chapter 1: environment; Chapter 9: communications; education/safety comparison only"
+      ],
+      "review_status": "indexed_only",
+      "identified_gaps": [
+        "Outdoor specialist to identify ordinary walking/clothing lessons; mountaineering and combat methods excluded."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/C74C72DD-6879-402C-A7EB-490971A3776A-1462907708451/atp3-90.97.pdf"
+      ],
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
+    },
+    {
+      "key": "US-TC4023",
+      "priority": "current_us",
+      "title": "Field Hygiene and Sanitation",
+      "identifier": "TC 4-02.3",
+      "issuing_organisation": "Headquarters, Department of the Army",
+      "edition_revision": "6 May 2015 edition",
+      "publication_date": "2015-05-06",
+      "currency_status": "currency_unconfirmed",
+      "official_url": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/1EAD57DC-E5FD-4AA0-8950-47E669AA5031-1431026487808/tc_4-02x3.pdf",
+      "document_url": null,
+      "accessibility": "Official cover/contents indexed; full retrieval unverified.",
+      "copyright_licence": "Public-release statement indexed; verify rights and current edition.",
+      "relevant_oms_sections": [
+        "03-outdoor-skills/index.md",
+        "07-medical/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Chapter 2: personal hygiene, sanitation, waste, water and foodborne illness"
+      ],
+      "review_status": "indexed_only",
+      "identified_gaps": [
+        "Expand event hygiene and food/water planning with civilian public-health evidence; no military sanitation doses adopted."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/1EAD57DC-E5FD-4AA0-8950-47E669AA5031-1431026487808/tc_4-02x3.pdf"
+      ],
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
+    },
+    {
+      "key": "US-ATP60253",
+      "priority": "current_us",
+      "title": "Techniques for Tactical Radio Operations",
+      "identifier": "ATP 6-02.53",
+      "issuing_organisation": "Headquarters, Department of the Army",
+      "edition_revision": "13 February 2020 edition",
+      "publication_date": "2020-02-13",
+      "currency_status": "currency_unconfirmed",
+      "official_url": "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/0C45D378-25E0-438E-8881-749EF51DE080-1452191121290/atp6_02x53.pdf",
+      "document_url": null,
+      "accessibility": "Official cover/preface/contents indexed; full retrieval unverified.",
+      "copyright_licence": "Public-release statement indexed; check third-party rights before reuse.",
+      "relevant_oms_sections": [
+        "06-communications/index.md"
+      ],
+      "relevant_publication_sections": [
+        "General propagation/interoperability concepts; Appendix I: spelling and number conventions"
+      ],
+      "review_status": "indexed_only",
+      "identified_gaps": [
+        "Add a locally agreed spelling/number exercise after equipment and regulatory review; exclude tactical networks, cryptographic procedures and electronic warfare."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://rdl.train.army.mil/catalog-ws/view/100.ATSC/0C45D378-25E0-438E-8881-749EF51DE080-1452191121290/atp6_02x53.pdf"
+      ],
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
+    },
+    {
+      "key": "US-TB508-2005",
+      "priority": "recent_us",
+      "title": "Prevention and Management of Cold-Weather Injuries",
+      "identifier": "TB MED 508",
+      "issuing_organisation": "Headquarters, Department of the Army",
+      "edition_revision": "24 April 2005 edition",
+      "publication_date": "2005-04-24",
+      "currency_status": "superseded",
+      "official_url": "https://safety.army.mil/Portals/0/Documents/MEDIA/SEASONALSAFTEYCAMPAIGNS/FALLWINTERSAFETY2020/TB_MED_508.pdf",
+      "document_url": null,
+      "accessibility": "Official Army safety-hosted old PDF indexed and accessible to search.",
+      "copyright_licence": "Approved for public release; verify third-party material before reuse.",
+      "relevant_oms_sections": [
+        "04-cold-weather/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Historical contents only"
+      ],
+      "review_status": "indexed_only",
+      "identified_gaps": [
+        "Avoid stale clinical recommendations; compare only with qualified review of the 2026 replacement."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://safety.army.mil/Portals/0/Documents/MEDIA/SEASONALSAFTEYCAMPAIGNS/FALLWINTERSAFETY2020/TB_MED_508.pdf"
+      ],
+      "notes": "Older historical exception to the recent window. The 2026 cover explicitly supersedes this edition."
+    },
+    {
+      "key": "NATO-AJP32",
+      "priority": "other_authoritative",
+      "title": "Allied Joint Doctrine for Land Operations",
+      "identifier": "AJP-3.2",
+      "issuing_organisation": "NATO; UK Ministry of Defence public release",
+      "edition_revision": "Edition B, Version 1",
+      "publication_date": "2022-02",
+      "currency_status": "currently_listed",
+      "official_url": "https://www.gov.uk/government/publications/allied-joint-doctrine-for-land-operations-ajp-32",
+      "document_url": null,
+      "accessibility": "Official landing page lists a 155-page PDF and accessibility limitations.",
+      "copyright_licence": "NATO/document-specific rights require inspection; generic GOV.UK footer is insufficient.",
+      "relevant_oms_sections": [
+        "01-infantry-doctrine/index.md"
+      ],
+      "relevant_publication_sections": [
+        "Terminology/context only; detailed section selection pending"
+      ],
+      "review_status": "metadata_checked",
+      "identified_gaps": [
+        "Do not mistake NATO/UK joint doctrine for an infantry training training syllabus; no operational procedures adopted."
+      ],
+      "verification_date": "2026-12-03",
+      "verification_evidence": [
+        "https://www.gov.uk/government/publications/allied-joint-doctrine-for-land-operations-ajp-32"
+      ],
+      "notes": "Scope: soldier training, education, administration and safety. Source-specific instruction remains subject to evidence and independent review."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "OMS-03-FLD-002",
+  "title": "Set up and restore a permitted shelter site",
+  "chapter": 3,
+  "status": "draft",
+  "version": "0.2.1",
+  "source_section": "03-outdoor-skills/index.md#38-shelter-food-water-and-hygiene-routines",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Select a site and use shelter without creating avoidable hazards"
+  ],
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Identifies permission, overhead, flood and access considerations before setup",
+      "Demonstrates a stable shelter with clear exits following equipment instructions",
+      "Rejects combustion inside the shelter and restores the site with waste removed"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf",
+    "https://weather.metoffice.gov.uk/guides/mountain/forecast",
+    "https://www.hse.gov.uk/gas/domestic/co.htm"
+  ],
+  "review": []
+}

@@ -1,18 +1,35 @@
 {
   "id": "OMS-03-FLD-001",
-  "title": "Prepare for a recreational outdoor activity",
+  "title": "Prepare for a field training exercise",
   "chapter": 3,
   "status": "draft",
+  "version": "0.2.1",
+  "source_section": "03-outdoor-skills/index.md#personal-administration-and-hygiene",
+  "prerequisites": [],
   "learning_outcomes": [
     "Select appropriate clothing and equipment",
     "Plan food, water and hygiene"
   ],
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
   "assessment": {
     "method": "practical",
     "criteria": [
-      "Explains equipment choices for supplied weather and route",
-      "Includes navigation backup, emergency contact and waste arrangements"
+      "Explains equipment choices for the supplied weather, route and duration",
+      "Includes navigation backup, emergency contact, lighting and dry reserve",
+      "Explains accessible food, safe water resupply, hand hygiene and waste arrangements"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
     ]
   },
-  "references": []
+  "references": [
+    "https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf",
+    "https://weather.metoffice.gov.uk/guides/mountain/forecast",
+    "https://www.hse.gov.uk/gas/domestic/co.htm"
+  ],
+  "review": []
 }

@@ -1,0 +1,30 @@
+{
+  "id": "OMS-01-SIM-002",
+  "title": "Apply consent and public boundaries",
+  "chapter": 1,
+  "status": "draft",
+  "version": "0.2.1",
+  "source_section": "01-infantry-doctrine/index.md#17-conduct-welfare-and-civilian-boundaries",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Explain the limits of exercise appointments and soldiers' rights"
+  ],
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "assessment": {
+    "method": "oral",
+    "criteria": [
+      "Rejects a supplied exercise order that overrides withdrawal of consent or welfare access",
+      "Stops a scenario when a member of the public enters its area",
+      "Refers site permissions and unresolved local legal questions to the exercise director"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
+    ]
+  },
+  "references": [],
+  "review": []
+}

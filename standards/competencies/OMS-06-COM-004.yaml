@@ -1,0 +1,34 @@
+{
+  "id": "OMS-06-COM-004",
+  "title": "Inspect and allocate exercise communications equipment",
+  "chapter": 6,
+  "status": "draft",
+  "version": "0.2.1",
+  "source_section": "06-communications/index.md#67-selecting-and-checking-equipment",
+  "prerequisites": [
+    "OMS-06-COM-003"
+  ],
+  "learning_outcomes": [
+    "Check equipment and maintain an allocation record"
+  ],
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Checks battery, antenna, push-to-talk, audio and damage using manufacturer instructions",
+      "Records radio configuration, assigned user and spare or alternative",
+      "Demonstrates both directions of a permitted or offline test and records any fault"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.ofcom.org.uk/spectrum/radio-equipment/licence-exempt-devices"
+  ],
+  "review": []
+}

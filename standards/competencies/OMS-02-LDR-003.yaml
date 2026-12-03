@@ -1,0 +1,32 @@
+{
+  "id": "OMS-02-LDR-003",
+  "title": "Conduct a factual after-action review",
+  "chapter": 2,
+  "status": "draft",
+  "version": "0.2.1",
+  "source_section": "02-organisation-leadership/index.md#210-review-and-improvement",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Turn observations into assigned improvements"
+  ],
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "assessment": {
+    "method": "mixed",
+    "criteria": [
+      "Separates supplied observations from interpretations",
+      "Records an action, owner and review date tied to an observed problem",
+      "Explains how to protect confidential incident details and check the action later"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.hse.gov.uk/event-safety/incidents-and-emergencies.htm"
+  ],
+  "review": []
+}

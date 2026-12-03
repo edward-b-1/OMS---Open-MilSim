@@ -1,0 +1,33 @@
+{
+  "id": "OMS-05-HEAT-004",
+  "title": "Respond to a simulated heat welfare concern",
+  "chapter": 5,
+  "status": "draft",
+  "version": "0.2.1",
+  "source_section": "05-hot-weather/index.md#58-rehearsal-and-follow-up",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Stop activity and coordinate help for a worsening scenario"
+  ],
+  "conditions": "Use tabletop cards, a mannequin or benign equipment demonstrations with qualified subject supervision. No induced illness, real treatment or real emergency calls.",
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Stops activity on the supplied illness report and arranges a cooler place and assistance",
+      "Escalates immediately when the facilitator adds confusion",
+      "Hands over observed facts and does not clear the soldier to resume activity"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for real illness, unsafe exposure, attempted treatment on a casualty actor or confusion between simulation and a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines"
+  ],
+  "review": []
+}

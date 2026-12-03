@@ -1,0 +1,30 @@
+{
+  "id": "OMS-01-SIM-003",
+  "title": "Brief exercise instructions and cease-training procedures",
+  "chapter": 1,
+  "status": "draft",
+  "version": "0.2.1",
+  "source_section": "01-infantry-doctrine/index.md#exercise-control-and-safety",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Communicate the site exercise instructions before an activity"
+  ],
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Identifies boundaries, protective requirements, safe zones and directing staff",
+      "States the real stop wording and explains the immediate soldier response",
+      "Checks another soldier can explain the stop and welfare arrangements"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
+    ]
+  },
+  "references": [],
+  "review": []
+}

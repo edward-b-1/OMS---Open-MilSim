@@ -3,16 +3,34 @@
   "title": "Explain first-aid scope and escalation",
   "chapter": 7,
   "status": "draft",
+  "version": "0.2.1",
+  "source_section": "07-medical/index.md#710-handover-and-professional-boundaries",
+  "prerequisites": [],
   "learning_outcomes": [
     "Identify serious injury warning signs",
-    "Explain limits of participant training"
+    "Explain limits of soldier training"
   ],
+  "conditions": "Use tabletop cards, a mannequin or benign equipment demonstrations with qualified subject supervision. No induced illness, real treatment or real emergency calls.",
   "assessment": {
     "method": "oral",
     "criteria": [
-      "Identifies serious bleeding and altered consciousness as requiring escalation",
-      "Describes appropriate initial assistance and distinguishes professional interventions"
+      "Identifies serious bleeding and altered consciousness as requiring urgent escalation",
+      "Describes initial help within training and distinguishes professional interventions",
+      "Explains that lack of a certificate must not delay emergency calling, dispatcher-guided CPR or AED use"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for real illness, unsafe exposure, attempted treatment on a casualty actor or confusion between simulation and a real emergency"
     ]
   },
-  "references": []
+  "references": [
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+    "https://www.nhs.uk/conditions/burns-and-scalds/",
+    "https://www.nhs.uk/conditions/cuts-and-grazes/"
+  ],
+  "review": []
 }

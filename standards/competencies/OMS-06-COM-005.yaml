@@ -1,0 +1,32 @@
+{
+  "id": "OMS-06-COM-005",
+  "title": "Plan coverage checks and fallback",
+  "chapter": 6,
+  "status": "draft",
+  "version": "0.2.1",
+  "source_section": "06-communications/index.md#610-coverage-and-failure-rehearsal",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Plan reliable communication and a safe response to a missed check"
+  ],
+  "conditions": "Use the supplied exercise brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "assessment": {
+    "method": "mixed",
+    "criteria": [
+      "Records planned coverage checks and identified dead spots on a safe route",
+      "Specifies check-in arrangements and control's missed-check action",
+      "Uses an agreed fallback without splitting the group or entering hazardous terrain"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.ofcom.org.uk/spectrum/radio-equipment/licence-exempt-devices"
+  ],
+  "review": []
+}

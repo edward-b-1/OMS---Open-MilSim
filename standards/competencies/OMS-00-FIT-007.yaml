@@ -1,0 +1,61 @@
+{
+  "id": "OMS-00-FIT-007",
+  "title": "Meet the regular infantry entry fitness standard",
+  "chapter": 0,
+  "status": "draft",
+  "version": "0.1.2",
+  "source_section": "00-physical-fitness/index.md#02-entry-fitness-measure-strength-power-and-endurance",
+  "prerequisites": [
+    "OMS-00-FIT-006"
+  ],
+  "learning_outcomes": [
+    "Demonstrate the published regular infantry entry strength, power and endurance targets"
+  ],
+  "conditions": "Qualified physical-training and safety review, appropriate soldier screening and progressive preparation are required before use. Verify and retain the complete current protocol, equipment and conditions before awarding a benchmark result. No substitutions may be counted as equivalent.",
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Completes all benchmark targets using the current verified Army entry-test methods",
+      "Records valid attempts, actual results, equipment, calibration, course and conditions",
+      "Meets every target separately; no averaging or substitution of a deadlift for the isometric pull"
+    ],
+    "evidence": [
+      "Assessor-signed test sheet with actual measured results for every target",
+      "Verified protocol/source revision, equipment and calibration, soldier preparation, conditions and any stop or invalid attempt"
+    ],
+    "safety_stops": [
+      "Stop for pain, collapse, unusual breathing, confusion, loss of safe technique, unsafe environmental conditions or withdrawal of consent",
+      "Do not start heavy or maximal work without the agreed preparation, qualified supervision and verified protocol"
+    ]
+  },
+  "references": [
+    "https://jobs.army.mod.uk/roles/infantry/infantry-soldier/",
+    "https://jobs.army.mod.uk/how-to-join/can-i-apply/fitness/",
+    "https://www.army.mod.uk/media/8240/fit-to-fight-the-new-role-fitness-test-e.pdf",
+    "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/",
+    "https://www.army.mod.uk/support-and-training/health-performance-and-wellbeing/healthy-lifestyle-factors/",
+    "https://pubmed.ncbi.nlm.nih.gov/40404303/"
+  ],
+  "review": [],
+  "benchmark": {
+    "profile": "Regular Infantry Soldier RFT(E)",
+    "source_url": "https://jobs.army.mod.uk/roles/infantry/infantry-soldier/",
+    "source_locator": "Role details / Entry requirements / Fitness; methods on the Army fitness assessment page",
+    "currency": "Live role and method pages checked 3 December 2026; recheck before assessment.",
+    "targets": [
+      {
+        "activity": "Isometric mid-thigh pull",
+        "requirement": "At least 76 kg on the calibrated test instrument's force display; not a 76 kg barbell deadlift."
+      },
+      {
+        "activity": "Seated medicine-ball throw",
+        "requirement": "At least 3.1 m using a 4 kg ball."
+      },
+      {
+        "activity": "Continuous run",
+        "requirement": "2 km in no more than 10 min 15 s."
+      }
+    ],
+    "protocol_limits": "Use the approved entry-test instruction. Allow two 5-second pull attempts and record the best valid result. Allow three seated throws and record the longest valid result. Use a measured flat run after an 800 m warm-up. Confirm screening and supervision before starting."
+  }
+}

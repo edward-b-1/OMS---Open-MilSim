@@ -1,10 +1,10 @@
 # Chapter 7 – Medical
 
-**Status: draft; requires qualified clinical review and current authoritative references.** This material is introductory and is not a substitute for hands-on accredited first-aid training.
+**Status: draft.** This material is introductory and is not a substitute for hands-on accredited first-aid training.
 
 ## Emergency casualty assessment
 
-Check for hazards before approaching. Assess responsiveness and normal breathing, summon emergency assistance when needed and follow the dispatcher. If an adult is unresponsive and not breathing normally, call emergency services, begin CPR and use an automated external defibrillator (AED) as soon as available, following its prompts. In Britain use 999 or 112. Do not delay the call to complete paperwork or an exercise assessment.
+Check for hazards before approaching. For an unresponsive adult, call 999 immediately in Britain (112 is also available), preferably on speakerphone. Assess breathing while the call connects and follow the call handler. If unresponsive with abnormal breathing, start CPR and use an automated external defibrillator (AED) as soon as available, following its prompts. Gasping is not normal breathing. Do not delay help for assessment paperwork.
 
 ## Civilian trauma first aid
 
@@ -16,16 +16,52 @@ Clean minor wounds with clean running water and cover with a suitable dressing. 
 
 ## Environmental injuries
 
-See [Cold Weather Training](../04-cold-weather/index.md) and [Hot Weather Training](../05-hot-weather/index.md). Stop exposure, request assistance and monitor the casualty. Do not continue an exercise with an injured participant simply to complete a simulated objective.
+See [Cold Weather Training](../04-cold-weather/index.md) and [Hot Weather Training](../05-hot-weather/index.md). Stop exposure, request assistance and monitor the casualty. Do not continue an exercise with an injured soldier simply to complete a simulated objective.
 
 ## Equipment and escalation
 
-An event first-aid provision should reflect site access, activity, participant numbers and response time. Identify trained first aiders, equipment location, AED availability and emergency access before starting. Provide a clear location, hazards, casualty condition and contact number to emergency services. Maintain privacy and record factual incident details.
+An exercise first-aid provision should reflect site access, activity, soldier numbers and response time. Identify trained first aiders, equipment location, AED availability and emergency access before starting. Provide a clear location, hazards, casualty condition and contact number to emergency services. Maintain privacy and record factual incident details.
 
 ## Qualification boundaries
 
-Ordinary participants should provide assistance within their training and follow emergency instructions. Accredited training is necessary for reliable practical CPR, AED use and trauma first aid. Invasive procedures, prescription medicines and professional diagnosis require appropriate qualifications and authority. Simulate injuries using safe props and mannequins rather than actual harm.
+Soldiers should provide assistance within their capabilities and follow emergency instructions. Practical first-aid training is strongly encouraged; lack of a certificate must not delay an emergency call, dispatcher-guided CPR or use of an AED, which anyone can use. Invasive procedures, prescription medicines and professional diagnosis require appropriate qualifications and authority. Represent casualties with training aids and mannequins; do not cause injury during training.
+
+## 7.7 First-aid provision before activity
+
+Name the person coordinating provision, qualified responders and deputies. Confirm their actual training and scope, equipment, access to the site and arrangements when they are unavailable. Consider activity, attendance, remoteness and likely response time with an appropriate provider. A bag labelled medical does not replace a provision plan.
+
+Create a location sheet: site address, verified grid reference or coordinates with datum, access gate, rendezvous, gate-opening arrangements, known hazards and contact number. Check that a phone can make contact from the intended area and establish a fallback. Identify AED availability and accessibility without assuming a nearby device can always be retrieved. Brief all soldiers on how to summon help.
+
+Verify the provider's qualifications against the medical support required for the exercise. A military background or exercise appointment alone does not establish the necessary qualification.
+
+## 7.8 CPR and AED learning
+
+Compress the adult chest at 100–120 compressions per minute, 5–6 cm deep, allowing recoil. Trained rescuers can use 30 compressions to 2 breaths; otherwise give continuous compressions and follow dispatcher guidance. Use an AED promptly and follow its instructions. Learn and practise with an instructor and a mannequin; this is adult introductory content, not a paediatric or specialist resuscitation course.
+
+During teaching, use a disconnected trainer AED and clearly designated mannequins. Never deliver chest compressions or shocks to a casualty actor. Stop the simulation if a real emergency arises. A written or oral OMS assessment of recognition cannot demonstrate practical CPR competence. Record accredited practical training separately from OMS achievement.
+
+## 7.9 Bleeding, injuries and ongoing observation
+
+Call for emergency assistance and apply firm direct pressure for life-threatening external bleeding. Protect yourself from blood contact where possible and ask a responsive casualty to help apply pressure. Trained responders may use haemostatic dressings or a tourniquet when appropriate; do not delay an emergency call or direct pressure while looking for specialist equipment. This handbook does not teach device application or invasive trauma care.
+
+For suspected head, neck or major limb injury, avoid unnecessary movement and follow emergency guidance. If immediate danger requires movement, prioritise safety and ask the dispatcher for help. Observe responsiveness and breathing while awaiting assistance and report deterioration. Do not offer food or drink to someone with impaired consciousness. Environmental exposure remains relevant even while attention is focused on an injury.
+
+Clean and dress small wounds. Cool thermal burns under cool running water for 20 minutes while preventing general chilling. Leave stuck material in place. Large or deep burns, burns to sensitive areas and electrical or chemical causes need urgent care. Do not use creams or ice.
+
+An eye injury, breathing difficulty, severe allergic reaction, seizure or stroke-like symptoms should not be treated as a minor scenario inconvenience. Activate appropriate urgent assistance and follow the dispatcher. Learn condition-specific care, choking response and personal emergency medicine assistance through qualified first-aid training. Never practise choking manoeuvres or medicine delivery on another soldier as an OMS exercise.
+
+## 7.10 Handover and professional boundaries
+
+Give responders a concise factual account: location and access, what happened and when, number of casualties, observed condition, changes and help already given. State uncertainties and known hazards. Give only relevant personal information and preserve privacy. Arrange an informed person to meet responders without leaving the casualty unsupported. Record facts after urgent care is underway.
+
+| Appointment or qualification | Expected scope |
+| --- | --- |
+| Soldier | Recognise concern, stop training, call for help, follow dispatcher and AED prompts |
+| Trained first aider | Act within current training and exercise arrangements; document and escalate |
+| Healthcare professional | Act within professional competence, applicable authority and medical governance |
+
+An exercise appointment does not extend clinical authority. Do not prescribe, diagnose or perform invasive procedures on the strength of OMS alone. Exercise staff should agree personal medication access with soldiers without collecting unnecessary clinical histories. Review actual incidents with qualified responders before changing medical instruction.
 
 ## Assessment
 
-See [OMS-07-MED-001 and OMS-07-MED-002](../appendices/assessments.md).
+Use the [chapter 7 assessment standards](assessments.md) with appropriately qualified supervision. The standards assess introductory recognition, planning and escalation; they do not award a first-aid qualification.

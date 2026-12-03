@@ -1,0 +1,34 @@
+{
+  "id": "OMS-00-FIT-005",
+  "title": "Review recovery and adjust training",
+  "chapter": 0,
+  "status": "deprecated",
+  "version": "0.2.1",
+  "source_section": "00-physical-fitness/index.md#07-a-repeatable-session-and-training-log",
+  "prerequisites": [],
+  "learning_outcomes": [
+    "Interpret a training log without diagnosing medical conditions"
+  ],
+  "conditions": "Use the supplied event brief and a permitted, accessible setting. Agree adjustments, boundaries and stop arrangements before starting.",
+  "assessment": {
+    "method": "oral",
+    "criteria": [
+      "Identifies differences in route, load and conditions that affect comparison",
+      "Uses the supplied fatigue or pain scenario to reduce or postpone activity",
+      "Explains privacy and the need for individual advice for persistent symptoms"
+    ],
+    "evidence": [
+      "Assessor notes recording the response or observation against every criterion",
+      "Retained plan, log or scenario sheet where the task produces one"
+    ],
+    "safety_stops": [
+      "Stop for loss of consent, unsafe conditions, unauthorised transmission or a real emergency"
+    ]
+  },
+  "references": [
+    "https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report/uk-chief-medical-officers-physical-activity-guidelines",
+    "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/"
+  ],
+  "review": [],
+  "retirement": "Withdrawn with the rejected generic fitness chapter on 3 December 2026. Original definition retained as a tombstone; no credit transfers to the new infantry benchmark."
+}
