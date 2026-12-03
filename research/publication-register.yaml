@@ -2,8 +2,99 @@
   "status": "initial_survey_complete_detailed_review_pending",
   "as_of": "2026-12-03",
   "baseline_commit": "3d2d9bb",
-  "scope": "Official-source discovery across all OMS chapters after the initial manuscript and assessment set. Metadata checks and selected comparisons only; not an exhaustive catalogue or independent specialist review.",
+  "scope": "Official-source discovery across all OMS chapters after the initial manuscript and assessment set. Metadata checks and selected comparisons only; not an exhaustive catalogue or independent specialist review. Chapter 0 replacement adds targeted British infantry entry, GCC benchmark and October 2026 policy-status sources.",
   "publications": [
+    {
+      "priority": "current_british",
+      "issuing_organisation": "British Army / UK Ministry of Defence",
+      "relevant_oms_sections": [
+        "00-physical-fitness/index.md"
+      ],
+      "review_status": "scoped_comparison",
+      "verification_date": "2026-12-03",
+      "copyright_licence": "MOD Crown copyright. Numerical benchmarks are referenced in original OMS text; no poster artwork is reproduced. Specific reuse rights must be verified before copying or adapting source content.",
+      "key": "UK-INFANTRY-RFTE",
+      "title": "Infantry Soldier: regular entry fitness requirements",
+      "identifier": "Army Jobs, Infantry Soldier role page / RFT(E)",
+      "edition_revision": "Live role page and fitness-method page retrieved 3 December 2026",
+      "publication_date": "Undated live page",
+      "currency_status": "currently_listed",
+      "official_url": "https://jobs.army.mod.uk/roles/infantry/infantry-soldier/",
+      "document_url": "https://jobs.army.mod.uk/how-to-join/can-i-apply/fitness/",
+      "accessibility": "Both official HTML pages retrieved; regular and Reserve figures explicitly distinguished.",
+      "relevant_publication_sections": [
+        "Role details / Entry requirements / Fitness",
+        "Army fitness standards / assessment methods"
+      ],
+      "identified_gaps": [
+        "Current entry profile sourced. Qualified review and validated administration remain necessary; entry performance does not establish trained-infantry performance."
+      ],
+      "verification_evidence": [
+        "https://jobs.army.mod.uk/roles/infantry/infantry-soldier/",
+        "https://jobs.army.mod.uk/how-to-join/can-i-apply/fitness/"
+      ],
+      "notes": "Use the live soldier role and methods pages over contradictory older recruitment Q&A. Mid-thigh pull is an isometric force reading, not a barbell deadlift mass."
+    },
+    {
+      "priority": "current_british",
+      "issuing_organisation": "British Army / UK Ministry of Defence",
+      "relevant_oms_sections": [
+        "00-physical-fitness/index.md"
+      ],
+      "review_status": "scoped_comparison",
+      "verification_date": "2026-12-03",
+      "copyright_licence": "MOD Crown copyright. Numerical benchmarks are referenced in original OMS text; no poster artwork is reproduced. Specific reuse rights must be verified before copying or adapting source content.",
+      "key": "UK-INFANTRY-GCC-RFTS",
+      "title": "Fit to Fight: the new GCC Physical Employment Standards",
+      "identifier": "British Army Fit to Fight public poster; formal policy identifier not verified",
+      "edition_revision": "Undated introductory five-page PDF; 2019 implementation referenced internally",
+      "publication_date": "Undated (2019-era introduction)",
+      "currency_status": "currency_unconfirmed",
+      "official_url": "https://www.army.mod.uk/media/8240/fit-to-fight-the-new-role-fitness-test-e.pdf",
+      "document_url": null,
+      "accessibility": "Official five-page PDF retrieved. Page 4 provides the regular Infantry/RAC GCC figures; page 5 is explicitly an interim Reserve panel.",
+      "relevant_publication_sections": [
+        "PDF page 4: GCC RFT(S), events 1-6",
+        "PDF pages 1-3: distinguish entry, basic training and historical SCR"
+      ],
+      "identified_gaps": [
+        "Complete current AGAI 7/ITR test instructions, load composition, dress, pacing, geometry, transitions and rest rules must be obtained and qualified review completed before equivalent assessment."
+      ],
+      "verification_evidence": [
+        "https://www.army.mod.uk/media/8240/fit-to-fight-the-new-role-fitness-test-e.pdf",
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/"
+      ],
+      "notes": "Headline numbers adopted as the published OMS infantry benchmark, with explicit currency limits. Official hosting and the 2026 confirmation of RFT(S) do not verify every poster detail as current policy. Do not transplant non-GCC or Reserve-interim tables."
+    },
+    {
+      "priority": "current_british",
+      "issuing_organisation": "British Army / UK Ministry of Defence",
+      "relevant_oms_sections": [
+        "00-physical-fitness/index.md"
+      ],
+      "review_status": "scoped_comparison",
+      "verification_date": "2026-12-03",
+      "copyright_licence": "UK Parliament copyright/terms apply to the parliamentary page. Original OMS paraphrase and reference only; no blanket reuse claim.",
+      "key": "UK-MOD-FITNESS-2026",
+      "title": "MOD answer on adequacy of Army fitness requirements",
+      "identifier": "UK Parliament written question 29490 (tabled 14 September 2026)",
+      "edition_revision": "Written answer, 12 October 2026",
+      "publication_date": "2026-10-12",
+      "currency_status": "currently_listed",
+      "official_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/",
+      "document_url": null,
+      "accessibility": "Official parliamentary HTML answer retrieved.",
+      "relevant_publication_sections": [
+        "MOD answer: SCA introduced April 2026; CPRE; formal review of RFT(S)"
+      ],
+      "identified_gaps": [
+        "Confirms the role-specific framework and current review, but supplies no numerical RFT(S) matrix or complete administration protocol."
+      ],
+      "verification_evidence": [
+        "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/"
+      ],
+      "notes": "Use to distinguish current conditioning policy from the older SCR poster. It is not evidence that an RFT review has already changed particular pass thresholds."
+    },
     {
       "key": "UK-JSP375-41",
       "priority": "current_british",
@@ -479,7 +570,7 @@
       ],
       "review_status": "metadata_checked",
       "identified_gaps": [
-        "Review training progression, recovery and accessible adaptations with a qualified fitness specialist; no service fitness scores adopted."
+        "Supplementary conditioning context only: Chapter 0 now uses British infantry benchmarks. British protocol verification and qualified fitness review remain open."
       ],
       "verification_date": "2026-12-03",
       "verification_evidence": [

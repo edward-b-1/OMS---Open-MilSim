@@ -59,14 +59,17 @@ def load_records(root=ROOT):
             raise ValueError(f"Duplicate ID or filename mismatch: {path.name}")
         if int(ident.split("-")[1]) != record["chapter"]:
             raise ValueError(f"Chapter mismatch: {ident}")
-        source, anchor = record["source_section"].split("#")
-        target = (root / "docs" / source).resolve()
-        if not target.is_relative_to((root / "docs").resolve()) or not target.is_file():
-            raise ValueError(f"Missing or unsafe instructional source: {ident}")
-        if not source.startswith(f'{record["chapter"]:02d}-'):
-            raise ValueError(f"Instructional chapter mismatch: {ident}")
-        if anchor not in heading_ids(target):
-            raise ValueError(f"Missing instructional heading: {ident}: {anchor}")
+        if record["status"] != "deprecated":
+            source, anchor = record["source_section"].split("#")
+            target = (root / "docs" / source).resolve()
+            if not target.is_relative_to((root / "docs").resolve()) or not target.is_file():
+                raise ValueError(f"Missing or unsafe instructional source: {ident}")
+            if not source.startswith(f'{record["chapter"]:02d}-'):
+                raise ValueError(f"Instructional chapter mismatch: {ident}")
+            if anchor not in heading_ids(target):
+                raise ValueError(f"Missing instructional heading: {ident}: {anchor}")
+        if "benchmark" in record and record["benchmark"]["source_url"] not in record["references"]:
+            raise ValueError(f"Benchmark source missing from references: {ident}")
         records[ident] = record
         if record["status"] != "deprecated":
             chapters.add(record["chapter"])
@@ -108,6 +111,18 @@ def load_records(root=ROOT):
     return list(records.values())
 
 
+def render_benchmark(record):
+    benchmark = record["benchmark"]
+    return [
+        f'### {benchmark["profile"]}', "",
+        f'[Official source]({benchmark["source_url"]}) — {benchmark["source_locator"]}.', "",
+        '**Currency:** ' + benchmark["currency"], "",
+        '| Activity | Published target |', '| --- | --- |',
+        *[f'| {row["activity"]} | {row["requirement"]} |' for row in benchmark["targets"]], "",
+        '**Protocol limits:** ' + benchmark["protocol_limits"], "",
+    ]
+
+
 def render_record(record, chapter_view=False):
     source = record["source_section"] if chapter_view else "../" + record["source_section"]
     if chapter_view:
@@ -134,8 +149,8 @@ def render_record(record, chapter_view=False):
         "**Review:** " + ("Recorded; inspect the canonical review evidence."
                          if record["review"] else "Independent review outstanding."), "",
     ]
-    if record["status"] == "deprecated":
-        lines[2:2] = ["**Retired identifier. Do not use for new assessments.**", ""]
+    if "benchmark" in record:
+        lines.extend(render_benchmark(record))
     return lines
 
 
@@ -148,11 +163,21 @@ def generated_outputs(records, root=ROOT):
         "# Assessment reference", "", notice, "",
         "[Administration, decisions and recording](assessment-administration.md)", "",
     ]
-    for record in sorted(records, key=lambda r: r["id"]):
+    active = [r for r in records if r["status"] != "deprecated"]
+    retired = sorted((r for r in records if r["status"] == "deprecated"), key=lambda r: r["id"])
+    for record in sorted(active, key=lambda r: r["id"]):
         lines.extend(render_record(record))
+    if retired:
+        lines.extend(["## Retired identifiers", "",
+                      "These records are retained as canonical tombstones and cannot be used for new assessments. "
+                      "Historical teaching references belong to the retired version in Git.", "",
+                      "| Identifier | Former title | Retirement |", "| --- | --- | --- |"])
+        for record in retired:
+            lines.append(f'| {record["id"]} | {record["title"]} | {record["retirement"]} |')
+        lines.append("")
     outputs = {root / "docs/appendices/assessments.md": "\n".join(lines)}
     for chapter in range(8):
-        selected = sorted((r for r in records if r["chapter"] == chapter), key=lambda r: r["id"])
+        selected = sorted((r for r in active if r["chapter"] == chapter), key=lambda r: r["id"])
         folder = selected[0]["source_section"].split("/")[0]
         lines = [
             f"# Chapter {chapter} assessment standards", "", notice, "",
@@ -163,6 +188,29 @@ def generated_outputs(records, root=ROOT):
         for record in selected:
             lines.extend(render_record(record, chapter_view=True))
         outputs[root / "docs" / folder / "assessments.md"] = "\n".join(lines)
+    benchmarks = [r for r in active if "benchmark" in r]
+    if benchmarks:
+        lines = ["# Infantry fitness benchmarks", "", notice, "",
+                 "[Chapter 0 instruction](index.md) · [Assessment standards](assessments.md)", "",
+                 "The entry profile is preparatory. The trained-infantry benchmark comprises both GCC profiles below. "
+                 "Check each profile's currency and protocol limits before using it.", ""]
+        for record in sorted(benchmarks, key=lambda r: r["id"]):
+            lines.extend([f'## {record["id"]}', "", *render_benchmark(record)])
+        outputs[root / "docs/00-physical-fitness/benchmarks.md"] = "\n".join(lines)
+        chapter_path = root / "docs/00-physical-fitness/index.md"
+        chapter_text = chapter_path.read_text(encoding="utf-8")
+        start = "<!-- OMS:FITNESS-BENCHMARKS:START -->"
+        end = "<!-- OMS:FITNESS-BENCHMARKS:END -->"
+        if chapter_text.count(start) != 1 or chapter_text.count(end) != 1:
+            raise ValueError("Chapter 0 needs exactly one generated benchmark block")
+        before, _, remainder = chapter_text.partition(start)
+        _, found, after = remainder.partition(end)
+        if not found:
+            raise ValueError("Chapter 0 benchmark markers are out of order")
+        embedded = ["<!-- Generated from canonical competency benchmark objects. -->", ""]
+        for record in sorted(benchmarks, key=lambda r: r["id"]):
+            embedded.extend(render_benchmark(record))
+        outputs[chapter_path] = before + start + "\n\n" + "\n".join(embedded) + "\n" + end + after
     return outputs
 
 
@@ -185,7 +233,9 @@ def main():
     args = parser.parse_args()
     records = load_records()
     write_outputs(generated_outputs(records), args.check)
-    print(f"Validated {len(records)} competencies; generated views {'checked' if args.check else 'updated'}")
+    active = sum(record["status"] != "deprecated" for record in records)
+    print(f"Validated {active} active and {len(records) - active} retired competencies; "
+          f"generated views {'checked' if args.check else 'updated'}")
 
 
 if __name__ == "__main__":

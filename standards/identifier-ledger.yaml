@@ -5,6 +5,11 @@
     "OMS-00-FIT-003",
     "OMS-00-FIT-004",
     "OMS-00-FIT-005",
+    "OMS-00-FIT-006",
+    "OMS-00-FIT-007",
+    "OMS-00-FIT-008",
+    "OMS-00-FIT-009",
+    "OMS-00-FIT-010",
     "OMS-01-DOC-001",
     "OMS-01-SIM-001",
     "OMS-01-SIM-002",
@@ -41,5 +46,11 @@
     "OMS-07-MED-004",
     "OMS-07-MED-005"
   ],
-  "retired_ids": []
+  "retired_ids": [
+    "OMS-00-FIT-001",
+    "OMS-00-FIT-002",
+    "OMS-00-FIT-003",
+    "OMS-00-FIT-004",
+    "OMS-00-FIT-005"
+  ]
 }

@@ -19,4 +19,4 @@ Study the instructional material, practise under appropriate supervision, then u
 
 The [delivery syllabus](syllabus.md) explains the instructional sequence. Each chapter ends with a link to generated assessment standards; the [consolidated reference](appendices/assessments.md) presents the same requirements. Read the [assessment administration](appendices/assessment-administration.md) before recording results.
 
-Development version: **0.2.0-dev.0**. All 40 competency records remain draft. Clinical, outdoor, fitness and regulatory review is outstanding; see the [release gates](appendices/release-checklist.md). This handbook concerns recreational participation and civilian safety, with no real-world combat instruction or claim of military accreditation.
+Development version: **0.3.0-dev.0**. All 40 active competency records remain draft; five rejected chapter 0 records are retired. Clinical, outdoor, fitness and regulatory review is outstanding; see the [release gates](appendices/release-checklist.md). This handbook concerns recreational participation and civilian safety, with no real-world combat instruction or claim of military accreditation.

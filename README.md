@@ -10,7 +10,7 @@ See [the handbook](docs/index.md), [roadmap](ROADMAP.md), [contribution process]
 
 Documentation: CC BY-SA 4.0. Software: MIT. British English and SI units.
 
-Current development version: **0.2.0-dev.0** (see `VERSION`). Eight instructional chapters and 40 draft competencies are available. The [delivery syllabus](docs/syllabus.md), [assessment administration](docs/appendices/assessment-administration.md) and [release gates](docs/appendices/release-checklist.md) define the scope and outstanding review. No stable release or professional accreditation is claimed.
+Current development version: **0.3.0-dev.0** (see `VERSION`). Eight instructional chapters and 40 active draft competencies and five retired identifiers are available. The [delivery syllabus](docs/syllabus.md), [assessment administration](docs/appendices/assessment-administration.md) and [release gates](docs/appendices/release-checklist.md) define the scope and outstanding review. No stable release or professional accreditation is claimed.
 
 ## Local development
 
@@ -35,6 +35,6 @@ python -m mkdocs serve
 
 YAML records are canonical for standards and assessment. Markdown is canonical for instruction. Generated assessment views are committed and checked in CI; see [architecture decisions](docs/architecture.md) and the [registry guide](standards/README.md).
 
-The [publication survey](docs/appendices/publications.md) contains 25 official-source entries; the [research method](docs/appendices/research-method.md) records unresolved retrieval and currency checks. The [gap analysis](docs/appendices/gap-analysis.md) distinguishes implemented draft corrections from open review work. See the [publication process](docs/appendices/publication-process.md) for the manual Pages workflow. No deployment is implied by a successful local build.
+The [publication survey](docs/appendices/publications.md) contains 28 official-source entries; the [research method](docs/appendices/research-method.md) records unresolved retrieval and currency checks. The [gap analysis](docs/appendices/gap-analysis.md) distinguishes implemented draft corrections from open review work. See the [publication process](docs/appendices/publication-process.md) for the manual Pages workflow. No deployment is implied by a successful local build.
 
 `LICENSE` applies to handbook prose, competency records and research metadata. `LICENSE-CODE` applies to scripts, tests, validation schemas and automation code. Third-party publications retain their own rights; a link or register entry does not relicense them.

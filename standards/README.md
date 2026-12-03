@@ -15,6 +15,8 @@ The generator writes the chapter assessment pages and consolidated reference. `-
 
 Append new IDs to `identifier-ledger.yaml` when allocating them. Never remove allocated IDs. To retire an ID, keep its record, set status to `deprecated` and append the ID to `retired_ids`. Retain its old meaning as a tombstone and document any replacement separately. The validator prevents reuse of retired IDs against the current ledger; reviewers must use Git history to detect unauthorised ledger changes. Never rename an existing competency to conceal a different requirement. Increment record versions when requirements change and explain the change in the changelog.
 
+Retired records require a retirement explanation. Their historical source anchors are preserved against the version in Git and are not required to exist in current instruction. The generator excludes their criteria from current assessments and lists their reserved IDs separately. Chapter 0's optional `benchmark` objects own the numerical source targets and protocol limitations; both assessment views, the benchmark page and the marked numerical block in Chapter 0 are generated from them.
+
 ## Assessment administration
 
 Use a declared version of the record, suitable equipment and a safe environment. Record participant identifier, assessor, date, version, evidence and result. Results are pass, not yet demonstrated or not assessed. All criteria must be demonstrated for a pass; terminate unsafe assessments and record the reason. Provide reasonable adjustments that preserve the competency being assessed. Medical exercises use simulation, not real casualties. Assessors must be competent in the subject and must not claim professional accreditation on the basis of OMS alone.

@@ -6,6 +6,8 @@
 
 Markdown owns instructional prose. YAML competency records own learning outcomes, conditions and assessment criteria. The standards generator renders a consolidated reference and one assessment page per chapter. Generated files are committed for ordinary GitHub readers; CI checks for drift. Records point to specific instructional sections. This keeps assessment requirements out of independently maintained chapter text.
 
+Chapter 0 additionally contains a marked generated benchmark block. Its numerical targets, source information and protocol limits come from the competency records, as do the separate benchmark page and assessment views. Edit the prose outside the markers; regenerate after changing any benchmark. Retired criteria are excluded from current assessment pages while their original records remain reserved tombstones.
+
 ## 002 – Identifier lifecycle and review
 
 An append-only identifier ledger reserves every allocated ID. Retirement is explicit and irreversible; retired records remain as tombstones. Validation rejects missing records, filename/ID mismatch, retired ID reuse, broken prerequisites and unsupported review promotion. Git history and independent review remain necessary to protect the ledger itself. Record versions describe changes independently of handbook versions.

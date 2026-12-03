@@ -2,7 +2,7 @@
 
 Generated from research/publication-register.yaml; edit the canonical records.
 
-**As of 2026-12-03.** Official-source discovery across all OMS chapters after the initial manuscript and assessment set. Metadata checks and selected comparisons only; not an exhaustive catalogue or independent specialist review.
+**As of 2026-12-03.** Official-source discovery across all OMS chapters after the initial manuscript and assessment set. Metadata checks and selected comparisons only; not an exhaustive catalogue or independent specialist review. Chapter 0 replacement adds targeted British infantry entry, GCC benchmark and October 2026 policy-status sources.
 
 **Status:** initial survey complete detailed review pending.
 
@@ -12,6 +12,9 @@ The initial manuscript and assessment baseline predates this survey (Git commit 
 
 | Register key | Identifier | Edition | Currency | Review |
 | --- | --- | --- | --- | --- |
+| [UK-INFANTRY-RFTE](#uk-infantry-rfte) | Army Jobs, Infantry Soldier role page / RFT(E) | Live role page and fitness-method page retrieved 3 December 2026 | currently listed | scoped comparison |
+| [UK-INFANTRY-GCC-RFTS](#uk-infantry-gcc-rfts) | British Army Fit to Fight public poster; formal policy identifier not verified | Undated introductory five-page PDF; 2019 implementation referenced internally | currency unconfirmed | scoped comparison |
+| [UK-MOD-FITNESS-2026](#uk-mod-fitness-2026) | UK Parliament written question 29490 (tabled 14 September 2026) | Written answer, 12 October 2026 | currently listed | scoped comparison |
 | [UK-JSP375-41](#uk-jsp375-41) | JSP 375, Volume 1, Chapter 41 | V1.8 | currently listed | scoped comparison |
 | [UK-JSP375-42](#uk-jsp375-42) | JSP 375, Volume 1, Chapter 42 | V1.4 | currently listed | scoped comparison |
 | [UK-JSP375-05](#uk-jsp375-05) | JSP 375, Volume 1, Chapter 5 | V1.7 | currently listed | scoped comparison |
@@ -37,6 +40,105 @@ The initial manuscript and assessment baseline predates this survey (Git commit 
 | [US-ATP60253](#us-atp60253) | ATP 6-02.53 | 13 February 2020 edition | currency unconfirmed | indexed only |
 | [US-TB508-2005](#us-tb508-2005) | TB MED 508 | 24 April 2005 edition | superseded | indexed only |
 | [NATO-AJP32](#nato-ajp32) | AJP-3.2 | Edition B, Version 1 | currently listed | metadata checked |
+
+## UK-INFANTRY-RFTE
+
+**Infantry Soldier: regular entry fitness requirements**
+
+- Identifier: Army Jobs, Infantry Soldier role page / RFT(E)
+- Issuer: British Army / UK Ministry of Defence
+- Edition/revision: Live role page and fitness-method page retrieved 3 December 2026
+- Publication date: Undated live page
+- Priority: current british
+- Currency: currently listed
+- [Official source](https://jobs.army.mod.uk/roles/infantry/infantry-soldier/)
+- [Document link](https://jobs.army.mod.uk/how-to-join/can-i-apply/fitness/) (check the accessibility note before relying on this link)
+- Accessibility: Both official HTML pages retrieved; regular and Reserve figures explicitly distinguished.
+- Copyright/licence: MOD Crown copyright. Numerical benchmarks are referenced in original OMS text; no poster artwork is reproduced. Specific reuse rights must be verified before copying or adapting source content.
+- Review: scoped comparison; independent specialist review outstanding.
+- Verification date: 2026-12-03
+
+### Relevant OMS sections
+
+- [00-physical-fitness/index.md](../00-physical-fitness/index.md)
+
+### Relevant publication sections
+
+- Role details / Entry requirements / Fitness
+- Army fitness standards / assessment methods
+
+### Identified gaps and proposed comparison
+
+- Current entry profile sourced. Qualified review and validated administration remain necessary; entry performance does not establish trained-infantry performance.
+
+**Notes:** Use the live soldier role and methods pages over contradictory older recruitment Q&A. Mid-thigh pull is an isometric force reading, not a barbell deadlift mass.
+
+Verification evidence: [Official evidence 1](https://jobs.army.mod.uk/roles/infantry/infantry-soldier/), [Official evidence 2](https://jobs.army.mod.uk/how-to-join/can-i-apply/fitness/)
+
+## UK-INFANTRY-GCC-RFTS
+
+**Fit to Fight: the new GCC Physical Employment Standards**
+
+- Identifier: British Army Fit to Fight public poster; formal policy identifier not verified
+- Issuer: British Army / UK Ministry of Defence
+- Edition/revision: Undated introductory five-page PDF; 2019 implementation referenced internally
+- Publication date: Undated (2019-era introduction)
+- Priority: current british
+- Currency: currency unconfirmed
+- [Official source](https://www.army.mod.uk/media/8240/fit-to-fight-the-new-role-fitness-test-e.pdf)
+- Accessibility: Official five-page PDF retrieved. Page 4 provides the regular Infantry/RAC GCC figures; page 5 is explicitly an interim Reserve panel.
+- Copyright/licence: MOD Crown copyright. Numerical benchmarks are referenced in original OMS text; no poster artwork is reproduced. Specific reuse rights must be verified before copying or adapting source content.
+- Review: scoped comparison; independent specialist review outstanding.
+- Verification date: 2026-12-03
+
+### Relevant OMS sections
+
+- [00-physical-fitness/index.md](../00-physical-fitness/index.md)
+
+### Relevant publication sections
+
+- PDF page 4: GCC RFT(S), events 1-6
+- PDF pages 1-3: distinguish entry, basic training and historical SCR
+
+### Identified gaps and proposed comparison
+
+- Complete current AGAI 7/ITR test instructions, load composition, dress, pacing, geometry, transitions and rest rules must be obtained and qualified review completed before equivalent assessment.
+
+**Notes:** Headline numbers adopted as the published OMS infantry benchmark, with explicit currency limits. Official hosting and the 2026 confirmation of RFT(S) do not verify every poster detail as current policy. Do not transplant non-GCC or Reserve-interim tables.
+
+Verification evidence: [Official evidence 1](https://www.army.mod.uk/media/8240/fit-to-fight-the-new-role-fitness-test-e.pdf), [Official evidence 2](https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/)
+
+## UK-MOD-FITNESS-2026
+
+**MOD answer on adequacy of Army fitness requirements**
+
+- Identifier: UK Parliament written question 29490 (tabled 14 September 2026)
+- Issuer: British Army / UK Ministry of Defence
+- Edition/revision: Written answer, 12 October 2026
+- Publication date: 2026-10-12
+- Priority: current british
+- Currency: currently listed
+- [Official source](https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/)
+- Accessibility: Official parliamentary HTML answer retrieved.
+- Copyright/licence: UK Parliament copyright/terms apply to the parliamentary page. Original OMS paraphrase and reference only; no blanket reuse claim.
+- Review: scoped comparison; independent specialist review outstanding.
+- Verification date: 2026-12-03
+
+### Relevant OMS sections
+
+- [00-physical-fitness/index.md](../00-physical-fitness/index.md)
+
+### Relevant publication sections
+
+- MOD answer: SCA introduced April 2026; CPRE; formal review of RFT(S)
+
+### Identified gaps and proposed comparison
+
+- Confirms the role-specific framework and current review, but supplies no numerical RFT(S) matrix or complete administration protocol.
+
+**Notes:** Use to distinguish current conditioning policy from the older SCR poster. It is not evidence that an RFT review has already changed particular pass thresholds.
+
+Verification evidence: [Official evidence 1](https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/)
 
 ## UK-JSP375-41
 
@@ -572,7 +674,7 @@ Verification evidence: [Official evidence 1](https://armypubs.army.mil/epubs/DR_
 
 ### Identified gaps and proposed comparison
 
-- Review training progression, recovery and accessible adaptations with a qualified fitness specialist; no service fitness scores adopted.
+- Supplementary conditioning context only: Chapter 0 now uses British infantry benchmarks. British protocol verification and qualified fitness review remain open.
 
 **Notes:** Official-hosted amended copy found; APD catalogue currency not independently confirmed. Some internal date lines differ; cite the cover and change sheet explicitly.
 

@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### 0.3.0-dev.0
+
+- Delete the rejected Chapter 0 manuscript in a standalone commit, then replace it with British infantry RFT(E) and published GCC RFT(S) benchmarks.
+- Use canonical numerical targets for entry, load carriage and movement/handling; generate the benchmark table and assessment views from the same records.
+- Retire OMS-00-FIT-001–005 without reusing their IDs; allocate OMS-00-FIT-006–010. Historical criteria remain only in canonical tombstones and Git.
+- Distinguish verified live entry thresholds from the older public GCC poster and the October 2026 confirmation that RFT(S) remains under review.
+- Add three official British source records, benchmark-based training instruction and qualified protocol-review gates. No Army certification or unverified current protocol is claimed.
+- Add regression coverage for retired assessment exclusion and canonical benchmark propagation.
+
 ### 0.2.0-dev.0
 
 - Expand all eight chapters with instruction, worked planning examples and safe practice activities.

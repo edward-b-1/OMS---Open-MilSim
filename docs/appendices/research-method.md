@@ -12,7 +12,7 @@ Search GOV.UK/MOD for JSP 375 chapters 5, 8, 41 and 42, JSP 822, UK Defence Doct
 
 For successfully retrieved documents, inspect cover, amendment/supersession notice, contents and relevant introductory or safety sections. For unavailable files, retain the exact official catalogue or citation source, attempted document URL and failure. An indexed extract supports identification but is not a full-document review. No unofficial mirror was used as authority for a currency claim. No publication was copied into the repository.
 
-The canonical register contains 25 entries with issuer, identifier, edition, dates, official links, accessibility, rights, OMS relevance, review status and gaps. Its generated view is for readers. Validation checks metadata and local references offline; it does not establish that a remote URL remains live or that a source is clinically correct.
+The canonical register contains 28 entries with issuer, identifier, edition, dates, official links, accessibility, rights, OMS relevance, review status and gaps. Its generated view is for readers. Validation checks metadata and local references offline; it does not establish that a remote URL remains live or that a source is clinically correct.
 
 ## Unresolved coverage
 
@@ -20,7 +20,7 @@ This is an initial cross-chapter survey, not an exhaustive catalogue or a comple
 
 - Obtain an official public original for AC 72202 (Land Operations, 2022); the official Army citation is a discovery lead, not the original.
 - Retrieve and verify the current AC 72029 leadership document and its amendment state.
-- Identify public British original fitness, navigation and basic communications training publications, including confirmed identifiers, editions and lawful access. None was verified in this survey; use civilian authorities meanwhile.
+- British infantry entry and public GCC benchmark sources have now been retrieved for the Chapter 0 replacement. Obtain the complete current AGAI 7/ITR fitness instructions; British navigation and basic communications training originals also remain unresolved.
 - Recover a working official TB MED 507 link; the cited 2022 APD URL returned 404.
 - Verify active APD catalogue/amendment status for US fitness, training, leadership, navigation, field hygiene and radio candidates. Official hosting alone does not prove currency.
 - Retrieve TC 3-25.26 and the indexed registry PDFs whose direct fetch failed, then identify precise relevant sections.

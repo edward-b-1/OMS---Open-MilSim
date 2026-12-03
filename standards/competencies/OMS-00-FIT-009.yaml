@@ -1,0 +1,69 @@
+{
+  "id": "OMS-00-FIT-009",
+  "title": "Meet the published Infantry/RAC movement and handling benchmarks",
+  "chapter": 0,
+  "status": "draft",
+  "version": "0.1.0",
+  "source_section": "00-physical-fitness/index.md#03-trained-infantry-load-carriage-and-repeated-work",
+  "prerequisites": [
+    "OMS-00-FIT-006"
+  ],
+  "learning_outcomes": [
+    "Demonstrate all remaining published GCC RFT(S) physical tasks"
+  ],
+  "conditions": "Qualified physical-training and safety review, appropriate participant screening and progressive preparation are required before use. Verify and retain the complete current protocol, equipment and conditions before awarding a benchmark result. No substitutions may be counted as equivalent.",
+  "assessment": {
+    "method": "practical",
+    "criteria": [
+      "Completes every listed benchmark target under a qualified instructor using the verified full protocol",
+      "Uses purpose-made weighted training equipment and records measured loads, distances, repetitions and times",
+      "Records the prescribed pacing, technique, surfaces, rests and validity decisions; withholds an equivalent result for an altered or incomplete test"
+    ],
+    "evidence": [
+      "Assessor-signed event sheet with actual measured results for every target",
+      "Verified protocol/source revision, equipment and calibration, participant preparation, conditions and any stop or invalid attempt"
+    ],
+    "safety_stops": [
+      "Stop for pain, collapse, unusual breathing, confusion, loss of safe technique, unsafe environmental conditions or withdrawal of consent",
+      "Do not start heavy or maximal work without the agreed preparation, qualified supervision and verified protocol"
+    ]
+  },
+  "references": [
+    "https://jobs.army.mod.uk/roles/infantry/infantry-soldier/",
+    "https://jobs.army.mod.uk/how-to-join/can-i-apply/fitness/",
+    "https://www.army.mod.uk/media/8240/fit-to-fight-the-new-role-fitness-test-e.pdf",
+    "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29490/",
+    "https://www.army.mod.uk/support-and-training/health-performance-and-wellbeing/healthy-lifestyle-factors/",
+    "https://pubmed.ncbi.nlm.nih.gov/40404303/"
+  ],
+  "review": [],
+  "benchmark": {
+    "profile": "Published GCC RFT(S), Infantry/RAC — events 2–6",
+    "source_url": "https://www.army.mod.uk/media/8240/fit-to-fight-the-new-role-fitness-test-e.pdf",
+    "source_locator": "PDF page 4, events 2–6 (regular trained-soldier panel)",
+    "currency": "Public Army introduction poster retrieved 3 December 2026; complete current amendment state not verified.",
+    "targets": [
+      {
+        "activity": "Movement fitness sequence (source title: Fire & Movement)",
+        "requirement": "20 × 7.5 m instructor-controlled bounds, followed by a 15 m crawl and 15 m sprint in 55 s; verify full pacing/timing instructions."
+      },
+      {
+        "activity": "Weighted-bag drag",
+        "requirement": "110 kg over 20 m within 35 s."
+      },
+      {
+        "activity": "Paired-container carry",
+        "requirement": "Two 22 kg containers over 240 m within 4 min."
+      },
+      {
+        "activity": "Lift and hold (source title: Vehicle CASEVAC)",
+        "requirement": "70 kg lift held for 3 s; equipment and lift geometry require the full protocol."
+      },
+      {
+        "activity": "Repeated lift and carry",
+        "requirement": "20 kg bags moved 20 times over 30 m within 14 min; verify handling and repetition definitions."
+      }
+    ],
+    "protocol_limits": "Do not infer the missing carried load, lift height, exact apparatus, sequence, rests or movement validity from this poster. Verify the current full GCC instructions before assessment. No live weapons or human casualty loads."
+  }
+}

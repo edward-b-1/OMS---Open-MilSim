@@ -23,7 +23,7 @@ def load_register(root=ROOT):
                 continue
             host = urlparse(url).hostname or ""
             if not any(host == d or host.endswith("." + d)
-                       for d in ("gov.uk", "mod.uk", "army.mil", "health.mil", "nato.int")):
+                       for d in ("gov.uk", "mod.uk", "army.mil", "health.mil", "nato.int", "parliament.uk")):
                 raise ValueError(f"Non-official publication source: {url}")
         for section in record["relevant_oms_sections"]:
             path, _, anchor = section.partition("#")

@@ -18,4 +18,4 @@
 - [ ] Resolve the scoped gaps through specialist review and trial evidence.
 - [ ] Independent review and stable v1.0.0 release.
 
-Current development version: **0.2.0-dev.0**. The substantive initial handbook and assessments exist; discovery is no longer wholly deferred. The comprehensive research and independent review are unfinished. No draft is an established standard. Stable release remains gated by qualified review, trial assessment, rights checks and publication verification.
+Current development version: **0.3.0-dev.0**. The substantive initial handbook and assessments exist; discovery is no longer wholly deferred. The comprehensive research and independent review are unfinished. No draft is an established standard. Stable release remains gated by qualified review, trial assessment, rights checks and publication verification.

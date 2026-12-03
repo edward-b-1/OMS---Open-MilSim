@@ -2,8 +2,8 @@
   "id": "OMS-00-FIT-002",
   "title": "Plan progressive physical training",
   "chapter": 0,
-  "status": "draft",
-  "version": "0.2.0",
+  "status": "deprecated",
+  "version": "0.2.1",
   "source_section": "00-physical-fitness/index.md#08-an-adaptable-training-programme",
   "prerequisites": [],
   "learning_outcomes": [
@@ -30,5 +30,6 @@
     "https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report/uk-chief-medical-officers-physical-activity-guidelines",
     "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/"
   ],
-  "review": []
+  "review": [],
+  "retirement": "Withdrawn with the rejected generic fitness chapter on 3 December 2026. Original definition retained as a tombstone; no credit transfers to the new infantry benchmark."
 }
