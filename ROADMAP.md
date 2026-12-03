@@ -9,7 +9,7 @@
 - [x] Generate chapter and consolidated assessments with conditions, evidence and safety stops.
 - [x] Verify the local strict website build and record-integrity tests.
 - [ ] Trial the instructional and assessment material; expand depth where independent reviewers identify gaps.
-- [ ] Verify remote CI on the development branch.
+- [x] Verify remote CI on the development branch (GitHub Actions validation passed).
 - [x] Prepare a manually triggered GitHub Pages workflow and publication instructions.
 - [ ] Configure GitHub Pages and verify a deployment when publication is requested.
 - [x] Conduct the initial post-manuscript publication survey: 25 official-source entries with edition, accessibility, rights, relevance and review status.
